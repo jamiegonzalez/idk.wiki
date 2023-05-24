@@ -1,4 +1,4 @@
-#  EEG microstate analysis tutorial
+# EEG microstate analysis tutorial
 
 a free open-source...
 
