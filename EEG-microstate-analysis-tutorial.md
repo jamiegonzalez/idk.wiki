@@ -1,4 +1,4 @@
-<h2 align="center">MICROSTATE ANALYSIS STEP-BY-STEP GUIDE </h2>
+<h2 align="center">MICROSTATE ANALYSIS STEP-BY-STEP GUID </h2>
 <h5 align="center">
 <br><br>
 Tutorial written by [FILL THIS IN OR DELETE LATER] <br><br>
