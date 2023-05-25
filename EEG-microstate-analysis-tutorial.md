@@ -21,13 +21,13 @@ Please keep in mind that this is **FREE** software, and we do not have the resou
 
 ## Part 1: Data files
 
-[FILL IN] 
+[SECTION ABOUT CHANNELS] 
 
 ## Part 2: Microstate analysis
 
-[FILL IN] 
+[ALL MICROSTATE STAGES] 
 
 ## Part 3: Source localization
 
-[FILL IN] 
+[SOURCE LOCALIZATION STEPS] 
 
