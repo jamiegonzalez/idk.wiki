@@ -1,4 +1,4 @@
-<h2 align="center">MICROSTATE ANALYSIS STEP-BY-STEP GUIDE </h2>
+<h1 align="center">MICROSTATE ANALYSIS STEP-BY-STEP GUIDE </h1>
 <h5 align="center">
 <br><br>
 Tutorial written by [FILL THIS IN OR DELETE LATER] <br><br>
@@ -17,17 +17,24 @@ If you have bug reports, requests for features, questions about using the softwa
 [DELETE?]
 Please keep in mind that this is **FREE** software, and we do not have the resources to provide the level of support that commercial software vendors can provide.
 
-<h2 align="center">STEPS</h2>
+<h1 align="center">STEPS</h1>
 
-## Part 1: Data files
+## Part 1: Data files 
 
-[SECTION ABOUT CHANNELS] 
+#### Creating a channel locations file:
+
+#### Co-registering channels to MRI:
+
 
 ## Part 2: Microstate analysis
 
-[ALL MICROSTATE STAGES] 
+#### Stage 1:
 
-## Part 3: Source localization
+#### Stage 2:
+
+#### Stage 3:
+
+#### Part 3: Source localization
 
 [SOURCE LOCALIZATION STEPS] 
 
