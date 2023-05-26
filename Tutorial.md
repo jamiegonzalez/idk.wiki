@@ -27,6 +27,31 @@ _We are providing this file for EGI 129 channel hydrocele geodesic sensor net fo
 
 #### Co-registering channels to MRI:
 _If using 6 to 9-month-olds and our MRI & channel locations files this is already done for you and provided._
+1. Start by launching Cartool on your desktop and navigate to the top left corner where you will find the **Tools** option.
+[INSERT PIC]
+2. Select **Electrode Coordinates and Solution Points** from the dropdown menu. 
+[INSERT PIC]
+3. Choose **Co-registering electrodes to MRI head** from the available options. 
+[INSERT PIC]
+4. This action will open a pop-up window for you.
+[INSERT PIC]
+5. Ensure that the presets are set to **Interactive Coregistration - Starting from scratch**.
+[INSERT PIC]
+6. Locate the **Browse** button next to **Source XYZ file** and click on it. 
+[INSERT PIC]
+7. On your desktop, find and select the channel locations file that you created earlier.
+[INSERT PIC]
+8. Directly below **Source XYZ file**, there is a **Target MRI head** option with another **Browse** button. Click on it.
+[INSERT PIC]
+9. Locate and open the **MRI head file**. 
+[INSERT PIC]
+10. Your screen should now display the following:
+[INSERT PIC]
+11. In the **Actions** section, adjust the EEG cap to properly fit the head. Once adjusted correctly, it should resemble the image shown below:
+[INSERT PIC]
+12. Finally, click on **Browse** in the **Output** section to save the file.
+_You will need this file for source localization later on._ 
+[INSERT PIC]
 
 
 ## Part 2: Microstate analysis
