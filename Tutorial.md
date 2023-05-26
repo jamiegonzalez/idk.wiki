@@ -22,8 +22,11 @@ Please keep in mind that this is **FREE** software, and we do not have the resou
 ## Part 1: Data files 
 
 #### Creating a channel locations file:
+_We are providing this file for EGI 129 channel hydrocele geodesic sensor net for 6 to 9-month-old babies._
+
 
 #### Co-registering channels to MRI:
+_If using 6 to 9-month-olds and our MRI & channel locations files this is already done for you and provided._
 
 
 ## Part 2: Microstate analysis
