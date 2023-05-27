@@ -25,7 +25,7 @@ Please keep in mind that this is **FREE** software, and we do not have the resou
 _We are providing this file for EGI 129 channel hydrocele geodesic sensor net for 6 to 9-month-old babies._
 
 
-#### Co-registering channels to MRI:
+#### Coregistering channels to MRI:
 _If using **6 to 9 month-olds and our MRI and channel locations files**, this is already done for you and provided._
 1. Start by launching Cartool on your desktop and navigate to the top left corner where you will find the **Tools** option.
 <img width="353" alt="Screenshot 2023-05-26 at 7 12 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b383c74d-76d4-4b12-b209-65bc99030511">
