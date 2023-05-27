@@ -45,7 +45,7 @@ _If using **6 to 9 month-olds and our MRI and channel locations files**, this is
 6. On your desktop, find and select the channel locations file that you created earlier.
 <img width="941" alt="Screenshot 2023-05-26 at 7 17 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a3c07190-eb40-40e3-a549-fbe64c7bb715">
 
-7. Directly below **Source XYZ file**, there is a **Target MRI head** option with another **Browse** button. Click on it.
+7. Directly below **Source XYZ file**, there is a **Target MRI Head file** option with another **Browse** button. Click on it.
 <img width="671" alt="Screenshot 2023-05-26 at 7 18 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e380752b-899e-42a2-b49f-0c3d93a70294">
 
 8. Locate and open the **MRI head file**. 
