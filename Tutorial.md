@@ -28,30 +28,39 @@ _We are providing this file for EGI 129 channel hydrocele geodesic sensor net fo
 #### Co-registering channels to MRI:
 _If using 6 to 9-month-olds and our MRI & channel locations files this is already done for you and provided._
 1. Start by launching Cartool on your desktop and navigate to the top left corner where you will find the **Tools** option.
-[INSERT PIC]
+<img width="353" alt="Screenshot 2023-05-26 at 7 12 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b383c74d-76d4-4b12-b209-65bc99030511">
+
 2. Select **Electrode Coordinates and Solution Points** from the dropdown menu. 
-[INSERT PIC]
+<img width="320" alt="Screenshot 2023-05-26 at 7 12 58 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5e881e87-c274-4ca6-97c1-effd9589c0f3">
+
 3. Choose **Co-registering electrodes to MRI head** from the available options. 
-[INSERT PIC]
-4. This action will open a pop-up window for you.
-[INSERT PIC]
-5. Ensure that the presets are set to **Interactive Coregistration - Starting from scratch**.
-[INSERT PIC]
-6. Locate the **Browse** button next to **Source XYZ file** and click on it. 
-[INSERT PIC]
-7. On your desktop, find and select the channel locations file that you created earlier.
-[INSERT PIC]
-8. Directly below **Source XYZ file**, there is a **Target MRI head** option with another **Browse** button. Click on it.
-[INSERT PIC]
-9. Locate and open the **MRI head file**. 
-[INSERT PIC]
-10. Your screen should now display the following:
-[INSERT PIC]
-11. In the **Actions** section, adjust the EEG cap to properly fit the head. Once adjusted correctly, it should resemble the image shown below:
-[INSERT PIC]
-12. Finally, click on **Browse** in the **Output** section to save the file.
+<img width="341" alt="Screenshot 2023-05-26 at 7 13 51 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/258e17c4-4b5e-4ad4-9c50-ebd6560a0f42">
+
+4. This action will open a pop-up window for you. Ensure that the presets are set to **Interactive Coregistration - Starting from scratch**.
+<img width="672" alt="Screenshot 2023-05-26 at 7 15 55 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4843c4a8-d32c-4bd9-94a1-d28374e7adf9">
+
+5. Locate the **Browse** button next to **Source XYZ file** and click on it. 
+<img width="668" alt="Screenshot 2023-05-26 at 7 17 22 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a64b52d8-900b-4e8a-9382-91bbd8005985">
+
+6. On your desktop, find and select the channel locations file that you created earlier.
+<img width="941" alt="Screenshot 2023-05-26 at 7 17 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a3c07190-eb40-40e3-a549-fbe64c7bb715">
+
+7. Directly below **Source XYZ file**, there is a **Target MRI head** option with another **Browse** button. Click on it.
+<img width="671" alt="Screenshot 2023-05-26 at 7 18 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e380752b-899e-42a2-b49f-0c3d93a70294">
+
+8. Locate and open the **MRI head file**. 
+<img width="943" alt="Screenshot 2023-05-26 at 7 17 55 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e9a2869a-bee4-4845-8806-8061edea5cd1">
+
+9. Your screen should now display the following:
+<img width="653" alt="Screenshot 2023-05-26 at 7 19 16 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/38489be1-7fe6-4c87-873f-726d00f3d182">
+
+10. In the **Actions** section, adjust the EEG cap to properly fit the head. Once adjusted correctly, it should resemble the image shown below:
+<img width="656" alt="Screenshot 2023-05-26 at 7 27 18 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b7440897-a111-434b-85b6-7b9da429dd37">
+
+11. Finally, click on **Browse** in the **Output** section to save the file.
 _You will need this file for source localization later on._ 
-[INSERT PIC]
+<img width="669" alt="Screenshot 2023-05-26 at 7 30 35 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/23e9a54a-935a-4bb8-89ad-ad00a5278b11">
+<img width="662" alt="Screenshot 2023-05-26 at 7 31 06 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2f269220-41a7-4b20-97a2-6e296e703d96">
 
 
 ## Part 2: Microstate analysis
