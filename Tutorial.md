@@ -54,8 +54,11 @@ _If using **6 to 9 month-olds and our MRI and channel locations files**, this is
 9. Your screen should now display the following:
 <img width="653" alt="Screenshot 2023-05-26 at 7 19 16 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/38489be1-7fe6-4c87-873f-726d00f3d182">
 
-10. In the **Actions** section, adjust the EEG cap to properly fit the head. Once adjusted correctly, it should resemble the image shown below:
+10. In the **Actions** section, adjust the EEG cap to properly fit the head. 
 <img width="656" alt="Screenshot 2023-05-26 at 7 27 18 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b7440897-a111-434b-85b6-7b9da429dd37">
+
+11. Once adjusted correctly, it should resemble the image shown below:
+<img width="692" alt="Screenshot 2023-05-26 at 7 29 54 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/574c0745-8577-4ac7-ae23-6f15369b3ad4">
 
 11. Finally, click on **Browse** in the **Output** section to save the file.
 _You will need this file for source localization later on._ 
