@@ -69,6 +69,43 @@ _You will need this file for source localization later on._
 ## Part 2: Microstate analysis
 
 #### Stage 1:
+1. Launch Cartool on your desktop and locate the **Tool** button positioned at the top left corner of your screen 
+
+2. From the list of options, choose **EEG and Tracks**.
+
+3. A new menu will appear. Select **Segmentation of EEG files**.
+
+4. You should now see this window displayed on your screen. 
+ 
+5. Beside **File Presets**, you will find an arrow. Click on the arrow and select **Resting States / First Stage of Individual(s) / Resampling** from the dropdown menu options.
+
+6. Within the **File Presets** section, find the **Segmenting groups of files** area. Click on the **Add New Group of Files** button. 
+
+7. On your desktop, locate and click on the filtered files, then press the **Open** button.
+
+8. In the **Epochs** section, locate **Resampled Epochs**.
+
+9. Adjust the values in this section. Set the **Epochs** to 50, and modify the **of** value so that it covers above 95% of the data, preferably closer to 99%. _(Hint: When you change the **of** number, you will notice the corresponding **Covering _% data** number changing.)_
+
+10. In the **File Options** section, click on **Browse**.
+
+11. Navigate to a desired folder and save the file as "Stage 1" or choose a name of your preference. Then, click **Open**.
+
+12. Now, return to the **Epochs** section and make adjustments if the numbers you modified in _Step 9_ have changed.
+
+13. Proceed by clicking **Next**. 
+
+14. Next to **Computation Presets**, you will find a button. Click on it.
+
+15. From the dropdown menu, select the _third_ option, which is **EEG / Surface / Rest. States / Individuals / K-Means (recommended)**.
+
+16. Under **Data Processing**, deselect the **Spatial Filter, using XYZ file** option. _Note: Your spatial filter has already been applied._
+
+17. Additionally, unselect **But excluding bad epoch**s. 
+
+18. Finally, click **Process** to initiate the computation.
+
+
 
 #### Stage 2:
 
