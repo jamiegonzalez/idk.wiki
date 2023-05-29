@@ -21,11 +21,11 @@ Please keep in mind that this is **FREE** software, and we do not have the resou
 
 ## Part 1: Data files 
 
-#### Creating a channel locations file:
+### Creating a channel locations file:
 _We are providing this file for EGI 129 channel hydrocele geodesic sensor net for 6 to 9-month-old babies._
 
 
-#### Coregistering channels to MRI:
+### Coregistering channels to MRI:
 _If using **6 to 9 month-olds and our MRI and channel locations files**, this is already done for you and provided._
 1. Start by launching Cartool on your desktop and navigate to the top left corner where you will find the **Tools** option.
 <img width="353" alt="Screenshot 2023-05-26 at 7 12 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b383c74d-76d4-4b12-b209-65bc99030511">
@@ -68,7 +68,7 @@ _You will need this file for source localization later on._
 
 ## Part 2: Microstate analysis
 
-#### Stage 1:
+### Stage 1:
 1. Launch Cartool on your desktop and locate the **Tool** button positioned at the top left corner of your screen 
 <img width="354" alt="Screenshot 2023-05-27 at 1 34 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f09b250a-c657-4c44-bb8e-5e4c47db2eb5">
 
@@ -128,17 +128,17 @@ _You will need this file for source localization later on._
 
 
 
-#### Stage 2:
+### Stage 2:
 
-#### Stage 3:
+### Stage 3:
 
 ## Part 3: Source localization
 
-#### Step 1:
+### Step 1:
 
-#### Step 2:
+### Step 2:
 
-#### Step 3:
+### Step 3:
 
-#### Step 4:
+### Step 4:
 
