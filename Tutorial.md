@@ -70,40 +70,61 @@ _You will need this file for source localization later on._
 
 #### Stage 1:
 1. Launch Cartool on your desktop and locate the **Tool** button positioned at the top left corner of your screen 
+<img width="354" alt="Screenshot 2023-05-27 at 1 34 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f09b250a-c657-4c44-bb8e-5e4c47db2eb5">
 
 2. From the list of options, choose **EEG and Tracks**.
+<img width="347" alt="Screenshot 2023-05-27 at 1 34 28 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/68c2ac16-a3c5-4bd0-a8f0-52ae6326cb8d">
 
 3. A new menu will appear. Select **Segmentation of EEG files**.
+<img width="425" alt="Screenshot 2023-05-27 at 1 34 53 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/84318076-8bbf-48dd-9324-ae23bc17881d">
 
 4. You should now see this window displayed on your screen. 
+<img width="670" alt="Screenshot 2023-05-27 at 1 35 15 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4563d0f5-270b-438b-9bf0-a404a073c3d5">
  
 5. Beside **File Presets**, you will find an arrow. Click on the arrow and select **Resting States / First Stage of Individual(s) / Resampling** from the dropdown menu options.
+<img width="671" alt="Screenshot 2023-05-27 at 1 36 04 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b13cf6a8-9547-44c2-971d-f478fd20d0b1">
 
-6. Within the **File Presets** section, find the **Segmenting groups of files** area. Click on the **Add New Group of Files** button. 
+6. Within the **File Presets** section, find the **Segmenting Groups of Files** area. Click on the **Add New Group of Files** button. 
+<img width="672" alt="Screenshot 2023-05-27 at 1 37 06 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b503c744-16cc-4226-81c8-40290cfb6ee6">
 
 7. On your desktop, locate and click on the filtered files, then press the **Open** button.
+<img width="897" alt="Screenshot 2023-05-27 at 1 40 33 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/139dc962-c3a3-4354-9531-5f76a5e2d228">
+<img width="898" alt="Screenshot 2023-05-27 at 1 37 56 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4c783074-3621-41b6-9e4f-fbb6bcd0680e">
 
 8. In the **Epochs** section, locate **Resampled Epochs**.
+<img width="660" alt="Screenshot 2023-05-27 at 1 42 15 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/39464f96-f9d3-4fa4-937e-fd26628f5fa7">
 
-9. Adjust the values in this section. Set the **Epochs** to 50, and modify the **of** value so that it covers above 95% of the data, preferably closer to 99%. _(Hint: When you change the **of** number, you will notice the corresponding **Covering _% data** number changing.)_
+
+9. Adjust the values in this section. Set the **Epochs** to 50, and modify the **of** value so that it covers above 95% of the data, preferably closer to 99%. _(Hint: When you change the **of** number, you will notice the corresponding **Covering _% data** number changing)._
+<img width="665" alt="Screenshot 2023-05-27 at 1 42 47 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/3fd26619-2612-41f7-b5a3-2a312f1adccd">
+
 
 10. In the **File Options** section, click on **Browse**.
+<img width="662" alt="Screenshot 2023-05-27 at 1 43 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/d4ba0e2f-fca8-4d6f-bf2d-25a3e6087879">
 
 11. Navigate to a desired folder and save the file as "Stage 1" or choose a name of your preference. Then, click **Open**.
+<img width="895" alt="Screenshot 2023-05-27 at 1 44 16 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/1d6fecf4-dec7-4b28-83cc-a8bdfcaab8f1">
 
 12. Now, return to the **Epochs** section and make adjustments if the numbers you modified in _Step 9_ have changed.
+<img width="660" alt="Screenshot 2023-05-27 at 1 44 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/eaeb6c27-9853-4d18-80d0-189849b9889a">
+
 
 13. Proceed by clicking **Next**. 
+<img width="660" alt="Screenshot 2023-05-27 at 1 47 44 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9491a6fc-b3c9-4fb2-8cec-61369a6cd44b">
 
-14. Next to **Computation Presets**, you will find a button. Click on it.
+
+14. To the right of **Computation Presets**, you will find an arrow button. Click on it.
+<img width="664" alt="Screenshot 2023-05-27 at 1 49 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/176f9dfa-c74e-43dd-b850-86a435508d34">
+
 
 15. From the dropdown menu, select the _third_ option, which is **EEG / Surface / Rest. States / Individuals / K-Means (recommended)**.
+<img width="653" alt="Screenshot 2023-05-27 at 1 50 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/066b9a32-4658-40c4-892b-d9699f874496">
 
-16. Under **Data Processing**, deselect the **Spatial Filter, using XYZ file** option. _Note: Your spatial filter has already been applied._
+16. Under **Data Processing**, deselect the **Spatial Filter, using XYZ file** option. Additionally, unselect **But excluding bad epochs**.  _Note: Your spatial filter has already been applied._
+<img width="664" alt="Screenshot 2023-05-27 at 1 49 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9b2499a6-ab50-4979-b281-a1c91ba5b7b6">
 
-17. Additionally, unselect **But excluding bad epoch**s. 
-
-18. Finally, click **Process** to initiate the computation.
+17. Finally, click **Process** to initiate the computation.
+<img width="666" alt="Screenshot 2023-05-27 at 1 56 12 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e8ce1254-de9e-487c-b3c0-3b3fe6545994">
 
 
 
