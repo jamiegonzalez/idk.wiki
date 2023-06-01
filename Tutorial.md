@@ -156,27 +156,25 @@ _You will need this file for source localization later on._
 9. Locate the **Epochs** section. 
 <img width="662" alt="Screenshot 2023-05-31 at 8 41 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/ffb644c7-504f-495a-aae4-4b6a981260dc">
 
-10. Next to **Resampled Epochs** you should see: _ Epochs, of _ [TF], Covering _ % Data. 
-
-11. Adjust the values to ensure **Epochs** is set to 100, and fine-tune [TF] to attain a minimum of 95% data coverage, ideally closer to 99%.
+10. Next to **Resampled Epochs** you should see: _ Epochs, of _ [TF], Covering _ % Data. Adjust the values to ensure **Epochs** is set to 100, and fine-tune [TF] to attain a minimum of 95% data coverage, ideally closer to 99%.
 <img width="663" alt="Screenshot 2023-05-31 at 8 41 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c6c0ce24-6a97-484c-a9e3-827594209548">
 
-12. Proceed to the **File Options** section, and next to **Output Base File Name**, select **Browse**. 
+11. Proceed to the **File Options** section, and next to **Output Base File Name**, select **Browse**. 
 <img width="663" alt="Screenshot 2023-05-31 at 8 41 42 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2af190d1-12fd-46d9-b8d8-bac862909f6a">
 
-13. Select your output location and label it as **Stage 2**. 
+12. Select your output location and label it as **Stage 2**. 
 <img width="889" alt="Screenshot 2023-05-31 at 8 42 06 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5c877392-758d-48cc-af23-77c8271f403b">
 
-14. Click **Next**. 
+13. Click **Next**. 
 <img width="672" alt="Screenshot 2023-05-31 at 8 42 25 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/93a4e8e7-8775-49da-984a-3287a19694b7">
 
-15. You should now see this pop-up screen:
+14. You should now see this pop-up screen:
 <img width="672" alt="Screenshot 2023-05-31 at 8 42 25 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/29ff868e-2c98-4fb9-b0dc-981bd3ace9e3">
 
-16. Next to **Computation Presets** select **EEG / Surface / Rest. States / Grand Clust. / K-Means** from the dropdown menu. 
+15. Next to **Computation Presets** select **EEG / Surface / Rest. States / Grand Clust. / K-Means** from the dropdown menu. 
 <img width="653" alt="Screenshot 2023-05-31 at 8 43 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2ef89c1e-e315-4469-8cac-293ce2221e4b">
 
-17. Finally, click **Process**. 
+16. Finally, click **Process**. 
 <img width="672" alt="Screenshot 2023-05-31 at 8 43 34 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f8d0f4cc-a76d-4d40-aa17-cb853d045c77">
 
 _Once you have completed the aforementioned steps, navigate to the output folder for **Stage 2**. Locate the error file and open it. The highlighted segmentation within this file will be required for **Stage 3**._
