@@ -153,10 +153,10 @@ _You will need this file for source localization later on._
 8. Choose all the _EEG files_ in that folder and click **Open**. 
 <img width="895" alt="Screenshot 2023-05-31 at 9 32 45 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f19c4700-e9f5-470c-90b9-14894174a89c">
 
-9. Locate the **Epochs** section. 
+9. In the **Epochs** section, locate **Resampled Epochs** 
 <img width="662" alt="Screenshot 2023-05-31 at 8 41 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/ffb644c7-504f-495a-aae4-4b6a981260dc">
 
-10. Next to **Resampled Epochs** you should see: _ Epochs, of _ [TF], Covering _ % Data. Adjust the values to ensure **Epochs** is set to 100, and fine-tune [TF] to attain a minimum of 95% data coverage, ideally closer to 99%.
+10. Adjust the values in this section. Set the **Epochs** to 100, and modify the **of** value so that it covers above 95% of the data, preferably closer to 99%. _(Hint: When you change the **of** number, you will notice the corresponding Covering _% data number changing)._
 <img width="663" alt="Screenshot 2023-05-31 at 8 41 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c6c0ce24-6a97-484c-a9e3-827594209548">
 
 11. Proceed to the **File Options** section, and next to **Output Base File Name**, select **Browse**. 
