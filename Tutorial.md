@@ -157,7 +157,7 @@ _You will need this file for source localization later on._
 <img width="662" alt="Screenshot 2023-05-31 at 8 41 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/ffb644c7-504f-495a-aae4-4b6a981260dc">
 
 10. Adjust the values in this section. Set the **Epochs** to 100, and modify the **of** value so that it covers above 95% of the data, preferably closer to 99%.
-_(Hint: When you change the **of** number, you will notice the corresponding Covering _% data number changing)._
+_(Hint: When you change the **of** number, you will notice the corresponding Covering % data number changing)._
 <img width="663" alt="Screenshot 2023-05-31 at 8 41 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c6c0ce24-6a97-484c-a9e3-827594209548">
 
 11. Proceed to the **File Options** section, and next to **Output Base File Name**, select **Browse**. 
