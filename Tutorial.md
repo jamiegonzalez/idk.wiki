@@ -144,7 +144,7 @@ _You will need this file for source localization later on._
 5. Proceed by clicking the arrow to the right of **File Presets** and choose **Resting States / Second Stage of Group(s) / Resampling** from the dropdown menu.
 <img width="671" alt="Screenshot 2023-05-31 at 8 35 49 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/7ed00654-1b75-4f92-ad02-469069ed752c">
 
-6. Within the** Segmenting Groups of Files** section, select **Add New Group of Files**. 
+6. Within the **Segmenting Groups of Files** section, select **Add New Group of Files**. 
 <img width="669" alt="Screenshot 2023-05-31 at 8 36 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4df8e369-25f3-41b5-9edf-86ffacb8a560">
 
 7. Now, on your desktop, access the folder where you saved the files from _Stage 1 of Microstate Analysis_. 
@@ -175,7 +175,6 @@ MISSING PIC
 
 16. Next to **Computation Presets** select **EEG / Surface / Rest. States / Grand Clust. / K-Means** from the dropdown menu. 
 <img width="653" alt="Screenshot 2023-05-31 at 8 43 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2ef89c1e-e315-4469-8cac-293ce2221e4b">
-/jamiegonzalez/idk/assets/112637885/29ff868e-2c98-4fb9-b0dc-981bd3ace9e3">
 
 17. Finally, click **Process**. 
 <img width="672" alt="Screenshot 2023-05-31 at 8 43 34 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f8d0f4cc-a76d-4d40-aa17-cb853d045c77">
