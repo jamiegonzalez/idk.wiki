@@ -151,7 +151,7 @@ _You will need this file for source localization later on._
 <img width="898" alt="Screenshot 2023-05-31 at 8 37 02 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2c4c2adf-9e00-418e-a299-890ce15bd8cd">
 
 8. Choose all the _EEG files_ in that folder and click **Open**. 
-MISSING PIC
+<img width="895" alt="Screenshot 2023-05-31 at 9 32 45 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f19c4700-e9f5-470c-90b9-14894174a89c">
 
 9. Locate the **Epochs** section. 
 <img width="662" alt="Screenshot 2023-05-31 at 8 41 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/ffb644c7-504f-495a-aae4-4b6a981260dc">
