@@ -181,6 +181,64 @@ _(Hint: When you change the **of** number, you will notice the corresponding Cov
 _Once you have completed the aforementioned steps, navigate to the output folder for **Stage 2**. Locate the error file and open it. The highlighted segmentation within this file will be required for **Stage 3**._
 
 ### Stage 3:
+1. Once you launch Cartool, locate **Tools** on the top left. 
+<img width="347" alt="Screenshot 2023-06-01 at 4 05 04 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e9872cac-5340-4464-bf76-195f137a50d7">
+
+2. Select **EEG and Tracks**. 
+<img width="341" alt="Screenshot 2023-06-01 at 4 05 41 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/d8c66368-a34b-4146-b2f3-a0e234520d38">
+
+3. From the new window that pops up to the right, select **Fitting templates to EEG files**. 
+<img width="419" alt="Screenshot 2023-06-01 at 4 05 59 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/453ebd66-3194-4e48-ba30-eea473841379">
+
+4. That should open a new pop-up window. Locate the **Templates to fit** section and click on **Browse**. 
+<img width="669" alt="Screenshot 2023-06-01 at 4 07 45 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/7af46510-7cb1-40ae-84d6-5411f9a75f95">
+
+5. On your desktop, locate your output file from _Stage 2_ and click **Open**.
+<img width="902" alt="Screenshot 2023-06-01 at 4 08 40 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/decde438-a15b-4546-bd9b-d405ed4e24c8">
+
+<img width="898" alt="Screenshot 2023-06-01 at 4 09 07 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9f9cb5f0-bc51-4265-b070-3efb7d793a30">
+
+6. Under the **Groups of Files to be Fitted** section, click on **Add New Group of Files**. 
+<img width="669" alt="Screenshot 2023-06-01 at 4 09 43 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2f7b5e64-7f1b-4d10-9b4f-564173db2931">
+
+7. On your desktop, open the original files that you entered into _Stage 1 of Microstate Analysis_ after the _spatial filter_ was applied. 
+<img width="898" alt="Screenshot 2023-06-01 at 4 10 25 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4345dd07-031d-4563-a416-4bcd59654b88">
+
+<img width="902" alt="Screenshot 2023-06-01 at 4 10 39 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/99361182-bd8e-4889-a49c-4c254c877b5b">
+
+8. In the **Output Options** section, select the **Browse** button located next to **Output Base File Name**. 
+<img width="666" alt="Screenshot 2023-06-01 at 4 11 58 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/515b134f-584a-4880-b0fb-5bb51e027192">
+
+9. Name the output **Stage 3** and click **Open**. Then click **Next** to move on. 
+<img width="899" alt="Screenshot 2023-06-01 at 4 12 12 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/01085391-6fa9-4b44-8064-0cc0f7d58c37">
+
+10. You should now see this new window:
+<img width="670" alt="Screenshot 2023-06-01 at 4 12 34 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a517691f-8a47-447b-a1d9-934a3449de7e">
+
+11. Next to **Presets**, select **EEG / Surface / Spontaneous** from the dropdown menu options. 
+<img width="657" alt="Screenshot 2023-06-01 at 4 12 55 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/fba15757-4c32-404c-88e6-e71bc2017836">
+
+12. Now, locate the **Data Processing** section and UNSELECT **Spatial Filter, using XYZ file**. 
+<img width="663" alt="Screenshot 2023-06-01 at 4 13 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/ac66679a-8315-4a14-b1a7-b8f2f53cb153">
+
+_Hint: When unselected it should look greyed out like this:_
+<img width="667" alt="Screenshot 2023-06-01 at 4 13 47 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/8a87fe57-1287-477c-a76e-98a88d084b47">
+
+13. Under **Temporal Postprocessing**, select **Rejecting small segments**. 
+<img width="670" alt="Screenshot 2023-06-01 at 4 14 07 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/6d739b3c-5030-4e9e-a129-bac62dc99661">
+
+14. Then, change the **Window Half Size** to X. Click **Next**. 
+<img width="665" alt="Screenshot 2023-06-01 at 4 14 28 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/3340f55d-e8ed-4d5a-bf5d-16ffcc52287a">
+
+15. You should now see this on your screen: 
+<img width="667" alt="Screenshot 2023-06-01 at 4 15 19 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/d628299c-5827-4e72-92bb-7cdf58563a6e">
+
+16. If you want _transition probabilities_, select **Joint States Probabilities & Transition Matrices**. Then, click **Process**. 
+<img width="664" alt="Screenshot 2023-06-01 at 4 15 31 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e03d8b4d-8911-4dda-99a1-b30696bc81b3">
+
+
+
+
 
 ## Part 3: Source localization
 
