@@ -190,7 +190,7 @@ _Once you have completed the aforementioned steps, navigate to the output folder
 3. In the new window that appears, choose **Fitting templates to EEG files**. 
 <img width="419" alt="Screenshot 2023-06-01 at 4 05 59 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/453ebd66-3194-4e48-ba30-eea473841379">
 
-4. A new window will open. Navigate to the **Templates to fit** section and click on **Browse**.
+4. A new window will open. Navigate to the **Templates to Fit** section and click on **Browse**.
 <img width="669" alt="Screenshot 2023-06-01 at 4 07 45 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/7af46510-7cb1-40ae-84d6-5411f9a75f95">
 
 5. Locate your output file from _Stage 2_ on your desktop and click **Open**.
