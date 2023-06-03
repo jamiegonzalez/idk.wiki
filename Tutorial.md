@@ -37,7 +37,7 @@ Please keep in mind that this is **FREE** software, and we do not have the resou
 5. In the **Processing Parameters** section, navigate to the **Other Filters** option. 
 <img width="662" alt="Screenshot 2023-06-03 at 12 20 52 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/05e88100-55cc-4ddc-bff9-1602505c92d3">
 
-6. Locate **Spatial Filter, using XYZ file** and click on the **Browse **button. 
+6. Locate **Spatial Filter, using XYZ file** and click on the **Browse** button. 
 <img width="669" alt="Screenshot 2023-06-03 at 12 21 07 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/31a8bc32-02bf-4300-8a8c-5bfc21c83ed7">
 
 7. Find the _channel locations_ file for your EEG system on your desktop.
