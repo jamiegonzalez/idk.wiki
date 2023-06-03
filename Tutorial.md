@@ -297,7 +297,7 @@ _Note: Repeat these steps twice for each age. First for 6-month-olds, then for 9
 
 <img width="667" alt="Screenshot 2023-06-03 at 12 42 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c686e193-c737-4293-b4da-209f578d569f">
 
-8. In the **Loading Electrodes Coordinates Files** section, click **Browse** and find the coregistered electrode channel locations file, then click **Open**. 
+8. In the **Loading Electrodes Coordinates File** section, click **Browse** and find the coregistered electrode channel locations file, then click **Open**. 
 <img width="658" alt="Screenshot 2023-06-03 at 1 16 49 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e4f9baaa-56c8-4c77-be80-25a4ac9d58ab">
 
 <img width="897" alt="Screenshot 2023-06-03 at 12 43 10 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f646942e-a67a-42d0-8aa3-8afa678eba4a">
