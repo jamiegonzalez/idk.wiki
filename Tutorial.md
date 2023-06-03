@@ -272,6 +272,57 @@ _Hint: When it's unselected, it will appear greyed out like this:_
 ### Step 1:
 _Note: Repeat these steps twice for each age. First for 6-month-olds, then for 9-month-olds._
 
+1. Launch Cartool and locate the **Tools** option in the top left corner. 
+<img width="349" alt="Screenshot 2023-06-03 at 12 39 23 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2ca46a63-86f2-4adf-bff7-bd3a2037314a">
+
+2. Select **Inverse Solutions**. 
+<img width="344" alt="Screenshot 2023-06-03 at 12 39 37 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a8ee6018-c874-4e4f-b014-ae61301472c3">
+
+3. Select **Creating Inverse Solution Matricies**.
+<img width="392" alt="Screenshot 2023-06-03 at 12 39 46 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4c350fc9-7cc9-4152-96b8-7b300edd6f73">
+
+4. In the new window, under **MRIs Presets**, select **Skip MRI Preprocessing** from the dropdown menu options. 
+<img width="667" alt="Screenshot 2023-06-03 at 12 40 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/bd84e597-0dff-42e7-867c-1bd34948c2b1">
+
+5. Then, locate **Full Head MRI** and select the **Browse** button. 
+<img width="643" alt="Screenshot 2023-06-03 at 1 14 50 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b321f3d5-1b51-4a4e-acf4-59f5d7453466">
+
+6. On your desktop, locate the files and select **Open**. 
+<img width="900" alt="Screenshot 2023-06-03 at 12 40 35 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/dd5225a5-62f9-4384-8ada-8f255b9ba3f4">
+
+<img width="895" alt="Screenshot 2023-06-03 at 12 41 01 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/20dd9e88-3ca6-443a-a76d-1bb581824061">
+
+7. Next to **Electrodes Presets**, click the **Coregistration already done / Just load the file already** option from the dropdown menu.
+<img width="663" alt="Screenshot 2023-06-03 at 12 41 22 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/50c8a30e-0496-4828-9a8a-8dd46da4fb5f">
+
+<img width="667" alt="Screenshot 2023-06-03 at 12 42 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c686e193-c737-4293-b4da-209f578d569f">
+
+8. In the **Loading Electrodes Coordinates Files** section, click **Browse** and locate the _coregistered electrode channel locations_ file and click **Open**. 
+<img width="658" alt="Screenshot 2023-06-03 at 1 16 49 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e4f9baaa-56c8-4c77-be80-25a4ac9d58ab">
+
+<img width="897" alt="Screenshot 2023-06-03 at 12 43 10 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f646942e-a67a-42d0-8aa3-8afa678eba4a">
+
+9. Under the **Solution Space** section, select **Using the Solution Points from the reloaded Lead Field below**. 
+<img width="665" alt="Screenshot 2023-06-03 at 12 43 46 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/66917f42-d4e1-4e57-80c6-4d470863e4f2">
+
+<img width="649" alt="Screenshot 2023-06-03 at 1 18 32 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e08921de-56b1-45b4-8e56-edfa96dbb1a0">
+
+10. Next to the **Number / Resolution of Sol. Points:** section, enter the resolution in millimeters or in solution points. 
+_Note: If you enter a number under 10, it will give you the resolution in millimeters, if you enter a bigger number, the resolution will be in solution points. We recommend entering 5._
+<img width="656" alt="Screenshot 2023-06-03 at 12 47 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/17f27acb-f5ad-4a5d-a84b-b900007c9590">
+
+11. Next to **Lead Field Presets**, select **LSMAC / 4-Shell / Exact Equations**. 
+<img width="662" alt="Screenshot 2023-06-03 at 12 47 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c678d523-e3c6-4370-a3b0-ebf7af124ff6">
+
+12. Next to **Targeted Age**, enter the average of your sample size. 
+_*Ours is 0.65._
+<img width="661" alt="Screenshot 2023-06-03 at 12 46 49 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/43609001-e6d6-47b3-9e1a-65b9e96ddb78">
+
+13. Next to **Output Base File Name**, click **Browse** and then select the location where you're putting this file and name it. Then click **Ok**. 
+<img width="657" alt="Screenshot 2023-06-03 at 12 54 40 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c6eafea1-54a5-4319-9d0f-7b8fb06b7348">
+
+<img width="894" alt="Screenshot 2023-06-03 at 12 57 20 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a9fb86f4-3d5e-4697-9dcb-be09f4e1d42e">
+
 
 ### Step 2:
 
