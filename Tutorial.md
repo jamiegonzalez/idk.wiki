@@ -270,6 +270,8 @@ _Hint: When it's unselected, it will appear greyed out like this:_
 ## Part 3: Source localization
 
 ### Step 1:
+_Note: Repeat these steps twice for each age. First for 6-month-olds, then for 9-month-olds._
+
 
 ### Step 2:
 
