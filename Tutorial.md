@@ -21,6 +21,34 @@ Please keep in mind that this is **FREE** software, and we do not have the resou
 
 ## Part 1: Data files 
 
+### Applying a spatial filter:
+1. Launch Cartool and locate **Tools** on the top left corner. 
+<img width="353" alt="Screenshot 2023-06-03 at 12 19 27 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5d78a7cf-77d3-41d3-b551-757528862c78">
+
+2. Select **EEG & Tracks**.
+<img width="345" alt="Screenshot 2023-06-03 at 12 19 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/91ed894a-fe02-4bbf-8412-2b086f701ab4">
+
+3. Select **Exporting / Reprocessing Tracks**. 
+<img width="420" alt="Screenshot 2023-06-03 at 12 19 51 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/602bea6a-a280-4b66-bca0-ca1e6550260c">
+
+4. You should now see this new window on your screen: 
+<img width="668" alt="Screenshot 2023-06-03 at 12 20 41 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4f8b8158-5a94-4048-9df6-0dd5e6526fdc">
+
+5. Locate the **Processing Parameters** section and select **Other Filters**. 
+<img width="662" alt="Screenshot 2023-06-03 at 12 20 52 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/05e88100-55cc-4ddc-bff9-1602505c92d3">
+
+6. Locate **Spatial Filter, using XYZ file** and select the **Browse** button. 
+<img width="669" alt="Screenshot 2023-06-03 at 12 21 07 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/31a8bc32-02bf-4300-8a8c-5bfc21c83ed7">
+
+7. On your desktop, locate the channel locations file for your EEG system. 
+<img width="894" alt="Screenshot 2023-06-03 at 12 21 53 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/d360af00-0237-400b-9f3a-da35e57c17a1">
+
+<img width="896" alt="Screenshot 2023-06-03 at 12 22 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f552f964-da1d-4250-afaf-2185da9ea7bf">
+
+8. If you'd like, change the file name, then click **Batch Process** or drag in a file. 
+<img width="670" alt="Screenshot 2023-06-03 at 12 22 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/fe432ccf-d5ac-48fd-a5c2-6012b5c85821">
+
+
 ### Creating a channel locations file:
 _We are providing this file for EGI 129 channel hydrocele geodesic sensor net for 6 to 9-month-old babies._
 
