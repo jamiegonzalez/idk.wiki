@@ -376,7 +376,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 5. Under **Output File**, modify the **Filename Infix** to your desired name. Then, in the **Output File Type** section, choose the **.ris** file format from the dropdown menu.
 <img width="644" alt="Screenshot 2023-06-05 at 12 50 33 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e1b0275e-e79b-40c3-9ad0-468424f8dfa0">
 
-6. At the bottom of the window, click on** Batch process** and locate the output file from _Step 2_. Finally, click **Open**.
+6. At the bottom of the window, click on **Batch process** and locate the output file from _Step 2_ _(you can either browse for the file or simply drag and drop it into the designated area)_. Finally, click **Open**.
 <img width="888" alt="Screenshot 2023-06-05 at 12 54 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/767150bc-8640-4e96-94fb-d5b4293011bc">
 
 
