@@ -332,7 +332,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 2. Select **Computing Results of Inverse Solutions**. 
 <img width="395" alt="Screenshot 2023-06-05 at 12 10 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/02d5a21c-1d5f-4332-a8c5-2bcc3f2ab931">
 
-3. Next to **EEG Presets**, select **Resting States- Clusters from Fitting output** from the dropdown menu.
+3. Next to **EEG Presets**, select **Resting States -Clusters from Fitting output** from the dropdown menu.
 <img width="657" alt="Screenshot 2023-06-05 at 12 11 02 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/6ad44b49-372e-40b8-9956-f8b615f933e4">
 
 4. Under the **Groups of EEG files** section, click on **Add New Group of Files**. 
@@ -344,7 +344,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 <img width="899" alt="Screenshot 2023-06-05 at 12 12 13 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/8c50012c-34d0-4ec8-8abe-65d2205c9e3c">
 - Since we have different source localization files for 6-month-olds and 9-month-olds, we have separated the data by clusters based on participant age:
 <img width="901" alt="Screenshot 2023-06-05 at 12 12 30 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/41f8bfdc-2567-4f99-9fdd-7cc7ec1b4500">
-- To the right of** File name**, select **All EEG Files** from the drop-down menu, then choose all the files and click **Open**.
+- To the right of **File name**, select **All EEG Files** from the drop-down menu, then choose all the files and click **Open**.
 <img width="896" alt="Screenshot 2023-06-05 at 12 14 27 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5b9afc22-8d32-4d29-b462-6f9145c44396">
 
 6. In the **EEG Preprocessing** section, unselect the option **EEG Spatial Filter, using XYZ file**. 
