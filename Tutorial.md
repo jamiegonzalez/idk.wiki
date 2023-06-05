@@ -354,10 +354,32 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 - Go to the folder you created in _Step 1_ of inverse solutions and select **LORETA**. Then click **Open** and proceed to click **Process** at the bottom of the window.
 <img width="895" alt="Screenshot 2023-06-05 at 12 18 57 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9469a40c-6d06-43f3-bceb-12890b08c02c">
 
-
-
-
 ### Step 3:
+1. On the top left corner of your screen, select **Tools** and then click on **EEG and Tracks**. 
+<img width="346" alt="Screenshot 2023-06-05 at 12 47 57 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/392ce063-16ac-4acb-b4e5-4f82d2a42443">
+
+2. Select **Exporting / Reprocessing Tracks**. 
+<img width="416" alt="Screenshot 2023-06-05 at 12 48 16 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/fb9138bf-23da-4153-9da1-dc9d51e2d3f2">
+
+3. From the new window, locate the **Processing Parameters** section and select **Other Filters**. 
+<img width="667" alt="Screenshot 2023-06-05 at 12 48 51 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a21d52cf-ec97-4c97-8080-fd70845ba26a">
+
+<img width="662" alt="Screenshot 2023-06-05 at 12 49 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4727197e-db55-40af-b5bb-be74ba2a955f">
+
+4. Locate **Thresholding, keeping Above** and write in **0.95** as the value. Then, click **Ok**.
+_- This selects the sources present in 95% of participants._ 
+<img width="672" alt="Screenshot 2023-06-05 at 12 49 45 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9d84071f-fa36-4033-9b49-e00e8ce75d38">
+
+<img width="666" alt="Screenshot 2023-06-05 at 1 01 26 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/37f54aca-ff7d-4e7d-99f6-b8b88d37c7e8">
+
+5. Under **Output File**, look for **Filename Infix** and rename the file. Directly under, where it says **Output File Type**, change output to a **.ris** file by clicking the **last** option from the dropdown menu.
+<img width="644" alt="Screenshot 2023-06-05 at 12 50 33 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e1b0275e-e79b-40c3-9ad0-468424f8dfa0">
+
+6. At the bottom of the window, select **Batch process** and browse for the output file from Step 2 and click **Open**. 
+<img width="888" alt="Screenshot 2023-06-05 at 12 54 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/767150bc-8640-4e96-94fb-d5b4293011bc">
+
+
+
 
 ### Step 4:
 
