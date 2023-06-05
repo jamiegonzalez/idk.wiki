@@ -351,7 +351,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 <img width="666" alt="Screenshot 2023-06-05 at 12 16 10 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f9092ec0-14ad-4e4b-a3e2-408faeb3b98d">
 
 7. Browse for the _inverse matrix file_ on your desktop.
--Go to the folder you created in _Step 1_ of inverse solutions and select **LORETA**. Then click **Open** and proceed to click **Process** at the bottom of the window.
+ - Go to the folder you created in _Step 1_ of inverse solutions and select **LORETA**. Then click **Open** and proceed to click **Process** at the bottom of the window.
 <img width="895" alt="Screenshot 2023-06-05 at 12 18 57 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9469a40c-6d06-43f3-bceb-12890b08c02c">
 
 
