@@ -379,8 +379,23 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 6. At the bottom of the window, click on **Batch process** and locate the output file from _Step 2_ _(you can either browse for the file or simply drag and drop it into the designated area)_. Finally, click **Open**.
 <img width="888" alt="Screenshot 2023-06-05 at 12 54 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/767150bc-8640-4e96-94fb-d5b4293011bc">
 
-
-
-
 ### Step 4:
+1. In the top left corner of your screen select **Tools** and then choose **Inverse Solutions**. 
+<img width="346" alt="Screenshot 2023-06-05 at 1 14 46 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/987e3460-eb4b-47ff-b7d4-33eac89a48b5">
 
+2. Select **Results of Inverse Solutions To Volumes**. 
+<img width="396" alt="Screenshot 2023-06-05 at 1 14 58 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f4b9fe96-a425-45ab-af38-a2634e4de762">
+
+3. Under **Volume Parameters**, load in the **Grey Mask File** and **Solution Points File**. 
+<img width="672" alt="Screenshot 2023-06-05 at 1 15 28 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c8edc772-aa4f-40d5-9e98-651d65dcaf10">
+
+_The grey mask file is provided:_
+<img width="898" alt="Screenshot 2023-06-05 at 1 16 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/1555ecc0-c9c8-4590-ab26-e40a1427a567">
+
+_The solution points file was created in STEP 2._
+
+4. Under **Temporal Parameters**, select **Processing All Data**. 
+<img width="663" alt="Screenshot 2023-06-05 at 1 19 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a23077a7-ba2c-4aae-8b71-40fc8a27ad6c">
+
+5. Then, click **Batch Process** and browse for the file that was the output of the previous thresholding in STEP 3. 
+<img width="664" alt="Screenshot 2023-06-05 at 1 19 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/75488f0b-e3ca-434a-9255-a19b271fab4c">
