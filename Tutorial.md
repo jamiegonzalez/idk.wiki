@@ -342,7 +342,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 <img width="900" alt="Screenshot 2023-06-05 at 12 12 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/6404731d-1218-40a5-8568-01c11f157bfd">
 - Open the Data Clusters folder:
 <img width="899" alt="Screenshot 2023-06-05 at 12 12 13 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/8c50012c-34d0-4ec8-8abe-65d2205c9e3c">
- - Since we have different source localization files for 6-month-olds and 9-month-olds, we have separated the data by clusters based on participant age:
+- Since we have different source localization files for 6-month-olds and 9-month-olds, we have separated the data by clusters based on participant age:
 <img width="901" alt="Screenshot 2023-06-05 at 12 12 30 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/41f8bfdc-2567-4f99-9fdd-7cc7ec1b4500">
 - To the right of File name, select All EEG Files from the drop-down menu, then choose all the files and click Open.
 <img width="896" alt="Screenshot 2023-06-05 at 12 14 27 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5b9afc22-8d32-4d29-b462-6f9145c44396">
@@ -351,7 +351,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 <img width="666" alt="Screenshot 2023-06-05 at 12 16 10 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f9092ec0-14ad-4e4b-a3e2-408faeb3b98d">
 
 7. Browse for the _inverse matrix file_ on your desktop.
- - Go to the folder you created in _Step 1_ of inverse solutions and select **LORETA**. Then click **Open** and proceed to click **Process** at the bottom of the window.
+- Go to the folder you created in _Step 1_ of inverse solutions and select **LORETA**. Then click **Open** and proceed to click **Process** at the bottom of the window.
 <img width="895" alt="Screenshot 2023-06-05 at 12 18 57 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9469a40c-6d06-43f3-bceb-12890b08c02c">
 
 
