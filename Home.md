@@ -6,7 +6,7 @@
 
 Hello! If you landed on this page, you are probably curious about resting-state EEG microstate analysis. Here, we provide a comprehensive tutorial for performing microstate analysis on resting-state EEG data in Cartool (Brunet et al., 2011) – an awesome software that is free and, with our help, pretty easy-to-use.
 
-The [Cartool] software (cartoolcommunity.unige.ch) has been programmed by Denis Brunet, from the Functional Brain Mapping Laboratory (FBMLab), Geneva, Switzerland, and is supported by the Center for Biomedical Imaging (CIBM) of Geneva and Lausanne.
+The [Cartool](cartoolcommunity.unige.ch) software has been programmed by Denis Brunet, from the Functional Brain Mapping Laboratory (FBMLab), Geneva, Switzerland, and is supported by the Center for Biomedical Imaging (CIBM) of Geneva and Lausanne.
 
 Our tutorial uses resting-state EEG data recorded from infants, but it is certainly applicable to resting-state EEG data recorded from most human populations. To make this tutorial accessible to all, we provide detailed descriptions of all steps, screenshots, and videos. We also provide tutorial data that you can work through before conducting microstate analysis on your own data.
 
