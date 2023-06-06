@@ -1,7 +1,7 @@
 <h1 ">Microstate Analysis in Cartool: A Step-By-Step Tutorial </h1>
 <h5>
 
-[INSERT TABLE OF CONTENTS HERE]
+[INSERT SOMETHING HERE]
 
 ## Part 1: Data Preparation 
 
