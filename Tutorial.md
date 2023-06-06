@@ -20,20 +20,20 @@ Before performing microstate analysis, we recommend applying a spatial filter to
 
 Here is an example of one data point from one participant before (left) and after (right) applying the spatial filter:
 
-<img src="https://github.com/jamiegonzalez/idk/assets/131913466/f4a57220-df6d-460b-b44e-f0d9eda589b7" width=50% height=50%>
+<img src="https://github.com/jamiegonzalez/idk/assets/131913466/f4a57220-df6d-460b-b44e-f0d9eda589b7" width=30% height=30%>
 
 You will notice later that there will be opportunities to apply the spatial filter during the microstate analysis steps. However, we prefer to apply the spatial filter before this. Importantly, you should only apply the spatial filter once. If you apply it now, do not apply it again later! 
 
-To apply the spatial filter, go to **Tools** -> **Exporting / Reprocessing Tracks**. Click **Other Filters**. Go to **Spatial Filter** and click **Browse**. Find your channel locations file. Enter the **Sampling Frequency** at the bottom (250 Hz in this tutorial). Press **Ok**. Change the **Filename Infix** if you would like and leave the **Output File Type** as is. Press **Batch Process** and select the file(s) you would like to apply the spatial filter to. 
+To apply the spatial filter, go to **Tools** -> **EEG and Tracks** -> **Exporting / Reprocessing Tracks**. Click **Other Filters**. Go to **Spatial Filter** and click **Browse**. Find your channel locations file. Enter the **Sampling Frequency** at the bottom (250 Hz in this tutorial). Press **Ok**. Change the **Filename Infix** if you would like and leave the **Output File Type** as is. Press **Batch Process** and select the file(s) you would like to apply the spatial filter to. 
 
 1. Launch Cartool and locate the **Tools** option in the top left corner.
-<img width="353" alt="Screenshot 2023-06-03 at 12 19 27 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5d78a7cf-77d3-41d3-b551-757528862c78">
+<img width="250" alt="Screenshot 2023-06-03 at 12 19 27 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5d78a7cf-77d3-41d3-b551-757528862c78">
 
 2. Select **EEG & Tracks** from the menu.
-<img width="345" alt="Screenshot 2023-06-03 at 12 19 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/91ed894a-fe02-4bbf-8412-2b086f701ab4">
+<img width="250" alt="Screenshot 2023-06-03 at 12 19 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/91ed894a-fe02-4bbf-8412-2b086f701ab4">
 
 3. Select **Exporting / Reprocessing Tracks** from the available options. 
-<img width="420" alt="Screenshot 2023-06-03 at 12 19 51 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/602bea6a-a280-4b66-bca0-ca1e6550260c">
+<img width="250" alt="Screenshot 2023-06-03 at 12 19 51 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/602bea6a-a280-4b66-bca0-ca1e6550260c">
 
 4. You should now see this new window on your screen: 
 <img width="668" alt="Screenshot 2023-06-03 at 12 20 41 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4f8b8158-5a94-4048-9df6-0dd5e6526fdc">
