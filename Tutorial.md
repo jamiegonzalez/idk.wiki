@@ -19,7 +19,7 @@ Please keep in mind that this is **FREE** software, and we do not have the resou
 
 <h1 align="center">STEPS</h1>
 
-## Part 1: Data files 
+## Part 1: Data Preparation 
 
 ### Applying a spatial filter:
 1. Launch Cartool and locate the **Tools** option in the top left corner.
@@ -95,7 +95,7 @@ _You will need this file for source localization later on._
 
 ## Part 2: Microstate analysis
 
-### Stage 1:
+### Stage 1: Individual-Level
 1. Launch Cartool on your desktop and locate the **Tool** button positioned at the top left corner of your screen 
 <img width="354" alt="Screenshot 2023-05-27 at 1 34 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f09b250a-c657-4c44-bb8e-5e4c47db2eb5">
 
@@ -155,7 +155,7 @@ _You will need this file for source localization later on._
 
 
 
-### Stage 2:
+### Stage 2: Group-Level
 1. Begin by launching Cartool and locating the **Tools** option in the top left corner of your screen.
 <img width="319" alt="Screenshot 2023-05-31 at 8 33 26 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/eaca3d66-55aa-4641-ba29-c0bf6c7e235b">
 
@@ -207,7 +207,7 @@ _(Hint: When you change the **of** number, you will notice the corresponding Cov
 
 _Once you have completed the aforementioned steps, navigate to the output folder for **Stage 2**. Locate the error file and open it. The highlighted segmentation within this file will be required for **Stage 3**._
 
-### Stage 3:
+### Stage 3: Backfitting
 1. Launch Cartool and locate the **Tools** option in the top left corner
 <img width="347" alt="Screenshot 2023-06-01 at 4 05 04 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e9872cac-5340-4464-bf76-195f137a50d7">
 
@@ -269,7 +269,7 @@ _Hint: When it's unselected, it will appear greyed out like this:_
 
 ## Part 3: Source localization
 
-### Step 1:
+### Step 1: Creating Inverse Solution Matricies 
 _Note: Repeat these steps twice for each age. First for 6-month-olds, then for 9-month-olds._
 
 1. Launch Cartool and locate the **Tools** option in the top left corner. 
@@ -325,7 +325,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 <img width="894" alt="Screenshot 2023-06-03 at 12 57 20 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a9fb86f4-3d5e-4697-9dcb-be09f4e1d42e">
 
 
-### Step 2:
+### Step 2: Computing Results of Inverse Solutions
 1. Launch Cartool and locate the **Tools** option in the top left corner. From the options, select **Inverse Solutions**.
 <img width="346" alt="Screenshot 2023-06-05 at 12 10 18 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/0e7169f8-7739-410d-a0cb-0224fd563f1f">
 
@@ -354,7 +354,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 - Go to the folder you created in _Step 1_ of inverse solutions and select **LORETA**. Then click **Open** and proceed to click **Process** at the bottom of the window.
 <img width="895" alt="Screenshot 2023-06-05 at 12 18 57 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9469a40c-6d06-43f3-bceb-12890b08c02c">
 
-### Step 3:
+### Step 3: Results of Inverse Solutions to Volumes
 1. In the top left corner of your screen, click on **Tools** and select **EEG and Tracks**. 
 <img width="346" alt="Screenshot 2023-06-05 at 12 47 57 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/392ce063-16ac-4acb-b4e5-4f82d2a42443">
 
@@ -379,7 +379,7 @@ _Note that entering a number below 10 will give you the resolution in millimeter
 6. At the bottom of the window, click on **Batch process** and locate the output file from _Step 2_ _(you can either browse for the file or simply drag and drop it into the designated area)_. Finally, click **Open**.
 <img width="888" alt="Screenshot 2023-06-05 at 12 54 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/767150bc-8640-4e96-94fb-d5b4293011bc">
 
-### Step 4:
+### Step 4: Thresholding Results
 1. In the top left corner of your screen, click on **Tools** and select **Inverse Solutions**.
 <img width="346" alt="Screenshot 2023-06-05 at 1 14 46 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/987e3460-eb4b-47ff-b7d4-33eac89a48b5">
 
