@@ -5,7 +5,27 @@
 
 ## Part 1: Data Preparation 
 
-### Applying a spatial filter:
+### Preprocessing
+Our resting-state EEG data were preprocessed in EEGLAB (Delorme & Makeig, 2004) in MATLAB (MathWorks, Natick, MA) using custom scripts. The Data Preprocessing section of this tutorial details our preprocessing pipeline and provides instructions if you wish to use it. You may also use Cartool to preprocess your data, but we do not include a tutorial for this.
+
+### Data Duration
+After your data are preprocessed, you should think about whether you want each participant to have the same duration of data or if you are okay with each participant having different durations of data (assuming when you preprocessed your data you rejected segments). If you prefer the latter, you may have to enter data duration as a covariate in statistical analyses later. For this reason – to limit any potential effects of data duration – we prefer to trim each participant’s data to the same duration.
+
+### Data Format
+Cartool accepts various EEG data formats (see Reference Guide), one of which is BrainVision Analyzer (BVA) format. Using EEGLAB, we convert our data from its native .set file (which is not accepted by Cartool) to BVA’s .dat format (output: .dat, .vhdr, and .vmrk files). We provide a script for this conversion in the Data Preprocessing section.
+
+### Spatial Filter
+Before performing microstate analysis, we recommend applying a spatial filter to the data. This filter is unique to Cartool and is a huge advantage for improving the signal-to-noise of your data. Specifically, it removes topographic outliers and smooths topographies. Cartool’s **Reference Guide** (and the citation below) describes this spatial filter.
+* Michel, C. M., & Brunet, D. (2019). EEG source imaging: a practical review of the analysis steps. *Frontiers in Neurology*, 10, 325. [https://doi.org/10.3389/fneur.2019.00325](https://doi.org/10.3389/fneur.2019.00325)
+
+Here is an example of one data point from one participant before (left) and after (right) applying the spatial filter:
+
+<img src="https://github.com/jamiegonzalez/idk/assets/131913466/f4a57220-df6d-460b-b44e-f0d9eda589b7" width=50% height=50%>
+
+You will notice later that there will be opportunities to apply the spatial filter during the microstate analysis steps. However, we prefer to apply the spatial filter before this. Importantly, you should only apply the spatial filter once. If you apply it now, do not apply it again later! 
+
+To apply the spatial filter, go to **Tools** -> **Exporting / Reprocessing Tracks**. Click **Other Filters**. Go to **Spatial Filter** and click **Browse**. Find your channel locations file. Enter the **Sampling Frequency** at the bottom (250 Hz in this tutorial). Press **Ok**. Change the **Filename Infix** if you would like and leave the **Output File Type** as is. Press **Batch Process** and select the file(s) you would like to apply the spatial filter to. 
+
 1. Launch Cartool and locate the **Tools** option in the top left corner.
 <img width="353" alt="Screenshot 2023-06-03 at 12 19 27 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5d78a7cf-77d3-41d3-b551-757528862c78">
 
@@ -32,11 +52,50 @@
 8. Optionally, you can modify the file name and then either click **Batch Process** or drag the file into the designated area. 
 <img width="670" alt="Screenshot 2023-06-03 at 12 22 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/fe432ccf-d5ac-48fd-a5c2-6012b5c85821">
 
-### Creating a channel locations file:
-_We are providing this file for EGI 129 channel hydrocele geodesic sensor net for 6 to 9-month-old babies._
+### Channel Locations
+You will need a template channel/electrode locations file. This is a file that can be opened in Cartool and includes x, y, and z coordinates as well as channel labels for all EEG channels. Your EEG system should provide these values for your specific EEG net. If you use Magstim-EGI (Electrical Geodesics, Eugene, OR) as we do, you can go [here](https://www.egi.com/knowledge-center/item/71-sensor-position-files-for-visualizing-data-in-third-party-software) to find these values in .sfp format, which you can open with most text editors. The Cartool Community website and Reference Guide includes examples of channel locations files. You can also easily create a channel locations file: 
+1. Open Excel
+2. In the first cell, input the total number of channels
+3. Below the first cell, enter x values in the first column, y values in the second column, x values in the third column, and channel labels in the fourth column, as follows [INSERT SCREENSHOT]
+4. Save your spreadsheet as a .txt file 
+5. Exit out of your spreadsheet and change the file’s extension to .xyz
+6. It should now be able to be read by Cartool
+7. Open it in Cartool and make sure the channel’s locations look reasonable (e.g., looks like a helmet, no holes in the helmet)
 
+This tutorial provides a channel locations file for an infant 128-channel HydroCel Geodesic Sensor Net that was downsampled to 105 channels (see Data Files).
 
-### Coregistering channels to MRI:
+### Viewing Data
+Now that you have a channel locations file and EEG data that are both able to be opened in Cartool, you can view the electrical potential topography at each timeframe. To do this, you will need to “link” the files.
+1. Open the channel locations and EEG data files in one Cartool window
+2. Click on the yellow plus symbol (your cursor should turn into a plus)
+3. First click on the channel locations window and then on the EEG data window (both files should appear in a new “Link Many” window that ends in .lm)
+4. Now the filed are “linked” and you can view the electrical potential topography of each timeframe 
+
+### MRI Files
+To perform source localization of your microstates, which we encourage, but only if you are using a high-density channel net, you will need template MRI template files. If you have individual MRI files, you will be able to get even better source localization estimates. This tutorial, however, focuses on using template MRI files. Later, when performing the source localization, we will comment on how to adapt the method for individual MRI files.
+
+You will need four MRI files (T1-weighted), two of which are optional:
+1. Head: The entire head, before skull-stripping and brain extraction
+2. Brain: Just the brain, after stripping the skull
+3. Grey Matter Mask (Optional): Extract grey matter from the brain
+4. Tissues (Optional): Segmented tissues which may include the scalp, fat, muscle, CSF, blood, eyes, air, the skull, the skull’s compact tissue, the skull’s cancellous tissue (spongy), the skull’s sutures, the brain, grey matter, and white matter.
+
+The grey matter mask is optional because Cartool can extract it. The tissues file is optional because Cartool can estimate tissue boundaries. While optional, it is of course much better to have it.
+
+We provide template MRI files for use with data from 5- to 11-month-old infants (two sets of files; one set for 5-8-month-olds and another for 8-11-month-olds). We downloaded these templates from the [NIH MRI Study of Normal Brain Development](https://www.mcgill.ca/bic/software/tools-data-analysis/anatomical-mri/atlases/nihpd2) (citation below). However, they are of lower quality than adult templates, and it seems that they have not been well reviewed and/or they had too few participants. For example, we noticed that some of the participants were co-registered incorrectly (e.g., appear as a sideways head) and that the brain mask was missing temporal poles. While we have corrected these errors for the templates we include in this tutorial, users must use extreme caution if downloading templates from this link (i.e., please thoroughly check anything you download as this will have major impacts on your source localization).
+* Fonov, V. S., Evans, A. C., McKinstry, R. C., Almli, C. R., & Collins, D. L. (2009). Unbiased nonlinear average age-appropriate brain templates from birth to adulthood. *NeuroImage*, (47), S102. [https://doi.org/10.1016/S1053-8119(09)70884-5](https://doi.org/10.1016/S1053-8119(09)70884-5)
+
+### Coregistering Electrodes to MRI Head
+To perform source localization, we also have to co-register the channel locations file to the MRI head file. Essentially, we “glue” the EEG net to the skull. Cartool has a neat tool for doing this.
+
+Go to **Tools** -> **Electrodes Coordinates and Solution Points** -> Coregistering Electrodes to MRI Head. Leave the preset as is if starting from scratch (which you are if you have not performed a coregistration before). Go to **Source XYZ file** and **Browse** for your channel locations file. Go to the T**arget MRI Head file** and **Browse** for the MRI head file. Then, both will appear in your Cartool window. Now use the **Actions** to get the EEG net in place. It should represent as close as possible the way the net was placed on each participant. Of course, there will be error as each participant’s head is shaped differently and the net was likely not perfectly placed each time. Play around which each function (**Rescale, Translate, Rotate**). The net will hover, but when you press **Glue to Scalp** it will get as close to the skull as possible. If you are happy with the coregistration, click **Browse**, rename the file, and find the folder where you want to save it. Then press Ok. If you are not happy with it, press **Glue to Scalp** again and keep playing around until you get it right.
+
+Note: If you have fiducial channels (i.e., nasion, right and left preauricular points), you can use them to guide the placement. However, after you save the file, open it again in a text editor, and remove the fiducial channels (because they do not contain any recorded EEG data). 
+
+We provide the coregistered channel locations files for each provided set of MRI files (one for the 5-8-month-olds and another for 8-11-month-olds). 
+
+<img src="https://github.com/jamiegonzalez/idk/assets/131913466/9b6a3d5f-f880-46b5-ab1a-d78718c9e366" width=50% height=50%>
+
 _If using **6 to 9 month-olds and our MRI and channel locations files**, this is already done for you and provided._
 1. Start by launching Cartool on your desktop and navigate to the top left corner where you will find the **Tools** option.
 <img width="353" alt="Screenshot 2023-05-26 at 7 12 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b383c74d-76d4-4b12-b209-65bc99030511">
