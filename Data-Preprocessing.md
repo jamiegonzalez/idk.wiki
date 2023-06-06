@@ -5,7 +5,7 @@ Tutorial EEG data were preprocessed using a custom pipeline, developed with micr
 * EEGLAB
 > * Delorme, A., & Makeig, S. (2004). EEGLAB: an open source toolbox for analysis of single-trial EEG dynamics including independent component analysis. *Journal of Neuroscience Methods*, 134(1), 9-21. [https://doi.org/10.1016/j.jneumeth.2003.10.009](https://doi.org/10.1016/j.jneumeth.2003.10.009)
 
-You will also need to add / download the following EEGLAB plugins:
+You will also need to add / download the following EEGLAB plugins (not included in the EEGLAB download):
 * CleanLine
 > * Mullen, T. (2012). NITRC: CleanLine: Tool/Resource Info. [https://www.nitrc.org/projects/cleanline](https://www.nitrc.org/projects/cleanline)
 * TBT
