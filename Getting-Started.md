@@ -1,4 +1,4 @@
-To get started, install Cartool from the [Cartool Community website](https://github.com/jamiegonzalez/idk/wiki/Getting-Started/cartoolcommunity.unige.ch). Cartool is only available on Windows PC (but can be run on Mac with Parallels). The Cartool website details installation instructions, recommended machine configurations, and other relevant information. Cartool is a packaged software; it does not require any coding knowledge!
+To get started, install Cartool from the [Cartool Community website](cartoolcommunity.unige.ch). Cartool is only available on Windows PC (but can be run on Mac with Parallels). The Cartool website details installation instructions, recommended machine configurations, and other relevant information. Cartool is a packaged software; it does not require any coding knowledge!
 
 Microstate analysis is computationally intensive, so we recommend a powerful PC. To give you a sense of what we mean by powerful, here is what we use: A custom-built PC with an AMD Ryzen Threadripper 2950X 16-Core Processor, 6 TB of storage, 64 GB of RAM, and a NVIDIA GeForce RTX 3080 Ti GPU.
 
