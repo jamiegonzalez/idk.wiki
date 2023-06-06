@@ -3,7 +3,7 @@ Tutorial EEG data were preprocessed using a custom pipeline, developed with micr
 **Required Software**
 * MATLAB (MathWorks, Natick, MA)
 * EEGLAB
-> * Delorme, A., & Makeig, S. (2004). EEGLAB: an open source toolbox for analysis of single-trial EEG dynamics including independent component analysis. *Journal of Neuroscience Methods*, 134(1), 9-21.
+> * Delorme, A., & Makeig, S. (2004). EEGLAB: an open source toolbox for analysis of single-trial EEG dynamics including independent component analysis. *Journal of Neuroscience Methods*, 134(1), 9-21. [https://doi.org/10.1016/j.jneumeth.2003.10.009](https://doi.org/10.1016/j.jneumeth.2003.10.009)
 
 You will also need to download the following EEGLAB tools:
 * CleanLine
