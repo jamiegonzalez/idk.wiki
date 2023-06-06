@@ -6,7 +6,7 @@
 ## Part 1: Data Preparation 
 
 ### Preprocessing
-Our resting-state EEG data were preprocessed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) (Delorme & Makeig, 2004) in [MATLAB](https://www.mathworks.com/products/matlab.html) (MathWorks, Natick, MA) using custom scripts. The Data Preprocessing section of this tutorial details our preprocessing pipeline and provides instructions if you wish to use it. You may also use Cartool to preprocess your data, but we do not include a tutorial for this.
+Our resting-state EEG data were preprocessed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) (Delorme & Makeig, 2004) in [MATLAB](https://www.mathworks.com/products/matlab.html) (MathWorks, Natick, MA) using custom scripts. The [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this tutorial details our preprocessing pipeline and provides instructions if you wish to use it. You may also use Cartool to preprocess your data, but we do not include a tutorial for this.
 
 ### Data Duration
 After your data are preprocessed, you should think about whether you want each participant to have the same duration of data or if you are okay with each participant having different durations of data (assuming when you preprocessed your data you rejected segments). If you prefer the latter, you may have to enter data duration as a covariate in statistical analyses later. For this reason – to limit any potential effects of data duration – we prefer to trim each participant’s data to the same duration.
