@@ -13,9 +13,9 @@ Our tutorial uses resting-state EEG data recorded from infants, but it is certai
 Before you get started, we recommend you read our paper. If you use any part of this tutorial for your own work, please give us credit by citing it. [CITATION COMING SOON!]
 
 We also recommend you read the following papers:
-* Brunet, D., Murray, M. M., & Michel, C. M. (2011). Spatiotemporal analysis of multichannel EEG: CARTOOL. Computational intelligence and neuroscience, 2011, 1-15.
-* Khanna, A., Pascual-Leone, A., Michel, C. M., & Farzan, F. (2015). Microstates in resting-state EEG: current status and future directions. Neuroscience & Biobehavioral Reviews, 49, 105-113.
-* Michel, C. M., & Koenig, T. (2018). EEG microstates as a tool for studying the temporal dynamics of whole-brain neuronal networks: a review. Neuroimage, 180, 577-593. 
-* Michel, C. M., & Brunet, D. (2019). EEG source imaging: a practical review of the analysis steps. Frontiers in neurology, 10, 325.
+* Brunet, D., Murray, M. M., & Michel, C. M. (2011). Spatiotemporal analysis of multichannel EEG: CARTOOL. Computational intelligence and neuroscience, 2011, 1-15. [https://doi.org/10.1155/2011/813870](https://doi.org/10.1155/2011/813870)
+* Khanna, A., Pascual-Leone, A., Michel, C. M., & Farzan, F. (2015). Microstates in resting-state EEG: current status and future directions. Neuroscience & Biobehavioral Reviews, 49, 105-113. [https://doi.org/10.1016/j.neubiorev.2014.12.010](https://doi.org/10.1016/j.neubiorev.2014.12.010)
+* Michel, C. M., & Koenig, T. (2018). EEG microstates as a tool for studying the temporal dynamics of whole-brain neuronal networks: a review. Neuroimage, 180, 577-593. [https://doi.org/10.1016/j.neuroimage.2017.11.062](https://doi.org/10.1016/j.neuroimage.2017.11.062)
+* Michel, C. M., & Brunet, D. (2019). EEG source imaging: a practical review of the analysis steps. Frontiers in neurology, 10, 325. [https://doi.org/10.3389/fneur.2019.00325](https://doi.org/10.3389/fneur.2019.00325)
 
 As you work through this tutorial, if you have questions, please submit them to the Issues tab of this GitHub and we will get back to you as soon as possible. For complex consultation needs or if you wish to collaborate on a project, please email Armen Bagdasarov at [abb82@duke.edu](mailto:abb82@duke.edu).
