@@ -5,3 +5,18 @@ a free open-source...
 | :--------------:| :----------------: | :------: | :--: |
 | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-download-outline.png" alt="Getting Started" height="75">](https://ucdavis.box.com/shared/static/f1go6b880w82cle1l53pucvsymcbp4st.zip) | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-paper-outline.png" alt="Data Preprocessing" height="75">](./Scripting-Guide) | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-monitor.png" alt="Tutorial" height="75">](./Videos) | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-help.png" alt="FAQ" height="75">](./Troubleshooting-and-Frequently-Asked-Questions) |
 
+Hello! If you landed on this page, you are probably curious about resting-state EEG microstate analysis. Here, we provide a comprehensive tutorial for performing microstate analysis on resting-state EEG data in Cartool (Brunet et al., 2011) – an awesome software that is free and, with our help, pretty easy-to-use.
+
+The Cartool software ([cartoolcommunity.unige.ch](https://github.com/jamiegonzalez/idk/wiki/Home/cartoolcommunity.unige.ch)) has been programmed by Denis Brunet, from the Functional Brain Mapping Laboratory (FBMLab), Geneva, Switzerland, and is supported by the Center for Biomedical Imaging (CIBM) of Geneva and Lausanne.
+
+Our tutorial uses resting-state EEG data recorded from infants, but it is certainly applicable to resting-state EEG data recorded from most human populations. To make this tutorial accessible to all, we provide detailed descriptions of all steps, screenshots, and videos. We also provide tutorial data that you can work through before conducting microstate analysis on your own data.
+
+Before you get started, we recommend you read our paper. If you use any part of this tutorial for your own work, please give us credit by citing it.[INSERT CITATION]
+
+We also recommend you read the following papers:
+* Brunet, D., Murray, M. M., & Michel, C. M. (2011). Spatiotemporal analysis of multichannel EEG: CARTOOL. Computational intelligence and neuroscience, 2011, 1-15.
+* Khanna, A., Pascual-Leone, A., Michel, C. M., & Farzan, F. (2015). Microstates in resting-state EEG: current status and future directions. Neuroscience & Biobehavioral Reviews, 49, 105-113.
+* Michel, C. M., & Koenig, T. (2018). EEG microstates as a tool for studying the temporal dynamics of whole-brain neuronal networks: a review. Neuroimage, 180, 577-593. 
+* Michel, C. M., & Brunet, D. (2019). EEG source imaging: a practical review of the analysis steps. Frontiers in neurology, 10, 325.
+
+As you work through this tutorial, if you have questions, please submit them to the Issues tab of this GitHub and we will get back to you as soon as possible. For complex consultation needs or if you wish to collaborate on a project, please email Armen Bagdasarov at [abb82@duke.edu](mailto:abb82@duke.edu).
