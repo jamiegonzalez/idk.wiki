@@ -165,6 +165,11 @@ Click **Process**.
 
 #### Stage 1 Outputs
 
+* 4 files for each resampled epoch for each participant 
+* Data file with .ep extension (number of time frames = number of microstates... can link channels to view them), history file with .vrb extension (details), error file with .data extension (optimal solution.... up top Segmentation = X where X = optimal number of micorstates... highlighted), and markers file with .mrk extention (not sure what this is)
+* If 50 epochs, then 200 files per participant 
+* So, if 55 participants = 11,000 files
+* But not big... = only 353 MB
 
 
 
