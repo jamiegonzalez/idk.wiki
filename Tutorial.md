@@ -115,121 +115,75 @@ The net will hover, but when you press **Glue to Scalp** it will get as close to
 <img width="400" alt="net_hover_good" src="https://github.com/jamiegonzalez/idk/assets/131913466/3169e5f5-e3d0-4ad7-95c5-b93df0f0d3cd">
 <img width="400" alt="net_glued" src="https://github.com/jamiegonzalez/idk/assets/131913466/b70fb896-e0a3-43e8-bf91-d0969effa65c">
 
-Note: If you have fiducial channels (i.e., nasion, right and left preauricular points), which we do in the above images (FidNz is the nasion and FidT9 is the left preauricular point), you can use them to guide the placement (it is helpful). However, after you save the file, you must open it again in a text editor, and remove the fiducial channels (because they do not contain any recorded EEG data). This will not affect the other channels. 
+_Note._ If you have fiducial channels (i.e., nasion, right and left preauricular points), which we do in the above images (FidNz is the nasion and FidT9 is the left preauricular point), you can use them to guide the placement (it is helpful). However, after you save the file, you must open it again in a text editor, and remove the fiducial channels (because they do not contain any recorded EEG data). This will not affect the other channels. 
 
 We provide the coregistered 105-channel locations files for each provided set of MRI files, here [INSERT LINK] (one for the 5-8-month-olds and another for 8-11-month-olds). 
 
 ## Part 2: Microstate Analysis
 
+[INSERT DESCRIPTION: That we are doing this one ONE group.]
+
+***
+
 ### Stage 1: Individual-Level
-1. Launch Cartool on your desktop and locate the **Tool** button positioned at the top left corner of your screen 
-<img width="354" alt="Screenshot 2023-05-27 at 1 34 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f09b250a-c657-4c44-bb8e-5e4c47db2eb5">
 
-2. From the list of options, choose **EEG and Tracks**.
-<img width="347" alt="Screenshot 2023-05-27 at 1 34 28 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/68c2ac16-a3c5-4bd0-a8f0-52ae6326cb8d">
+The first stage of microstate analysis is performed at the individual-level. [INSERT DESCRIPTION OF WHAT THIS STEP IS DOING]
 
-3. A new menu will appear. Select **Segmentation of EEG files**.
-<img width="425" alt="Screenshot 2023-05-27 at 1 34 53 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/84318076-8bbf-48dd-9324-ae23bc17881d">
+Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG Files**
 
-4. You should now see this window displayed on your screen. 
-<img width="670" alt="Screenshot 2023-05-27 at 1 35 15 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4563d0f5-270b-438b-9bf0-a404a073c3d5">
- 
-5. Beside **File Presets**, you will find an arrow. Click on the arrow and select **Resting States / First Stage of Individual(s) / Resampling** from the dropdown menu options.
-<img width="671" alt="Screenshot 2023-05-27 at 1 36 04 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b13cf6a8-9547-44c2-971d-f478fd20d0b1">
+In the **File Presets** drop-down, select one of the following:
+1. Resting / First Stage on Individual(s) / Entire Dataset
+2. Resting / First Stage on Individual(s) / Resampling (RECOMMENDED)
 
-6. Within the **File Presets** section, find the **Segmenting Groups of Files** area. Click on the **Add New Group of Files** button. 
-<img width="672" alt="Screenshot 2023-05-27 at 1 37 06 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b503c744-16cc-4226-81c8-40290cfb6ee6">
+[EXPLAIN ENTIRE DATASET VS. RESAMPLING APPROACH]
 
-7. On your desktop, locate and click on the filtered files, then press the **Open** button.
-<img width="897" alt="Screenshot 2023-05-27 at 1 40 33 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/139dc962-c3a3-4354-9531-5f76a5e2d228">
-<img width="898" alt="Screenshot 2023-05-27 at 1 37 56 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4c783074-3621-41b6-9e4f-fbb6bcd0680e">
+In the **(1) Segmenting Groups of Files** section, click **Add New Group of Files** and load your preprocessed and spatially filtered EEG data files.
 
-8. In the **Epochs** section, locate **Resampled Epochs**.
-<img width="660" alt="Screenshot 2023-05-27 at 1 42 15 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/39464f96-f9d3-4fa4-937e-fd26628f5fa7">
+In the **(2) Epochs** section, next to **Resampled Epochs**, which should be selected, enter the number of **Epochs** as **50** and adjust the number of time frames (**TF**) so that you are **Covering** at least **95% Data**. We like to get to **Covering 99.9% Data**. The number of time frames will depend on the duration of your data. For example, with 5 minutes of data, we need **50 Epochs, of 10000 [TF], Covering 99.9% Data**. If you chose to perform Stage 1 on the Entire Dataset, ignore this section.
 
+[EXPLAIN WHAT THIS ALL MEANS]
 
-9. Adjust the values in this section. Set the **Epochs** to 50, and modify the **of** value so that it covers above 95% of the data, preferably closer to 99%. _(Hint: When you change the **of** number, you will notice the corresponding **Covering _% data** number changing)._
-<img width="665" alt="Screenshot 2023-05-27 at 1 42 47 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/3fd26619-2612-41f7-b5a3-2a312f1adccd">
+In the **(3) Files Options** section, click **Browse** to set the location of where you want to save the results of Stage 1. Strangely, after selecting your file path, sometimes the number of Epochs above changes. If this happens, change it back to 50.
 
+<img width="400" alt="stage_1_1" src="https://github.com/jamiegonzalez/idk/assets/131913466/407ee5f1-c9ae-4621-a0aa-d59a10e66ec0">
 
-10. In the **File Options** section, click on **Browse**.
-<img width="662" alt="Screenshot 2023-05-27 at 1 43 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/d4ba0e2f-fca8-4d6f-bf2d-25a3e6087879">
+Click **Next**.
 
-11. Navigate to a desired folder and save the file as "Stage 1" or choose a name of your preference. Then, click **Open**.
-<img width="895" alt="Screenshot 2023-05-27 at 1 44 16 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/1d6fecf4-dec7-4b28-83cc-a8bdfcaab8f1">
+In the **Computation Presets** drop-down, select **EEG / Surface / Rest. States / Individuals / K-Means (recommended)**.
 
-12. Now, return to the **Epochs** section and make adjustments if the numbers you modified in _Step 9_ have changed.
-<img width="660" alt="Screenshot 2023-05-27 at 1 44 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/eaeb6c27-9853-4d18-80d0-189849b9889a">
+[EXPLAIN THIS VS. OTHER OPTIONS]
 
+In the **(1) Data Preprocessing** section, deselect the Spatial Filter because we already applied it earlier. Also, deselect **But Excluding Bad Epochs** because you should have already excluded any bad epochs during preprocessing. If you only only marked bad epochs during preprocessing, but did not remove them, then you should keep this option selected and provide marker information.
 
-13. Proceed by clicking **Next**. 
-<img width="660" alt="Screenshot 2023-05-27 at 1 47 44 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9491a6fc-b3c9-4fb2-8cec-61369a6cd44b">
+In the **(2) Clustering Parameters** section, do not change anything unless you do not want to use K-Means. While you technically can use T-AAHC, we always recommend K-Means for resting-state data. This is why T-AAHC is not an option in the presets drop-down for resting-state, but you can change this here if you would like.
+
+In the **(3) Temporal Postprocessing** section, do not change anything either.
+
+<img width="400" alt="stage_1_2" src="https://github.com/jamiegonzalez/idk/assets/131913466/28ff344f-9de3-44b6-92a9-41dd73ff0414">
+
+Click **Process**.
+
+#### Stage 1 Outputs
 
 
-14. To the right of **Computation Presets**, you will find an arrow button. Click on it.
-<img width="664" alt="Screenshot 2023-05-27 at 1 49 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/176f9dfa-c74e-43dd-b850-86a435508d34">
 
 
-15. From the dropdown menu, select the _third_ option, which is **EEG / Surface / Rest. States / Individuals / K-Means (recommended)**.
-<img width="653" alt="Screenshot 2023-05-27 at 1 50 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/066b9a32-4658-40c4-892b-d9699f874496">
-
-16. Under **Data Processing**, deselect the **Spatial Filter, using XYZ file** option. Additionally, unselect **But excluding bad epochs**.  _Note: Your spatial filter has already been applied._
-<img width="664" alt="Screenshot 2023-05-27 at 1 49 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9b2499a6-ab50-4979-b281-a1c91ba5b7b6">
-
-17. Finally, click **Process** to initiate the computation.
-<img width="666" alt="Screenshot 2023-05-27 at 1 56 12 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e8ce1254-de9e-487c-b3c0-3b3fe6545994">
-
+***
 
 
 ### Stage 2: Group-Level
-1. Begin by launching Cartool and locating the **Tools** option in the top left corner of your screen.
-<img width="319" alt="Screenshot 2023-05-31 at 8 33 26 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/eaca3d66-55aa-4641-ba29-c0bf6c7e235b">
 
-2. From there, navigate to **EEG and tracks**. 
-<img width="342" alt="Screenshot 2023-05-31 at 8 34 10 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/6c0fe0d3-dff8-4b3f-8d0b-c79aaa282201">
+The second stage of microstate analysis is performed at the group-level. [INSERT DESCRIPTION OF WHAT THIS STEP IS DOING]
 
-3. Select **Segmentation of EEG Files**.
-<img width="421" alt="Screenshot 2023-05-31 at 8 34 41 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/dad16674-b5d9-4f36-93c1-96c7d7930541">
+Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG Files**
 
-4. This will open a window that looks like this:
-<img width="669" alt="Screenshot 2023-05-31 at 8 35 13 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c855d12c-6326-473c-b5fd-82c6d2aa56d4">
+In the **File Presets** drop-down, select one of the following:
+1. Resting / Second Stage on Group(s) / Entire Dataset
+2. Resting / Second Stage on Group(s) / Resampling (RECOMMENDED)
 
-5. Proceed by clicking the arrow to the right of **File Presets** and choose **Resting States / Second Stage of Group(s) / Resampling** from the dropdown menu.
-<img width="671" alt="Screenshot 2023-05-31 at 8 35 49 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/7ed00654-1b75-4f92-ad02-469069ed752c">
+[EXPLAIN ENTIRE DATASET VS. RESAMPLING APPROACH... SAME AS ABOVE]
 
-6. Within the **Segmenting Groups of Files** section, select **Add New Group of Files**. 
-<img width="669" alt="Screenshot 2023-05-31 at 8 36 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4df8e369-25f3-41b5-9edf-86ffacb8a560">
-
-7. Now, on your desktop, access the folder where you saved the files from _Stage 1 of Microstate Analysis_. 
-<img width="898" alt="Screenshot 2023-05-31 at 8 37 02 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2c4c2adf-9e00-418e-a299-890ce15bd8cd">
-
-8. Choose all the _EEG files_ in that folder and click **Open**. 
-<img width="895" alt="Screenshot 2023-05-31 at 9 32 45 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f19c4700-e9f5-470c-90b9-14894174a89c">
-
-9. In the **Epochs** section, locate **Resampled Epochs** 
-<img width="662" alt="Screenshot 2023-05-31 at 8 41 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/ffb644c7-504f-495a-aae4-4b6a981260dc">
-
-10. Adjust the values in this section. Set the **Epochs** to 100, and modify the **of** value so that it covers above 95% of the data, preferably closer to 99%.
-_(Hint: When you change the **of** number, you will notice the corresponding Covering % data number changing)._
-<img width="663" alt="Screenshot 2023-05-31 at 8 41 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c6c0ce24-6a97-484c-a9e3-827594209548">
-
-11. Proceed to the **File Options** section, and next to **Output Base File Name**, select **Browse**. 
-<img width="663" alt="Screenshot 2023-05-31 at 8 41 42 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2af190d1-12fd-46d9-b8d8-bac862909f6a">
-
-12. Select your output location and label it as **Stage 2**. 
-<img width="889" alt="Screenshot 2023-05-31 at 8 42 06 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5c877392-758d-48cc-af23-77c8271f403b">
-
-13. Click **Next**. 
-<img width="672" alt="Screenshot 2023-05-31 at 8 42 25 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/93a4e8e7-8775-49da-984a-3287a19694b7">
-
-14. You should now see this pop-up screen:
-<img width="672" alt="Screenshot 2023-05-31 at 8 42 25 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/29ff868e-2c98-4fb9-b0dc-981bd3ace9e3">
-
-15. Next to **Computation Presets** select **EEG / Surface / Rest. States / Grand Clust. / K-Means** from the dropdown menu. 
-<img width="653" alt="Screenshot 2023-05-31 at 8 43 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2ef89c1e-e315-4469-8cac-293ce2221e4b">
-
-16. Finally, click **Process**. 
-<img width="672" alt="Screenshot 2023-05-31 at 8 43 34 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f8d0f4cc-a76d-4d40-aa17-cb853d045c77">
+...
 
 _Once you have completed the aforementioned steps, navigate to the output folder for **Stage 2**. Locate the error file and open it. The highlighted segmentation within this file will be required for **Stage 3**._
 
@@ -290,7 +244,7 @@ _Hint: When it's unselected, it will appear greyed out like this:_
 <img width="664" alt="Screenshot 2023-06-01 at 4 15 31 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e03d8b4d-8911-4dda-99a1-b30696bc81b3">
 
 
-
+***
 
 
 ## Part 3: Source localization
