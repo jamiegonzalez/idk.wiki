@@ -98,57 +98,28 @@ We provide template MRI files for use with data from 5- to 11-month-old infants 
 * Fonov, V. S., Evans, A. C., McKinstry, R. C., Almli, C. R., & Collins, D. L. (2009). Unbiased nonlinear average age-appropriate brain templates from birth to adulthood. *NeuroImage*, (47), S102. [https://doi.org/10.1016/S1053-8119(09)70884-5](https://doi.org/10.1016/S1053-8119(09)70884-5)
 
 ### Coregistering Electrodes to MRI Head
-To perform source localization, we also have to co-register the channel locations file to the MRI head file. Essentially, we “glue” the EEG net to the skull. Cartool has a neat tool for doing this.
+To perform source localization, you also have to co-register the channel locations file to the MRI head file. Essentially, we “glue” the EEG net to the skull. Cartool has a neat tool for doing this.
 
-Go to **Tools** -> **Electrodes Coordinates and Solution Points** -> Coregistering Electrodes to MRI Head. Leave the preset as is if starting from scratch (which you are if you have not performed a coregistration before). Go to **Source XYZ file** and **Browse** for your channel locations file. Go to the T**arget MRI Head file** and **Browse** for the MRI head file. Then, both will appear in your Cartool window. Now use the **Actions** to get the EEG net in place. It should represent as close as possible the way the net was placed on each participant. Of course, there will be error as each participant’s head is shaped differently and the net was likely not perfectly placed each time. Play around which each function (**Rescale, Translate, Rotate**). The net will hover, but when you press **Glue to Scalp** it will get as close to the skull as possible. If you are happy with the coregistration, click **Browse**, rename the file, and find the folder where you want to save it. Then press Ok. If you are not happy with it, press **Glue to Scalp** again and keep playing around until you get it right.
+Go to **Tools** -> **Electrodes Coordinates and Solution Points** -> **Coregistering Electrodes to MRI Head**. Leave the preset as is if starting from scratch (which you are if you have not performed a coregistration before). Go to **Source XYZ file** and **Browse** for your channel locations file. Go to the **Target MRI Head file** and **Browse** for the MRI head file. Then, both will appear in your Cartool window together with the net placed poorly on the head. 
 
-Note: If you have fiducial channels (i.e., nasion, right and left preauricular points), you can use them to guide the placement. However, after you save the file, open it again in a text editor, and remove the fiducial channels (because they do not contain any recorded EEG data). 
+<img width="500" alt="poor_coreg" src="https://github.com/jamiegonzalez/idk/assets/131913466/27dbc87d-c8b0-4360-9d48-1e2fb6283ff1">
 
-We provide the coregistered channel locations files for each provided set of MRI files (one for the 5-8-month-olds and another for 8-11-month-olds). 
+Clearly this is not how we want the net placed on the head.
 
-<img src="https://github.com/jamiegonzalez/idk/assets/131913466/9b6a3d5f-f880-46b5-ab1a-d78718c9e366" width=50% height=50%>
+So, now we use the **Actions** to get the EEG net in place. It should represent as close as possible the way the net was placed on each participant. Of course, there will be error as each participant’s head is shaped differently and the net was likely not perfectly placed each time. Play around which each function (**Rescale, Translate, Rotate**). 
 
-_If using **6 to 9 month-olds and our MRI and channel locations files**, this is already done for you and provided._
-1. Start by launching Cartool on your desktop and navigate to the top left corner where you will find the **Tools** option.
-<img width="353" alt="Screenshot 2023-05-26 at 7 12 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b383c74d-76d4-4b12-b209-65bc99030511">
+<img width="500" alt="coreg_hover" src="https://github.com/jamiegonzalez/idk/assets/131913466/cb38a34f-d823-40e6-a9fa-7d36639013e3">
 
-2. Select **Electrode Coordinates and Solution Points** from the dropdown menu. 
-<img width="320" alt="Screenshot 2023-05-26 at 7 12 58 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5e881e87-c274-4ca6-97c1-effd9589c0f3">
+The net will hover, but when you press **Glue to Scalp** it will get as close to the skull as possible. If you are happy with the coregistration, click **Browse**, rename the file, and find the folder where you want to save it. Then press Ok. If you are not happy with it, press **Glue to Scalp** again and keep playing around until you get it right.
 
-3. Choose **Co-registering electrodes to MRI head** from the available options. 
-<img width="341" alt="Screenshot 2023-05-26 at 7 13 51 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/258e17c4-4b5e-4ad4-9c50-ebd6560a0f42">
+<img width="400" alt="net_hover_good" src="https://github.com/jamiegonzalez/idk/assets/131913466/3169e5f5-e3d0-4ad7-95c5-b93df0f0d3cd">
+<img width="400" alt="net_glued" src="https://github.com/jamiegonzalez/idk/assets/131913466/b70fb896-e0a3-43e8-bf91-d0969effa65c">
 
-4. This action will open a pop-up window for you. Ensure that the presets are set to **Interactive Coregistration - Starting from scratch**.
-<img width="672" alt="Screenshot 2023-05-26 at 7 15 55 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4843c4a8-d32c-4bd9-94a1-d28374e7adf9">
+Note: If you have fiducial channels (i.e., nasion, right and left preauricular points), which we do in the above images (FidNz is the nasion and FidT9 is the left preauricular point), you can use them to guide the placement (it is helpful). However, after you save the file, you must open it again in a text editor, and remove the fiducial channels (because they do not contain any recorded EEG data). This will not affect the other channels. 
 
-5. Locate the **Browse** button next to **Source XYZ file** and click on it. 
-<img width="668" alt="Screenshot 2023-05-26 at 7 17 22 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a64b52d8-900b-4e8a-9382-91bbd8005985">
+We provide the coregistered 105-channel locations files for each provided set of MRI files, here [INSERT LINK] (one for the 5-8-month-olds and another for 8-11-month-olds). 
 
-6. On your desktop, find and select the channel locations file that you created earlier.
-<img width="941" alt="Screenshot 2023-05-26 at 7 17 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a3c07190-eb40-40e3-a549-fbe64c7bb715">
-
-7. Directly below **Source XYZ file**, there is a **Target MRI Head file** option with another **Browse** button. Click on it.
-<img width="671" alt="Screenshot 2023-05-26 at 7 18 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e380752b-899e-42a2-b49f-0c3d93a70294">
-
-8. Locate and open the **MRI head file**. 
-<img width="943" alt="Screenshot 2023-05-26 at 7 17 55 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e9a2869a-bee4-4845-8806-8061edea5cd1">
-
-9. Your screen should now display the following:
-<img width="653" alt="Screenshot 2023-05-26 at 7 19 16 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/38489be1-7fe6-4c87-873f-726d00f3d182">
-
-10. In the **Actions** section, adjust the EEG cap to properly fit the head. 
-<img width="656" alt="Screenshot 2023-05-26 at 7 27 18 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b7440897-a111-434b-85b6-7b9da429dd37">
-
-11. Once adjusted correctly, it should resemble the image shown below:
-<img width="692" alt="Screenshot 2023-05-26 at 7 29 54 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/574c0745-8577-4ac7-ae23-6f15369b3ad4">
-
-11. Finally, click on **Browse** in the **Output** section to save the file.
-_You will need this file for source localization later on._ 
-<img width="669" alt="Screenshot 2023-05-26 at 7 30 35 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/23e9a54a-935a-4bb8-89ad-ad00a5278b11">
-<img width="662" alt="Screenshot 2023-05-26 at 7 31 06 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2f269220-41a7-4b20-97a2-6e296e703d96">
-
-
-## Part 2: Microstate analysis
+## Part 2: Microstate Analysis
 
 ### Stage 1: Individual-Level
 1. Launch Cartool on your desktop and locate the **Tool** button positioned at the top left corner of your screen 
