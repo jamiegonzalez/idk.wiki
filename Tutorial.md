@@ -121,7 +121,7 @@ We provide the coregistered 105-channel locations files for each provided set of
 
 ## Part 2: Microstate Analysis
 
-[INSERT DESCRIPTION: That we are doing this one ONE group.]
+This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old infants in 3 stages + source localization.
 
 ***
 
@@ -132,7 +132,7 @@ The first stage of microstate analysis is performed at the individual-level. For
 Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG Files**
 
 In the **File Presets** drop-down, select one of the following:
-1. **Resting / First Stage on Individual(s) / Entire Dataset**
+1. Resting / First Stage on Individual(s) / Entire Dataset
 2. **Resting / First Stage on Individual(s) / Resampling** (RECOMMENDED)
 
 We recommend the resampling approach, which improves the results of K-means clustering. This approach is described in Cartool's Reference Guide, including reasons for why you should use it.
@@ -175,19 +175,48 @@ In this tutorial, we chose to have 50 epochs during resampling, which means each
 
 ### Stage 2: Group-Level
 
-The second stage of microstate analysis is performed at the group-level. [INSERT DESCRIPTION OF WHAT THIS STEP IS DOING]
+The second stage of microstate analysis is performed at the group-level. An optimal set of microstates is identified for the group. 
 
 Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG Files**
 
 In the **File Presets** drop-down, select one of the following:
 1. Resting / Second Stage on Group(s) / Entire Dataset
-2. Resting / Second Stage on Group(s) / Resampling (RECOMMENDED)
+2. **Resting / Second Stage on Group(s) / Resampling** (RECOMMENDED)
 
-[EXPLAIN ENTIRE DATASET VS. RESAMPLING APPROACH... SAME AS ABOVE]
+In the **(1) Segmenting Groups of Files** section, click **Add New Group of Files** and load all of the data files (the ones with a **.ep** extension) that are in your Stage 1 results folder. In our tutorial data, this is 2750 files (i.e., 50 resampled epochs x 55 participants in Stage 1 = 2750 files).
 
-...
+In the **(2) Epochs** section, next to **Resampled Epochs**, again, we recommend the resampling approach:
+* **Epochs** = 100 (always)
+* **Time frames** **[TF]** = 1000 (dependent on your data; here 1000 gives us **Covering 99.9% Data***)
 
-_Once you have completed the aforementioned steps, navigate to the output folder for **Stage 2**. Locate the error file and open it. The highlighted segmentation within this file will be required for **Stage 3**._
+In the **(3) Files Options** section, click **Browse** to set the path of where you want to save the results of Stage 2.
+
+<img width="400" alt="stage_2_1" src="https://github.com/jamiegonzalez/idk/assets/131913466/b565e4ff-e14c-4ace-ae99-a2a12abdfbb8">
+
+We are not done yet! Click **Next**.
+
+In the **File Presets** drop-down, select **EEG / Surface / Rest. States / Grand Clust. / K-Means**.
+
+Now, **Whole Data** is selected, meaning that all the data that was produced in Stage 1 will be used in this stage. Nothing else needs to be touched.
+
+<img width="400" alt="stage_2_2" src="https://github.com/jamiegonzalez/idk/assets/131913466/baf721de-2334-4af3-a064-05f21251ccc7">
+
+Click **Process**.
+
+#### Stage 2 Outputs
+
+After the computation is done, the location you specified will contain a folder with one folder called **Resampling**, one **.data** file, and several **.ep** files.
+1. The **Resampling** folder will contain - similar to the outputs of Stage 1 - four files per resampled epoch
+2. The **.data** file will contain the optimal microstate solution
+
+<img width="400" alt="stage_2_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/97645ce9-47a1-4e70-a6fa-0888b449d06a">
+
+* At the top of this window, it says **Segmentation = 5**. This means that the optimal microstate solution was 5 microstates. The 5 microstate solution is also highlighted in red. You can click on the other two solutions and you will see the segmentation number change as well as the MetaCrit, which is discussed in Cartool's Reference Guide. 
+
+3. The **.ep** files are the different microstate solutions
+* Since the optimal solution is 5 microstates, the only one of these files that we care about is the one ending in **Resampled.05.(05).ep**
+
+***
 
 ### Stage 3: Backfitting
 1. Launch Cartool and locate the **Tools** option in the top left corner
