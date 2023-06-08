@@ -164,10 +164,10 @@ Click **Process**.
 #### Stage 1 Outputs
 
 After the computation is done, the location you specified will contain a folder with four files for each resampled epoch for each participant (or just four files for each participant if you did not use the resampling approach).
-1. Data file with .ep extension (contains the identified optimal microstate)
-2. Verbose (history/information) file with .vrb extension (tells you what was done; inputs)
-3. Error file with .data extention (optimal microstate solution)
-4. Markers file with .mrk extention (ignore this)
+1. Data file with **.ep** extension (contains the identified optimal microstate)
+2. Verbose (history/information) file with **.vrb** extension (tells you what was done; inputs)
+3. Error file with **.data** extension (tells you how many microstates was optimal... more on this later during Stage 2)
+4. Markers file with **.mrk** extension (ignore this; not important)
 
 In this tutorial, we chose to have 50 epochs during resampling, which means each participant should have 200 files. Since we have 55 participants, this will result in 11,000 files. Do not worry - these files are tiny! All together, the folder takes up only 353 MB. 
 
