@@ -4,6 +4,8 @@
 | :--------------:| :----------------: | :------: | :--: |
 | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-download-outline.png" alt="Getting Started" height="75">](https://ucdavis.box.com/shared/static/f1go6b880w82cle1l53pucvsymcbp4st.zip) | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-paper-outline.png" alt="Data Preprocessing" height="75">](./Scripting-Guide) | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-monitor.png" alt="Tutorial" height="75">](./Videos) | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-help.png" alt="FAQ" height="75">](./Troubleshooting-and-Frequently-Asked-Questions) |
 
+<img align="right" width="300" alt="baby_each"  src="https://github.com/jamiegonzalez/idk/assets/131913466/e62dc001-2883-4108-a8fa-5b12d93e6841">
+
 Hello! If you landed on this page, you are probably curious about resting-state EEG microstate analysis. Here, we provide a comprehensive tutorial for performing microstate analysis on resting-state EEG data in Cartool (Brunet et al., 2011) – an awesome software that is free and, with our help, pretty easy-to-use.
 
 The [Cartool](https://sites.google.com/site/cartoolcommunity/) (cartoolcommunity.unige.ch) software has been programmed by Denis Brunet, from the Functional Brain Mapping Laboratory (FBMLab), Geneva, Switzerland, and is supported by the Center for Biomedical Imaging (CIBM) of Geneva and Lausanne.
@@ -19,3 +21,5 @@ We also recommend you read the following papers:
 * Michel, C. M., & Brunet, D. (2019). EEG source imaging: a practical review of the analysis steps. *Frontiers in Neurology*, 10, 325. [https://doi.org/10.3389/fneur.2019.00325](https://doi.org/10.3389/fneur.2019.00325)
 
 As you work through this tutorial, if you have questions, please submit them to the Issues tab of this GitHub and we will get back to you as soon as possible. For complex consultation needs or if you wish to collaborate on a project, please email Armen Bagdasarov at [abb82@duke.edu](mailto:abb82@duke.edu).
+
+
