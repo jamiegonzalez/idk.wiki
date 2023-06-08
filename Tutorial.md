@@ -211,10 +211,15 @@ After the computation is done, the location you specified will contain a folder 
 
 <img width="400" alt="stage_2_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/97645ce9-47a1-4e70-a6fa-0888b449d06a">
 
-* At the top of this window, it says **Segmentation = 5**. This means that the optimal microstate solution was 5 microstates. The 5 microstate solution is also highlighted in red. You can click on the other two solutions and you will see the segmentation number change as well as the MetaCrit, which is discussed in Cartool's Reference Guide. 
+* At the top of this window, it says **Segmentation = 5** **MetaCrit = 1**. This means that the optimal microstate solution was 5 microstates. The 5 microstate solution is also highlighted in red. You can click on the other two solutions and you will see the segmentation number change as well as the **MetaCrit**, which is discussed in Cartool's Reference Guide. 
 
 3. The **.ep** files are the different microstate solutions
 * Since the optimal solution is 5 microstates, the only one of these files that we care about is the one ending in **Resampled.05.(05).ep**
+* You can open this file in a new Cartool window and _link_ it to your channel locations file to view the 5 microstates
+
+<img width="700" alt="stage_2_4" src="https://github.com/jamiegonzalez/idk/assets/131913466/5c647286-2c25-42f7-89f2-b0c9fd63cefd">
+
+* Here, when I linked the two files, I then highlighted the entire left window with my cursor (you can see it is highlighted in red), and in the right window, I selected the 2D symbol and the 10th symbol (which looks like a few microstates partially overlapping each other and three dots on top of them) to display all five microstates at the same time. These are our group-level microstates! All that is left is to _backfit_ them onto the original data (Stage 3).
 
 ***
 
