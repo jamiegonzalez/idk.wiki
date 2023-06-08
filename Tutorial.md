@@ -129,7 +129,7 @@ This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old
 
 The first stage of microstate analysis is performed at the individual-level. For each participant, an optimal set of microstates is identified (either one set if you select the entire dataset approach or many sets if you select the resampling approach below). 
 
-Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG Files**
+Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG files**
 
 In the **File Presets** drop-down, select one of the following:
 1. Resting / First Stage on Individual(s) / Entire Dataset
@@ -177,7 +177,7 @@ In this tutorial, we chose to have 50 epochs during resampling, which means each
 
 The second stage of microstate analysis is performed at the group-level. An optimal set of microstates is identified for the group. 
 
-Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG Files**
+Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG files**
 
 In the **File Presets** drop-down, select one of the following:
 1. Resting / Second Stage on Group(s) / Entire Dataset
@@ -225,61 +225,47 @@ After the computation is done, the location you specified will contain a folder 
 ***
 
 ### Stage 3: Backfitting
-1. Launch Cartool and locate the **Tools** option in the top left corner
-<img width="347" alt="Screenshot 2023-06-01 at 4 05 04 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e9872cac-5340-4464-bf76-195f137a50d7">
 
-2. Select **EEG and Tracks** from the menu.
-<img width="341" alt="Screenshot 2023-06-01 at 4 05 41 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/d8c66368-a34b-4146-b2f3-a0e234520d38">
+The third stage of microstate analysis is performed at the individual-level. The optimal set of microstates that we identified for the group - the result of Stage 2 - can now be back-fit or back-projected to the original spatially-filtered data of each participant. This procedure results in a spreadsheet with values of each microstate's temporal properties for each participant. 
 
-3. In the new window that appears, choose **Fitting templates to EEG files**. 
-<img width="419" alt="Screenshot 2023-06-01 at 4 05 59 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/453ebd66-3194-4e48-ba30-eea473841379">
+Go to **Tools** -> **EEG and Tracks** -> **Fitting templates to EEG files**
 
-4. A new window will open. Navigate to the **Templates to Fit** section and click on **Browse**.
-<img width="669" alt="Screenshot 2023-06-01 at 4 07 45 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/7af46510-7cb1-40ae-84d6-5411f9a75f95">
+In the **(1) Template to Fit** section, click **Browse** next to **Fit with Templates from File** and find your **.ep** file with the optimal number of microstates (it should be in your Stage 2 outputs folder). In this tutorial, this is the file ending in **Resampled.05.(05).ep**.
 
-5. Locate your output file from _Stage 2_ on your desktop and click **Open**.
-<img width="902" alt="Screenshot 2023-06-01 at 4 08 40 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/decde438-a15b-4546-bd9b-d405ed4e24c8">
+In the **(2) Groups of Files to be Fitted** section, click **Add New Group of Files** and find your original spatially-filtered EEG data. Select all of the files (here we have 55) and click **Open**.
 
-<img width="898" alt="Screenshot 2023-06-01 at 4 09 07 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9f9cb5f0-bc51-4265-b070-3efb7d793a30">
+Do not do anything in the **(3) Epochs to fit** section.
 
-6. Under the **Groups of Files to be Fitted** section, click on **Add New Group of Files**. 
-<img width="669" alt="Screenshot 2023-06-01 at 4 09 43 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2f7b5e64-7f1b-4d10-9b4f-564173db2931">
+In the **(4) Output Options** section, click **Browse** to set the path of where you want to save the results of Stage 3.
 
-7. Open the original files from _Stage 1 of Microstate Analysis_ on your desktop after the _spatial filter_ was applied. 
-<img width="898" alt="Screenshot 2023-06-01 at 4 10 25 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4345dd07-031d-4563-a416-4bcd59654b88">
+<img width="400" alt="stage_3_1" src="https://github.com/jamiegonzalez/idk/assets/131913466/a3a97cb1-d434-4ec4-b041-a7e396c6ddb4">
 
-<img width="902" alt="Screenshot 2023-06-01 at 4 10 39 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/99361182-bd8e-4889-a49c-4c254c877b5b">
+Click **Next**.
 
-8. In the **Output Options** section, click the **Browse** button next to **Output Base File Name**.
-<img width="666" alt="Screenshot 2023-06-01 at 4 11 58 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/515b134f-584a-4880-b0fb-5bb51e027192">
+In the **File Presets** drop-down, select **EEG / Surface / Spontaneous**. This preset will back-fit the microstates on all time points. 
 
-9. Name the output file as **Stage 3** and click **Open**, then proceed by clicking **Next**. 
-<img width="899" alt="Screenshot 2023-06-01 at 4 12 12 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/01085391-6fa9-4b44-8064-0cc0f7d58c37">
+In **(1) Data Preprocessing**, de-select the *Spatial Filter, using XYZ file**, which is preselected. We already applied the spatial filter before we even began the microstate analysis, so we do not need to do it again. Leave everything else as is in this section and in the **(2) Labeling Parameters** section.
 
-10. You should now see this new window on your screen:
-<img width="670" alt="Screenshot 2023-06-01 at 4 12 34 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a517691f-8a47-447b-a1d9-934a3449de7e">
+In the **(3) Temporal Postprocessing** section, select **Rejecting Small Segments** so that both **Segments Temporal Smoothing** and **Rejecting Small Segments** are selected. Now, the number you enter for both **Window Half Size** and **Shorter or equal to** boxes will be the same. In fact, when you change the first one, the second one should change too. This number will depend partially on your data's sampling rate and the minimum duration of time for which you believe a microstate is a microstate. For example, we believe a microstate is not a microstate if it is shorter than 30 ms. The number we enter in these two boxes is therefore 8 because our sampling rate is 250 Hz or 1 data point for every 4 ms. If we enter 8, that means microstates shorter than 32 ms will be rejected (the first half will go to the preceding microstate and the second half will go to the proceeding microstate). Also, the sliding window for temporal smoothing will be 32 ms as well. Leave the **Strength (Besag factor)** as is (should be automatically 10). Additional information about temporal postprocessing can be found in Cartool's Reference Guide. 
 
-11. Next to **Presets**, choose **EEG / Surface / Spontaneous** from the dropdown menu.
-<img width="657" alt="Screenshot 2023-06-01 at 4 12 55 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/fba15757-4c32-404c-88e6-e71bc2017836">
+<img width="400" alt="stage_3_2" src="https://github.com/jamiegonzalez/idk/assets/131913466/0ea323a0-7d1c-4c63-a975-f0a1486b682f">
 
-12. Locate the **Data Processing** section and UNSELECT **Spatial Filter, using XYZ file**. 
-<img width="663" alt="Screenshot 2023-06-01 at 4 13 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/ac66679a-8315-4a14-b1a7-b8f2f53cb153">
+Click **Next**.
 
-_Hint: When it's unselected, it will appear greyed out like this:_
-<img width="667" alt="Screenshot 2023-06-01 at 4 13 47 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/8a87fe57-1287-477c-a76e-98a88d084b47">
+In the **(1) Variables to Extract** section, select which temporal properties you want values for. We usually select:
+* Mean GFP
+* Mean Correlation
+* Mean Duration
+* Time Coverage
+* Segment Count Density (which is occurrence)
 
-13. In the **Temporal Postprocessing** section, select **Rejecting small segments**. 
-<img width="670" alt="Screenshot 2023-06-01 at 4 14 07 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/6d739b3c-5030-4e9e-a129-bac62dc99661">
+In the **(2) Markov Chains** section, select **Joint States Probabilities & Transition Matrices**. This will give you a spreadsheet with transition probabilities. 
 
-14. Then, modify the** Window Half Size** to X and click **Next**.
-<img width="665" alt="Screenshot 2023-06-01 at 4 14 28 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/3340f55d-e8ed-4d5a-bf5d-16ffcc52287a">
+You do not need to do anything in the **(3) Resting States** section.
 
-15. You will now see the following on your screen:
-<img width="667" alt="Screenshot 2023-06-01 at 4 15 19 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/d628299c-5827-4e72-92bb-7cdf58563a6e">
+<img width="400" alt="stage_3_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/6bcba248-4ff9-4f84-96e4-d2492abf1624">
 
-16. If you want to include _transition probabilities_, select **Joint States Probabilities & Transition Matrices**. Finally, click **Process**.
-<img width="664" alt="Screenshot 2023-06-01 at 4 15 31 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e03d8b4d-8911-4dda-99a1-b30696bc81b3">
-
+Click **Process**.
 
 ***
 
