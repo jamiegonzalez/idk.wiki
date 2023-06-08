@@ -252,9 +252,12 @@ In the **(3) Temporal Postprocessing** section, select **Rejecting Small Segment
 
 Click **Next**.
 
-In the **(1) Variables to Extract** section, select which temporal properties you want values for. We usually select:
+In the **(1) Variables to Extract** section, select which temporal properties you want values for. 
+
+We usually select:
 * Mean GFP
 * Mean Correlation
+* GEV
 * Mean Duration
 * Time Coverage
 * Segment Count Density (which is occurrence)
