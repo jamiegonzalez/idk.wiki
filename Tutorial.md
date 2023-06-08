@@ -127,21 +127,19 @@ We provide the coregistered 105-channel locations files for each provided set of
 
 ### Stage 1: Individual-Level
 
-The first stage of microstate analysis is performed at the individual-level. [INSERT DESCRIPTION OF WHAT THIS STEP IS DOING]
+The first stage of microstate analysis is performed at the individual-level. For each participant, an optimal set of microstates is identified. 
 
 Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG Files**
 
 In the **File Presets** drop-down, select one of the following:
-1. Resting / First Stage on Individual(s) / Entire Dataset
-2. Resting / First Stage on Individual(s) / Resampling (RECOMMENDED)
+1. **Resting / First Stage on Individual(s) / Entire Dataset**
+2. **Resting / First Stage on Individual(s) / Resampling** (RECOMMENDED)
 
-[EXPLAIN ENTIRE DATASET VS. RESAMPLING APPROACH]
+We recommend the resampling approach, which improves the result of K-means clustering. This approach is described in Cartool's Reference Guide, as well as reasons for why you should use it.
 
 In the **(1) Segmenting Groups of Files** section, click **Add New Group of Files** and load your preprocessed and spatially filtered EEG data files.
 
 In the **(2) Epochs** section, next to **Resampled Epochs**, which should be selected, enter the number of **Epochs** as **50** and adjust the number of time frames (**TF**) so that you are **Covering** at least **95% Data**. We like to get to **Covering 99.9% Data**. The number of time frames will depend on the duration of your data. For example, with 5 minutes of data, we need **50 Epochs, of 10000 [TF], Covering 99.9% Data**. If you chose to perform Stage 1 on the Entire Dataset, ignore this section.
-
-[EXPLAIN WHAT THIS ALL MEANS]
 
 In the **(3) Files Options** section, click **Browse** to set the location of where you want to save the results of Stage 1. Strangely, after selecting your file path, sometimes the number of Epochs above changes. If this happens, change it back to 50.
 
@@ -150,6 +148,8 @@ In the **(3) Files Options** section, click **Browse** to set the location of wh
 Click **Next**.
 
 In the **Computation Presets** drop-down, select **EEG / Surface / Rest. States / Individuals / K-Means (recommended)**.
+
+The recommended approach will extract topographies only at GFP peaks. 
 
 [EXPLAIN THIS VS. OTHER OPTIONS]
 
