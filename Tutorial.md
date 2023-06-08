@@ -270,6 +270,10 @@ You do not need to do anything in the **(3) Resting States** section.
 
 Click **Process**.
 
+#### Stage 3 Outputs
+
+After the computation is done, the location you specified will contain a folder with... [INSERT]
+
 ***
 
 
