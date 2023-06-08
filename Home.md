@@ -4,7 +4,8 @@
 
 | [Getting Started](https://github.com/jamiegonzalez/idk/wiki/Getting-Started) | [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) | [Tutorial](https://github.com/jamiegonzalez/idk/wiki/Tutorial) |
 | :--------------:| :----------------: | :------: |
-| [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-download-outline.png" alt="Getting Started" height="75">](https://ucdavis.box.com/shared/static/f1go6b880w82cle1l53pucvsymcbp4st.zip) | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-paper-outline.png" alt="Data Preprocessing" height="75">](./Scripting-Guide) | [<img src="https://raw.githubusercontent.com/wiki/lucklab/erplab/images/ionicicons/ios7-monitor.png" alt="Tutorial" height="75">](./Videos) |
+| [<img width="64" height="64" src="https://img.icons8.com/external-wanicon-lineal-wanicon/64/external-brain-online-course-wanicon-lineal-wanicon.png" alt="external-brain-online-course-wanicon-lineal-wanicon"/>](https://github.com/jamiegonzalez/idk/wiki/Getting-Started) | [<img width="80" height="80" src="https://img.icons8.com/dotty/80/data-arrived.png" alt="data-arrived"/>](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) | [<img width="80" height="80" src="https://img.icons8.com/dotty/80/laptop-metrics--v2.png" alt="laptop-metrics--v2"/>](https://github.com/jamiegonzalez/idk/wiki/Tutorial) |
+
 
 Hello! If you landed on this page, you are probably curious about resting-state EEG microstate analysis. Here, we provide a comprehensive tutorial for performing microstate analysis on resting-state EEG data in Cartool (Brunet et al., 2011) – an awesome software that is free and, with our help, pretty easy-to-use.
 
