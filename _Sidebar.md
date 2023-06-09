@@ -1,4 +1,4 @@
-# Navigation
+# Menu
 
 * ### [Home](https://github.com/jamiegonzalez/idk/wiki)
 * ### [Getting Started](https://github.com/jamiegonzalez/idk/wiki/Getting-Started)
