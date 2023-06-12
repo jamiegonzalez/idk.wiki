@@ -8,7 +8,8 @@
 
 Hello! This GitHub Wiki provides a comprehensive tutorial for performing microstate analysis of resting-state EEG data in [Cartool](https://sites.google.com/site/cartoolcommunity/) (cartoolcommunity.unige.ch) – a free, easy-to-use software that has been programmed by Denis Brunet from the Functional Brain Mapping Laboratory (FBMLab), Geneva, Switzerland, and is supported by the Center for Biomedical Imaging (CIBM) of Geneva and Lausanne, Switzerland.
 
-This tutorial uses resting-state EEG data recorded from 5-to-10-month-old infants. However, it is applicable to resting-state EEG data recorded from most human populations. To increase methodological accessibility of EEG microstate analysis, detailed descriptions of all analysis steps, screenshots, and videos are provided, as well as tutorial EEG data that may be downloaded and used. Before getting started, it is recommended that you read the following paper. And, if you use any part of this tutorial for your own work, please cite it. [PREPRINT CITATION COMING SOON!]
+This tutorial uses resting-state EEG data recorded from 5-to-10-month-old infants. However, it is applicable to resting-state EEG data recorded from most human populations. To increase methodological accessibility of EEG microstate analysis, detailed descriptions of all analysis steps, screenshots, and videos are provided, as well as tutorial EEG data that may be downloaded and used. Before getting started, it is recommended that you read the following paper. And, if you use any part of this tutorial for your own work, please cite it.
+* [PREPRINT CITATION COMING SOON!]
 
 It is also recommended that you read the following papers to get acquainted with microstate analysis:
 * Brunet, D., Murray, M. M., & Michel, C. M. (2011). Spatiotemporal analysis of multichannel EEG: CARTOOL. *Computational Intelligence and Neuroscience*, 2011, 1-15. [https://doi.org/10.1155/2011/813870](https://doi.org/10.1155/2011/813870)
