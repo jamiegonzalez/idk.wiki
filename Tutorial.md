@@ -3,11 +3,11 @@
 
 ## Table of Contents
 
-1. [Data Preparation](##Data-Preparation)
+1. [Data Preparation](#data-preparation)
 
-2. [Microstate Analysis](##Microstate-Analysis)  
+2. [Microstate Analysis](#microstate-analysis)  
 
-3. [Source Localization](##Source-Localization)
+3. [Source Localization](#source-localization)
 
 ## Data Preparation 
 
