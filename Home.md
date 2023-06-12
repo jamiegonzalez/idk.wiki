@@ -1,6 +1,6 @@
 # Electroencephalography (EEG) Microstate Analysis Tutorial
 
-<img align="right" width="350" alt="baby_each"  src="https://github.com/jamiegonzalez/idk/assets/131913466/e62dc001-2883-4108-a8fa-5b12d93e6841">
+<img align="right" width="300" alt="baby_each"  src="https://github.com/jamiegonzalez/idk/assets/131913466/e62dc001-2883-4108-a8fa-5b12d93e6841">
 
 | [Getting Started](https://github.com/jamiegonzalez/idk/wiki/Getting-Started) | [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) | [Comprehensive Tutorial](https://github.com/jamiegonzalez/idk/wiki/Tutorial) | [Download Tutorial Files](https://github.com/jamiegonzalez/idk/wiki/Files) |
 | :----------------: | :----------------: | :----------------: | :----------------: |
