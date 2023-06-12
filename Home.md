@@ -11,10 +11,10 @@ Hello! This GitHub Wiki provides a comprehensive tutorial for performing microst
 This tutorial uses resting-state EEG data recorded from 5-to-10-month-old infants. However, it is applicable to resting-state EEG data recorded from most human populations. To increase methodological accessibility of EEG microstate analysis, detailed descriptions of all analysis steps, screenshots, and videos are provided, as well as tutorial EEG data that may be downloaded and used. Before getting started, it is recommended that you read the following paper. And, if you use any part of this tutorial for your own work, please cite it.
 * [PREPRINT CITATION COMING SOON!]
 
-It is also recommended that you read the following papers to get acquainted with microstate analysis as a neuroimaging tool:
+It is also recommended that you read the following papers to get acquainted with EEG microstate analysis as a neuroimaging tool:
 * Brunet, D., Murray, M. M., & Michel, C. M. (2011). Spatiotemporal analysis of multichannel EEG: CARTOOL. *Computational Intelligence and Neuroscience*, 2011, 1-15. [https://doi.org/10.1155/2011/813870](https://doi.org/10.1155/2011/813870)
 * Khanna, A., Pascual-Leone, A., Michel, C. M., & Farzan, F. (2015). Microstates in resting-state EEG: current status and future directions. *Neuroscience & Biobehavioral Reviews*, 49, 105-113. [https://doi.org/10.1016/j.neubiorev.2014.12.010](https://doi.org/10.1016/j.neubiorev.2014.12.010)
 * Michel, C. M., & Koenig, T. (2018). EEG microstates as a tool for studying the temporal dynamics of whole-brain neuronal networks: a review. *Neuroimage*, 180, 577-593. [https://doi.org/10.1016/j.neuroimage.2017.11.062](https://doi.org/10.1016/j.neuroimage.2017.11.062)
 * Michel, C. M., & Brunet, D. (2019). EEG source imaging: a practical review of the analysis steps. *Frontiers in Neurology*, 10, 325. [https://doi.org/10.3389/fneur.2019.00325](https://doi.org/10.3389/fneur.2019.00325)
 
-If you have questions as you work through this tutorial, please submit them to the [Issues](https://github.com/jamiegonzalez/idk/issues) page of this GitHub. For other needs, please email Armen Bagdasarov at [abb82@duke.edu](mailto:abb82@duke.edu).
+If you have questions as you work through this tutorial, please submit them to the [Issues](https://github.com/jamiegonzalez/idk/issues) page of this GitHub.
