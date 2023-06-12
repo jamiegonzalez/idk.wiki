@@ -1,10 +1,10 @@
 # Electroencephalography (EEG) Microstate Analysis Tutorial
 
-<img align="right" width="300" alt="baby_each"  src="https://github.com/jamiegonzalez/idk/assets/131913466/e62dc001-2883-4108-a8fa-5b12d93e6841">
-
 | [Getting Started](https://github.com/jamiegonzalez/idk/wiki/Getting-Started) | [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) | [Comprehensive Tutorial](https://github.com/jamiegonzalez/idk/wiki/Tutorial) | [Download Tutorial Files](https://github.com/jamiegonzalez/idk/wiki/Files) |
 | :----------------: | :----------------: | :----------------: | :----------------: |
 | [<img width="64" height="64" src="https://img.icons8.com/external-wanicon-lineal-wanicon/64/external-brain-online-course-wanicon-lineal-wanicon.png" alt="external-brain-online-course-wanicon-lineal-wanicon"/>](https://github.com/jamiegonzalez/idk/wiki/Getting-Started) | [<img width="80" height="80" src="https://img.icons8.com/dotty/80/data-arrived.png" alt="data-arrived"/>](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) | [<img width="80" height="80" src="https://img.icons8.com/dotty/80/laptop-metrics--v2.png" alt="laptop-metrics--v2"/>](https://github.com/jamiegonzalez/idk/wiki/Tutorial) | [<img width="80" height="80" src="https://img.icons8.com/dotty/80/compare.png" alt="compare"/>](https://github.com/jamiegonzalez/idk/wiki/Files) |
+
+<img align="right" width="300" alt="baby_each"  src="https://github.com/jamiegonzalez/idk/assets/131913466/e62dc001-2883-4108-a8fa-5b12d93e6841">
 
 Hello! This GitHub Wiki provides a comprehensive tutorial for performing microstate analysis of resting-state EEG data in [Cartool](https://sites.google.com/site/cartoolcommunity/) (cartoolcommunity.unige.ch) – a free, easy-to-use software that has been programmed by Denis Brunet from the Functional Brain Mapping Laboratory (FBMLab), Geneva, Switzerland, and is supported by the Center for Biomedical Imaging (CIBM) of Geneva and Lausanne, Switzerland.
 
