@@ -1,6 +1,8 @@
 <h1 ">Microstate Analysis in Cartool: A Step-By-Step Tutorial </h1>
 <h5>
 
+*** 
+
 ## Table of Contents
 
 1. [Data Preparation](#data-preparation)
@@ -8,6 +10,8 @@
 2. [Microstate Analysis](#microstate-analysis)  
 
 3. [Source Localization](#source-localization)
+
+***
 
 ## Data Preparation 
 
@@ -129,8 +133,6 @@ We provide the coregistered 105-channel locations files for each provided set of
 
 This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old infants in 3 stages + source localization.
 
-***
-
 ### Stage 1: Individual-Level
 
 The first stage of microstate analysis is performed at the individual-level. For each participant, an optimal set of microstates is identified (either one set if you select the entire dataset approach or many sets if you select the resampling approach below). 
@@ -176,8 +178,6 @@ After the computation is done, the location you specified will contain a folder 
 4. Markers file with **.mrk** extension (ignore this; not important)
 
 In this tutorial, we chose to have 50 epochs during resampling, which means each participant should have 200 files. Since we have 55 participants, this will result in 11,000 files. Do not worry - these files are tiny! All together, the folder takes up only 353 MB. 
-
-***
 
 ### Stage 2: Group-Level
 
@@ -228,8 +228,6 @@ After the computation is done, the location you specified will contain a folder 
 * Here, when I linked the two files, I then highlighted the entire left window with my cursor (you can see it is highlighted in red), and in the right window, I selected the 2D symbol and the 10th symbol (which looks like a few microstates partially overlapping each other and three dots on top of them) to display all five microstates at the same time. These are our group-level microstates! All that is left is to _backfit_ them onto the original data (Stage 3).
 * If you are curious, you can also view the other solutions that are not optimal. 
 
-***
-
 ### Stage 3: Backfitting
 
 The third stage of microstate analysis is performed at the individual-level. The optimal set of microstates that we identified for the group - the result of Stage 2 - can now be back-fit or back-projected to the original spatially-filtered data of each participant. This procedure results in a spreadsheet with values of each microstate's temporal properties for each participant. 
@@ -279,9 +277,6 @@ Click **Process**.
 #### Stage 3 Outputs
 
 After the computation is done, the location you specified will contain a folder with... [INSERT]
-
-***
-
 
 ## Source localization
 
