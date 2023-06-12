@@ -279,6 +279,9 @@ After the computation is done, the location you specified will contain a folder 
 
 ## Part 3: Source localization
 
+We are ready to perform source localization on our microstates. Source localization is important because it helps to determine the functional significance of microstates. Without source localization, it will be very hard to interpret any brain-behavior relationships your observe with the temporal properties of microstates; especially when working with populations that do not have much previous research to base findings on (e.g., infants).
+
+
 ### Step 1: Creating Inverse Solution Matricies 
 _Note: Repeat these steps twice for each age. First for 6-month-olds, then for 9-month-olds._
 
