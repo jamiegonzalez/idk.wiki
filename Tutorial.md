@@ -2,10 +2,9 @@
 <h5>
 
 ## Table of Contents   
-[Data Preparation](Data-Preparation)  
-[Microstate Analysis](Microstate-Analysis)  
-[Source Localization](Source-Localization)  
-<a name="headers"/>
+Part 1: [Data Preparation](#Data-Preparation)
+Part 2: [Microstate Analysis](#Microstate-Analysis)  
+Part 3: [Source Localization](#Source-Localization)  
 
 ## Part 1: Data Preparation 
 
