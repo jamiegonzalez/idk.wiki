@@ -1,12 +1,15 @@
 <h1 ">Microstate Analysis in Cartool: A Step-By-Step Tutorial </h1>
 <h5>
 
-## Table of Contents   
-Part 1: [Data Preparation](#Data-Preparation)
-Part 2: [Microstate Analysis](#Microstate-Analysis)  
-Part 3: [Source Localization](#Source-Localization)  
+## Table of Contents
 
-## Part 1: Data Preparation 
+1. [Data Preparation](##Data-Preparation)
+
+2. [Microstate Analysis](##Microstate-Analysis)  
+
+3. [Source Localization](##Source-Localization)
+
+## Data Preparation 
 
 ### Preprocessing
 Our resting-state EEG data were preprocessed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) (Delorme & Makeig, 2004) in [MATLAB](https://www.mathworks.com/products/matlab.html) (MathWorks, Natick, MA) using custom scripts. The [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this tutorial details our preprocessing pipeline and provides instructions if you wish to use it. You may also use Cartool to preprocess your data, but we do not include a tutorial for this.
@@ -122,7 +125,7 @@ _Note._ If you have fiducial channels (i.e., nasion, right and left preauricular
 
 We provide the coregistered 105-channel locations files for each provided set of MRI files, here [INSERT LINK] (one for the 5-8-month-olds and another for 8-11-month-olds). 
 
-## Part 2: Microstate Analysis
+## Microstate Analysis
 
 This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old infants in 3 stages + source localization.
 
@@ -280,7 +283,7 @@ After the computation is done, the location you specified will contain a folder 
 ***
 
 
-## Part 3: Source localization
+## Source localization
 
 We are ready to perform source localization on our microstates. Source localization is important because it helps to determine the functional significance of microstates. Without source localization, it will be very hard to interpret any brain-behavior relationships your observe with the temporal properties of microstates; especially when working with populations that do not have much previous research to base findings on (e.g., infants).
 
