@@ -276,12 +276,18 @@ Click **Process**.
 
 #### Stage 3 Outputs
 
-After the computation is done, the location you specified will contain a folder with... [INSERT]
+After the computation is done, the location you specified will contain a folder with several files and folders. For this tutorial, we only care about the following:
+* **Data Clusters** folder: Contains 5 files per participant. Each file represents all time points labeled with a particular microstate. This folder will be needed for source localization later.
+* **Markov Chains** folder: Contains transition probabilities. Please see Cartool's Reference Guide for more information. 
+* File ending in **.csv**: Spreadsheet with values for all temporal parameters
+* File ending in **.ep**: The same microstate solution file as in Stage 2.
+* File ending in **.vrb**: History file with input parameters.
+
+_Note._ For all files, microstates are ordered in the same order as in the **.ep** file.
 
 ## Source localization
 
 We are ready to perform source localization on our microstates. Source localization is important because it helps to determine the functional significance of microstates. Without source localization, it will be very hard to interpret any brain-behavior relationships your observe with the temporal properties of microstates; especially when working with populations that do not have much previous research to base findings on (e.g., infants).
-
 
 ### Step 1: Creating Inverse Solution Matricies 
 _Note: Repeat these steps twice for each age. First for 6-month-olds, then for 9-month-olds._
