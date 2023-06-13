@@ -1,1 +1,3 @@
+Here, we provide all EEG and MRI files to perform microstate analysis with source localization for 55, 5-to-10-month-old infants.
+
 ...
