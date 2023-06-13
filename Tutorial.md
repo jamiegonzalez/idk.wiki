@@ -15,10 +15,12 @@
 * [1.7 MRI Files](#mri-files)
 * [1.8 Coregistering Electrodes to MRI Head](#coregistering-electrodes-to-mri-head)
 * [1.9 Viewing Sources in AFNI](#viewing-sources-in-afni)
+
 [2. Microstate Analysis](#microstate-analysis)  
 * [2.1 Stage 1 Individual-Level](#stage-1-individual-level)
 * [2.2 Stage 2 Group-Level](#stage-2-group-level)
 * [2.3 Stage 3 Backfitting](#stage-3-backfitting)
+
 [3. Source Localization](#source-localization)
 * [3.1 Creating Inverse Solution Matrices](#creating-inverse-solution-matrices)
 * [3.2 Computing Results of Inverse Solutions](#computing-results-of-inverse-solutions)
