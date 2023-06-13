@@ -131,7 +131,7 @@ We provide the coregistered 105-channel locations files for each provided set of
 
 ### AFNI
 
-Source localization results may be viewed in Cartool. However, after converting source localization results to volumes, they can be viewed and manipulated in other software packages. One of these is [Analysis of Functional NeuroImages (AFNI)](https://afni.nimh.nih.gov/). If you would like to view your source localization results in AFNI, please download AFNI before starting this tutorial. 
+Source localization results may be viewed in Cartool. However, after converting source localization results to volumes, they can be viewed and manipulated in other software packages. One of these is [Analysis of Functional NeuroImages (AFNI)](https://afni.nimh.nih.gov/). If you would like to view your source localization results in AFNI, please download AFNI, which is free, before starting this tutorial. 
 
 ## Microstate Analysis
 
@@ -367,13 +367,29 @@ You can view your sources directly in Cartool. Or you can convert them to volume
 
 ### Results of Inverse Solutions to Volumes
 
+Currently, source localization results are 2D. To get them into AFNI, we need to convert them to 3D.
+
 Go to **Tools** -> **Inverse Solutions** -> **Results of Inverse Solutions to Volumes**.
+
+Leave the **Preset** as **Nifti files**. 
+
+In the **(1) Volume Parameters** section, **Browse** for your **Grey Mask File** and your **Solution Points File**. Leave **Interpolation Type** as **Fast Cubic Kernels**.
+
+In the **(2) Temporal Parameters** section, select **Processing All Data**. 
+
+You do not nee to change anything int he **(3) Output Options** section. 
 
 <img width="300" alt="sources_4" src="https://github.com/jamiegonzalez/idk/assets/131913466/6c8a9c09-efd5-4c0d-a419-4232485c058a">
 
+Press **Batch Process* and find your thresholded source localization file (or just drag it in). Cartool will now create a separate **.nii** file for each microstate in the same folder. The file ending in **TF0.ris.nii** will be microstate 1 and so on. 
+
 ### Viewing Source Localization Results in AFNI
 
+You are ready to view your results in AFNI. You will need the volumes you created for each microstate in the previous section and you will need either the Brain or Head MRI files (either will work, the Head will include the skull when viewing results). In AFNI, select the Brain of Head MRI files as your Underlay and one of the microstate files as your Overlay. You should now see 3D sources on an MRI!
 
-
-... 
-
+Why we like AFNI... AFNI can do a variety of things:
+- Binarize
+- Demean
+- Compute Dice coefficient
+- Etc.
+...
