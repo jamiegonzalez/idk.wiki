@@ -17,4 +17,4 @@ It is also recommended that you read the following papers to get acquainted with
 * Michel, C. M., & Koenig, T. (2018). EEG microstates as a tool for studying the temporal dynamics of whole-brain neuronal networks: a review. *Neuroimage*, 180, 577-593. [https://doi.org/10.1016/j.neuroimage.2017.11.062](https://doi.org/10.1016/j.neuroimage.2017.11.062)
 * Michel, C. M., & Brunet, D. (2019). EEG source imaging: a practical review of the analysis steps. *Frontiers in Neurology*, 10, 325. [https://doi.org/10.3389/fneur.2019.00325](https://doi.org/10.3389/fneur.2019.00325)
 
-If you have questions as you work through this tutorial, please submit them to the [Issues](https://github.com/jamiegonzalez/idk/issues) page of this GitHub.
+If you have issues or questions as you work through this tutorial, please submit them to the [Issues](https://github.com/jamiegonzalez/idk/issues) page of this GitHub. For all other needs, please contact Armen Bagdasarov at armen.bagdasarov@duke.edu.
