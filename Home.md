@@ -11,7 +11,7 @@ Hello! This GitHub Wiki provides a comprehensive tutorial for performing microst
 This tutorial was written by [Armen Bagdasarov](https://scholar.google.com/citations?user=6IB0vQMAAAAJ&hl=en), a PhD student in Clinical Psychology at Duke University, and [Michael Gaffrey, PhD](https://scholar.google.com/citations?user=Bv5ejP0AAAAJ&hl=en&oi=ao), the Craig Yabuki Research Chair of Mental & Behavioral Health at Children’s Wisconsin. We thank Jamie Gonzalez for setting up this GitHub Wiki.
 
 This tutorial was created to increase methodological accessibility of EEG microstate analysis. It uses resting-state EEG data recorded from 5-to-10-month-old infants. However, it is applicable to resting-state EEG data recorded from most human populations. Detailed descriptions of all analysis steps with screenshots and videos are provided, as well as tutorial EEG data that may be downloaded. Before getting started, it is recommended that you have read the following paper. And, if you use any part of this tutorial for your own work, please cite it. Thank you!
-* [PREPRINT CITATION COMING SOON!]
+* [INSERT PREPRINT CITATION]
 
 It is also recommended that you read the following papers to get acquainted with EEG microstate analysis as a neuroimaging tool:
 * Brunet, D., Murray, M. M., & Michel, C. M. (2011). Spatiotemporal analysis of multichannel EEG: CARTOOL. *Computational Intelligence and Neuroscience*, 2011, 1-15. [https://doi.org/10.1155/2011/813870](https://doi.org/10.1155/2011/813870)
