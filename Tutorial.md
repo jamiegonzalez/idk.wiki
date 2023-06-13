@@ -289,131 +289,35 @@ _Note._ For all files, microstates are ordered in the same order as in the **.ep
 
 We are ready to perform source localization on our microstates. Source localization is important because it helps to determine the functional significance of microstates. Without source localization, it will be very hard to interpret any brain-behavior relationships your observe with the temporal properties of microstates; especially when working with populations that do not have much previous research to base findings on (e.g., infants).
 
-### Step 1: Creating Inverse Solution Matricies 
-_Note: Repeat these steps twice for each age. First for 6-month-olds, then for 9-month-olds._
+Note. Each step of source localization must be done separately for different age groups / different MRI files. In this tutorial, we have separate MRI files for 5-to-8 and 8-to-11-month-olds, so we will perform source localization for each separately. 
 
-1. Launch Cartool and locate the **Tools** option in the top left corner. 
-<img width="349" alt="Screenshot 2023-06-03 at 12 39 23 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/2ca46a63-86f2-4adf-bff7-bd3a2037314a">
+### Creating Inverse Solution Matrices 
 
-2. Select **Inverse Solutions**. 
-<img width="344" alt="Screenshot 2023-06-03 at 12 39 37 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a8ee6018-c874-4e4f-b014-ae61301472c3">
+Go to **Tools** -> **Inverse Solutions** -> **Creating Inverse Solution Matrices**.
 
-3. Choose **Creating Inverse Solution Matricies** from the submenu. 
-<img width="392" alt="Screenshot 2023-06-03 at 12 39 46 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4c350fc9-7cc9-4152-96b8-7b300edd6f73">
+<img width="300" alt="sources_1" src="https://github.com/jamiegonzalez/idk/assets/131913466/609078e1-6302-4e70-b0bd-06f7660505ce">
 
-4. In the newly opened window, under **MRIs Presets**, select **Skip MRI Preprocessing** from the dropdown menu.
-<img width="667" alt="Screenshot 2023-06-03 at 12 40 05 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/bd84e597-0dff-42e7-867c-1bd34948c2b1">
+### Computing Results of Inverse Solutions
 
-5. Locate **Full Head MRI** and click the **Browse **button.
-<img width="643" alt="Screenshot 2023-06-03 at 1 14 50 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/b321f3d5-1b51-4a4e-acf4-59f5d7453466">
+Go to **Tools** -> **Inverse Solutions** -> **Computing Results of Inverse Solutions**.
 
-6. On your desktop, find the files and select **Open**. 
-<img width="900" alt="Screenshot 2023-06-03 at 12 40 35 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/dd5225a5-62f9-4384-8ada-8f255b9ba3f4">
+<img width="300" alt="sources_2" src="https://github.com/jamiegonzalez/idk/assets/131913466/80dd3111-4c9a-4925-819f-d119eb602253">
 
-<img width="895" alt="Screenshot 2023-06-03 at 12 41 01 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/20dd9e88-3ca6-443a-a76d-1bb581824061">
+### Thresholding Results 
 
-7. Next to **Electrodes Presets**, choose the **Coregistration already done / Just load the file already** option from the dropdown menu.
-<img width="663" alt="Screenshot 2023-06-03 at 12 41 22 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/50c8a30e-0496-4828-9a8a-8dd46da4fb5f">
+Go to **Tools** -> **EEG and Tracks** -> **Exporting / Reprocessing Tracks**.
 
-<img width="667" alt="Screenshot 2023-06-03 at 12 42 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c686e193-c737-4293-b4da-209f578d569f">
+<img width="300" alt="sources_5" src="https://github.com/jamiegonzalez/idk/assets/131913466/ee5c2f0a-0c40-467b-a15d-69ada4c491c1">
 
-8. In the **Loading Electrodes Coordinates File** section, click **Browse** and find the coregistered electrode channel locations file, then click **Open**. 
-<img width="658" alt="Screenshot 2023-06-03 at 1 16 49 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e4f9baaa-56c8-4c77-be80-25a4ac9d58ab">
+<img width="300" alt="sources_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/f82e517a-4bb5-4137-a38c-53ae4bca2915">
 
-<img width="897" alt="Screenshot 2023-06-03 at 12 43 10 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f646942e-a67a-42d0-8aa3-8afa678eba4a">
+### Results of Inverse Solutions to Volumes
 
-9. Under the **Solution Space** section, select **Using the Solution Points from the reloaded Lead Field below**. 
-<img width="665" alt="Screenshot 2023-06-03 at 12 43 46 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/66917f42-d4e1-4e57-80c6-4d470863e4f2">
+Go to **Tools** -> **Inverse Solutions** -> **Results of Inverse Solutions to Volumes**.
 
-<img width="649" alt="Screenshot 2023-06-03 at 1 18 32 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e08921de-56b1-45b4-8e56-edfa96dbb1a0">
+<img width="300" alt="sources_4" src="https://github.com/jamiegonzalez/idk/assets/131913466/6c8a9c09-efd5-4c0d-a419-4232485c058a">
 
-10. In the **Number / Resolution of Sol. Points** section, specify the desired resolution in either millimeters or solution points. 
+### Viewing Source Localization Results
 
-_Note that entering a number below 10 will give you the resolution in millimeters, while a larger number will correspond to solution points. We recommend entering a value of 5._
+... 
 
-<img width="656" alt="Screenshot 2023-06-03 at 12 47 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/17f27acb-f5ad-4a5d-a84b-b900007c9590">
-
-11. Next to **Lead Field Presets**, choose the **LSMAC / 4-Shell / Exact Equations** option.
-<img width="662" alt="Screenshot 2023-06-03 at 12 47 36 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c678d523-e3c6-4370-a3b0-ebf7af124ff6">
-
-12. Specify the average age of your sample in the **Targeted Age** field. _In our case, it is 0.5_.
-<img width="661" alt="Screenshot 2023-06-03 at 12 46 49 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/43609001-e6d6-47b3-9e1a-65b9e96ddb78">
-
-13. To define the **Output Base File Name**, click the **Browse** button and choose the location where you want to save the file. Provide a name for the file and click **Ok**.
-<img width="657" alt="Screenshot 2023-06-03 at 12 54 40 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c6eafea1-54a5-4319-9d0f-7b8fb06b7348">
-
-<img width="894" alt="Screenshot 2023-06-03 at 12 57 20 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a9fb86f4-3d5e-4697-9dcb-be09f4e1d42e">
-
-
-### Step 2: Computing Results of Inverse Solutions
-1. Launch Cartool and locate the **Tools** option in the top left corner. From the options, select **Inverse Solutions**.
-<img width="346" alt="Screenshot 2023-06-05 at 12 10 18 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/0e7169f8-7739-410d-a0cb-0224fd563f1f">
-
-2. Select **Computing Results of Inverse Solutions**. 
-<img width="395" alt="Screenshot 2023-06-05 at 12 10 38 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/02d5a21c-1d5f-4332-a8c5-2bcc3f2ab931">
-
-3. Next to **EEG Presets**, select **Resting States -Clusters from Fitting output** from the dropdown menu.
-<img width="657" alt="Screenshot 2023-06-05 at 12 11 02 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/6ad44b49-372e-40b8-9956-f8b615f933e4">
-
-4. Under the **Groups of EEG files** section, click on **Add New Group of Files**. 
-<img width="665" alt="Screenshot 2023-06-05 at 12 11 28 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/676c8535-a6a2-4a88-8536-2f1409374a81">
-
-5. On your desktop, navigate to the results of _Stage 3_ of microstate analysis.
-<img width="900" alt="Screenshot 2023-06-05 at 12 12 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/6404731d-1218-40a5-8568-01c11f157bfd">
-- Open the Data Clusters folder:
-<img width="899" alt="Screenshot 2023-06-05 at 12 12 13 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/8c50012c-34d0-4ec8-8abe-65d2205c9e3c">
-- Since we have different source localization files for 6-month-olds and 9-month-olds, we have separated the data by clusters based on participant age:
-<img width="901" alt="Screenshot 2023-06-05 at 12 12 30 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/41f8bfdc-2567-4f99-9fdd-7cc7ec1b4500">
-- To the right of File name, select All EEG Files from the drop-down menu, then choose all the files and click Open.
-<img width="896" alt="Screenshot 2023-06-05 at 12 14 27 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/5b9afc22-8d32-4d29-b462-6f9145c44396">
-
-6. In the **EEG Preprocessing** section, unselect the option **EEG Spatial Filter, using XYZ file**. 
-<img width="666" alt="Screenshot 2023-06-05 at 12 16 10 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f9092ec0-14ad-4e4b-a3e2-408faeb3b98d">
-
-7. Browse for the _inverse matrix file_ on your desktop.
-- Go to the folder you created in _Step 1_ of inverse solutions and select **LORETA**. Then click **Open** and proceed to click **Process** at the bottom of the window.
-<img width="895" alt="Screenshot 2023-06-05 at 12 18 57 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9469a40c-6d06-43f3-bceb-12890b08c02c">
-
-### Step 3: Results of Inverse Solutions to Volumes
-1. In the top left corner of your screen, click on **Tools** and select **EEG and Tracks**. 
-<img width="346" alt="Screenshot 2023-06-05 at 12 47 57 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/392ce063-16ac-4acb-b4e5-4f82d2a42443">
-
-2. Choose **Exporting / Reprocessing Tracks**. 
-<img width="416" alt="Screenshot 2023-06-05 at 12 48 16 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/fb9138bf-23da-4153-9da1-dc9d51e2d3f2">
-
-3. In the new window, navigate to the **Processing Parameters** section and select **Other Filters**.
-<img width="667" alt="Screenshot 2023-06-05 at 12 48 51 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a21d52cf-ec97-4c97-8080-fd70845ba26a">
-
-<img width="662" alt="Screenshot 2023-06-05 at 12 49 00 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/4727197e-db55-40af-b5bb-be74ba2a955f">
-
-4. Locate **Thresholding, keeping Above** and set the value to **0.95**. Then, click **Ok**.
-
-- _This selection includes sources present in 95% of participants._
-<img width="672" alt="Screenshot 2023-06-05 at 12 49 45 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/9d84071f-fa36-4033-9b49-e00e8ce75d38">
-
-<img width="666" alt="Screenshot 2023-06-05 at 1 01 26 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/37f54aca-ff7d-4e7d-99f6-b8b88d37c7e8">
-
-5. Under **Output File**, modify the **Filename Infix** to your desired name. Then, in the **Output File Type** section, choose the **.ris** file format from the dropdown menu.
-<img width="644" alt="Screenshot 2023-06-05 at 12 50 33 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/e1b0275e-e79b-40c3-9ad0-468424f8dfa0">
-
-6. At the bottom of the window, click on **Batch process** and locate the output file from _Step 2_ _(you can either browse for the file or simply drag and drop it into the designated area)_. Finally, click **Open**.
-<img width="888" alt="Screenshot 2023-06-05 at 12 54 17 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/767150bc-8640-4e96-94fb-d5b4293011bc">
-
-### Step 4: Thresholding Results
-1. In the top left corner of your screen, click on **Tools** and select **Inverse Solutions**.
-<img width="346" alt="Screenshot 2023-06-05 at 1 14 46 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/987e3460-eb4b-47ff-b7d4-33eac89a48b5">
-
-2. Choose **Results of Inverse Solutions To Volumes**. 
-<img width="396" alt="Screenshot 2023-06-05 at 1 14 58 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/f4b9fe96-a425-45ab-af38-a2634e4de762">
-
-3. Under **Volume Parameters**, load the _provided_ **Grey Mask File** and the **Solution Points File** created in _Step 2_.
-<img width="672" alt="Screenshot 2023-06-05 at 1 15 28 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/c8edc772-aa4f-40d5-9e98-651d65dcaf10">
-
-_The grey mask file is provided:_
-<img width="898" alt="Screenshot 2023-06-05 at 1 16 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/1555ecc0-c9c8-4590-ab26-e40a1427a567">
-
-4. Under **Temporal Parameters**, select **Processing All Data**. 
-<img width="663" alt="Screenshot 2023-06-05 at 1 19 08 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/a23077a7-ba2c-4aae-8b71-40fc8a27ad6c">
-
-5. Click **Batch Process** and locate the file that was the output of the previous thresholding in _Step 3_.
-<img width="664" alt="Screenshot 2023-06-05 at 1 19 29 PM" src="https://github.com/jamiegonzalez/idk/assets/112637885/75488f0b-e3ca-434a-9255-a19b271fab4c">
