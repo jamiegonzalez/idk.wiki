@@ -129,6 +129,10 @@ _Note._ If you have fiducial channels (i.e., nasion, right and left preauricular
 
 We provide the coregistered 105-channel locations files for each provided set of MRI files, here [INSERT LINK] (one for the 5-8-month-olds and another for 8-11-month-olds). 
 
+### AFNI
+
+Source localization results may be viewed in Cartool. However, after converting source localization results to volumes, they can be viewed and manipulated in other software packages. One of these is [Analysis of Functional NeuroImages (AFNI)](https://afni.nimh.nih.gov/). If you would like to view your source localization results in AFNI, please download AFNI before starting this tutorial. 
+
 ## Microstate Analysis
 
 This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old infants in 3 stages + source localization.
@@ -295,21 +299,71 @@ Note. Each step of source localization must be done separately for different age
 
 Go to **Tools** -> **Inverse Solutions** -> **Creating Inverse Solution Matrices**.
 
+In the **(1) MRIs Preprocessing** section, next to **MRIs Presets**, select **Skip MRI Preprocessing** or **Template MRI / Already Preprocessed MRIs** (they are the same) because your MRIs should be ready to go (if you followed steps in the **Data Preparation** section). **Browse** for all of the files (Head, Brain, Grey Mask, Tissues). As discussed in the **Data Preparation** section, the grey mask and tissues files are recommended but optional if you do not have them.
+
+In the **(2) Electrodes Preprocessing** section, next to **Electrodes Presets**, select **Coregistration already done / Just load the file already** because your channels should be ready to go (if you followed steps in the **Data Preparation** section). **Browse** for the file. 
+
+In the **(3) Solution Space** section, next to **Solution Space Presets**, select **Computing the Solution Points / Adult**. The difference between the **Adult** and the **Newborn** options is that the **Adult** one will only place solution points in the grey matter while the **Newborn** one will place solution points in the entire brain (grey and white matter). This is because grey and white matter are hard to distinguish in the newborn brain. In this tutorial, we select the **Adult** option because grey and white matter are differentiated enough in the 5-to-11-month brain. 
+
+Next, we select the **Number / Resolution of Sol. Points**. Numbers < 10 will be in millimeters while numbers > 10 will be number of solution points. We recommend using millimeters because it is easier to understand / interpret. Here, we enter 5 to represent 5 mm resolution.
+
+In the **Lead Field (Forward Model)** section, select which **LSMAC** model you want. We recommend using a 4- or 6-shell model. For our data, we will use a 4-shell model and select **LSMAC / 4-Shell / Exact Equations**. 
+
+Next to **Targeted Age**, enter the mean age of your participants in years (here, .54), which will automatically adjust the **Skull Conductivity** and ** Adjusting Skull Mean Thickness to** values.
+
+In the **(5) Inversion (Inverse Model)** section, select which **Inverse Models** you want. This will depend on the goals of your analysis. In this tutorial, we select only **LORETA**.
+
+Finally, in the **Options** section, **Browse** for your output path. Next to **User Annoyance Level**, we always recommend using **Interactive Processing** which will do a lot of checks to make sure the inverse solution matrices are created properly. 
+
 <img width="300" alt="sources_1" src="https://github.com/jamiegonzalez/idk/assets/131913466/609078e1-6302-4e70-b0bd-06f7660505ce">
+
+Press **OK**.
+
+This process will produce a folder with your inverse solution matrices. You will need these in the next step. 
 
 ### Computing Results of Inverse Solutions
 
 Go to **Tools** -> **Inverse Solutions** -> **Computing Results of Inverse Solutions**.
 
+Next to **EEG Presets**, select **Resting States - Clusters from Fitting output**. Clusters are what we get from backfitting during stage 3 of microstate analysis.
+
+In the **(1) Groups of EEG Files** section, press **Add New Groups of Files** and browse for the **Data Clusters** folder in your microstate analysis stage 3 output folder. Select all files. Cartool will then organize them for you by microstate. Check to make sure it looks good. Here, we should have 29 files (each from one participant) and 5 clusters, 1 for each microstate (remember this is only the 5-to-7-month-olds; the other 26 participants will be processed separately since they require difference inverse solution matrices). 
+
+In the **(2) EEG Preprocessing** section, deselect **EEG Spatial Filter, using XYZ file**. Our data are already spatial filtered and we should not apply the spatial filter again.
+
+In the **(3) Inverse Processing** section, select **Browse** next to **Inverse Matrix File** and find the file with your inverse model, which you created in the previous step (here, LORETA). The file will end in a **.is** extension. Do not touch anything else in this section.
+
+Also, do not touch anything in the **(4) Inverse Postprocessing** or **(5) Output Options** sections.
+
 <img width="300" alt="sources_2" src="https://github.com/jamiegonzalez/idk/assets/131913466/80dd3111-4c9a-4925-819f-d119eb602253">
+
+Click **Process**.
+
+This process will compute produce source localization results for each of your microstate. They will be in the **Data Clusters** folder of your stage 3 outputs. There will be a **.ris** file for each microstate (will look something like **Centroids.Cond 1.ris**, **Centroids.Cond 2.ris**, and so on). And there will be a **Centroids.Subj Mean.ris** file. This will contain the mean sources for each microstate across participants in one file. The latter is the file we will use in the next step. 
 
 ### Thresholding Results 
 
+Right now, the **Centroids.Subj Mean.ris** file contains the mean sources for each microstate across participants. We need to threshold this file so that we only get the sources that are active in at least 95% of participants for each microstate (or whatever threshold you want based on your goals). 
+
 Go to **Tools** -> **EEG and Tracks** -> **Exporting / Reprocessing Tracks**.
+
+Click **Other Filters** and select **Thresholding, keeping Above**. Enter .95 (or whatever threshold you want). We recommend at least .90. The greater the threshold, the more likely those sources are reflective of a particular microstate. 
+
+Press **OK**.
+
+In the **(5) Output File** section, rename the **Filename Infix** if you wish, and importantly, change the **Output File Type** to **Binary file .ris (Results of Inverse Solutions)**.
+
+Press **Batch Process** and find your **Centroids.Subj Mean.ris** file (or just drag it in). 
+
+When asked to provide a sampling frequency, either leave it as 1000 or press **Cancel**. DO NOT change it to the sampling frequency of your data. The **Centroids.Subj Mean.ris** file has 1 time frame for each microstate, so if you change it to anything but 1000, things will get messed up. 
 
 <img width="300" alt="sources_5" src="https://github.com/jamiegonzalez/idk/assets/131913466/ee5c2f0a-0c40-467b-a15d-69ada4c491c1">
 
 <img width="300" alt="sources_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/f82e517a-4bb5-4137-a38c-53ae4bca2915">
+
+Now we have source localization results that are thresholded to the 95th percentile.
+
+You can view your sources directly in Cartool. Or you can convert them to volumes and view them in other software. We like the latter. If you would like the former, your can link the thresholded file with your channel locations file. Otherwise, see below.
 
 ### Results of Inverse Solutions to Volumes
 
@@ -317,7 +371,9 @@ Go to **Tools** -> **Inverse Solutions** -> **Results of Inverse Solutions to Vo
 
 <img width="300" alt="sources_4" src="https://github.com/jamiegonzalez/idk/assets/131913466/6c8a9c09-efd5-4c0d-a419-4232485c058a">
 
-### Viewing Source Localization Results
+### Viewing Source Localization Results in AFNI
+
+
 
 ... 
 
