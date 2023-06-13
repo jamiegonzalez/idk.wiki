@@ -6,8 +6,17 @@
 ## Table of Contents
 
 1. [Data Preparation](#data-preparation)
-
+* [1.1 Data Preprocessing](#preprocessing)
+* [1.2 Data Duration](#data-duration)
+* [1.3 Data Format](#data-format)
+* [1.4 Spatial Filter](#spatial-filter)
+* [1.5 Channel Locations](#channel-locations)
+* [1.6 Viewing Data](#viewing-data)
+* [1.7 MRI Files](#mri-files)
+* [1.8 Coregistering Electrodes to MRI Head](#coregistering-electrodes-to-mri-head)
+* [1.9 Viewing Sources in AFNI](#viewing-sources-in-afni)
 2. [Microstate Analysis](#microstate-analysis)  
+
 
 3. [Source Localization](#source-localization)
 
@@ -15,7 +24,7 @@
 
 ## Data Preparation 
 
-### Preprocessing
+### Data Preprocessing
 Our resting-state EEG data were preprocessed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) (Delorme & Makeig, 2004) in [MATLAB](https://www.mathworks.com/products/matlab.html) (MathWorks, Natick, MA) using custom scripts. The [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this tutorial details our preprocessing pipeline and provides instructions if you wish to use it. You may also use Cartool to preprocess your data, but we do not include a tutorial for this.
 
 ### Data Duration
@@ -129,7 +138,7 @@ _Note._ If you have fiducial channels (i.e., nasion, right and left preauricular
 
 We provide the coregistered 105-channel locations files for each provided set of MRI files, here [INSERT LINK] (one for the 5-8-month-olds and another for 8-11-month-olds). 
 
-### AFNI
+### Viewing Sources in AFNI
 
 Source localization results may be viewed in Cartool. However, after converting source localization results to volumes, they can be viewed and manipulated in other software packages. One of these is [Analysis of Functional NeuroImages (AFNI)](https://afni.nimh.nih.gov/). If you would like to view your source localization results in AFNI, please download AFNI, which is free, before starting this tutorial. 
 
