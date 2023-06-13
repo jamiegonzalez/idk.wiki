@@ -1,5 +1,18 @@
 Tutorial EEG data were preprocessed using a custom pipeline, developed with microstate analysis in mind. Since microstate analysis is an analysis of scalp potential topographies, careful caution must be taken when removing or cleaning topographies. As such, this pipeline tries to strike a balance between removing noise and retaining topographic variance. While it was tested with developmental EEG data, it can be used to preprocess EEG data from most human populations with modifications to the parameters. Further, this preprocessing pipeline - all included scripts - is tailored to our data. However, it can be modified to meet the needs of your data.
 
+*** 
+
+## Table of Contents
+
+[1. Getting Started with Preprocessing](#getting-started-with-preprocessing)
+
+[2. Preprocessing Steps](#preprocessing-steps)
+
+[3. Preprocessing Log & Quality Checks](#preprocessing-log--quality-checks)
+
+***
+
+
 ## Getting Started with Preprocessing
 
 **Data**
