@@ -220,3 +220,5 @@ Five themes of criteria (mix of subjective and objective) are used to assess dat
 
 5. **Final Data Duration**
 * At least X seconds of data must be available (you set X based on your analysis). This tutorial requires at least 300 seconds of clean, artifact-free data per participant. _Objective_
+
+Data that do not meet ALL criteria are removed from further analyses.
