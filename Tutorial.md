@@ -160,11 +160,11 @@ Source localization results may be viewed in Cartool. However, after converting 
 
 ## Microstate Analysis
 
-This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old infants in 3 primary stages. This tutorial also performs source localization on group-level microstates. 
+This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old infants in 3 primary stages. This tutorial also performs source localization on group-level microstates. Please be aware that many details will be left out of this tutorial as they are described thoroughly in Cartool's **Reference Guide**.
 
 ### Stage 1: Individual-Level
 
-The first stage of microstate analysis is performed at the individual-level. For each participant, an optimal set of microstates is identified (either one set if you select the entire dataset approach or many sets if you select the resampling approach below). 
+The first stage of microstate analysis is performed at the individual-level. For each participant, _k_-means clustering identifies 1) an optimal set of _k_ microstates (_Entire Dataset_ approach below; traditional method), or 2) many optimal sets of _k_ microstates (_Resampling_ approach below; new method). The latter approach is recommended.
 
 Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG files**
 
@@ -172,27 +172,29 @@ In the **File Presets** drop-down, select one of the following:
 1. Resting / First Stage on Individual(s) / Entire Dataset
 2. **Resting / First Stage on Individual(s) / Resampling** (RECOMMENDED)
 
-We recommend the resampling approach, which improves the results of K-means clustering. This approach is described in Cartool's Reference Guide, including reasons for why you should use it.
+The resampling approach is recommended because it drastically improves the results of _k_-means clustering. This approach is described in detail in Cartool's *Reference Guide* with reasons for why you should use it.
 
 In the **(1) Segmenting Groups of Files** section, click **Add New Group of Files** and load your preprocessed and spatially filtered EEG data files.
 
-In the **(2) Epochs** section, next to **Resampled Epochs**, which should already be selected if you selected the resampling preset above, enter the number of **Epochs** as **50** in the first box (we recommend always using 50) and adjust the number of time frames in the send box (**[TF]**) so that you are **Covering** at least **95% Data** (do not modify the third box; it automatically changes as you adjust the first two boxes). We like to get to **Covering 99.9% Data**, but anything above 95% is appropriate (the higher this number, the more data you are representing in the K-means computation). The number of time frames will depend on the duration of your data. For example, with 5 minutes of data, we need **50 Epochs, of 10000 [TF], Covering 99.9% Data**. The more data you have, the higher the number of time frames you will enter in the second box. If you chose to perform Stage 1 on the Entire Dataset, ignore this section (it will not be selected).
+In the **(2) Epochs** section, next to **Resampled Epochs**, which should already be selected if you selected the resampling preset above, enter the number of **Epochs** as **50** in the first box (50 is recommend, but you can set this number as you wish) and adjust the number of time frames in the send box (**[TF]**) so that you are **Covering** at least **95% Data** (do not modify the third box; it automatically changes as you adjust the first two boxes). 
+* It is recommended that you get to **Covering 99.9% Data**, but anything above 95% is appropriate (the higher this number, the more data you are representing in the _k_-means computation). The number of time frames will depend on the duration of your data. For example, with 300 seconds or five minutes of data, you must input **50 Epochs, of 10000 [TF], Covering 99.9% Data**. The more data you have, the higher the number of time frames you will enter in the second box. 
+* If you chose to perform Stage 1 on the Entire Dataset, ignore this section (it will not be selected).
 
-In the **(3) Files Options** section, click **Browse** to set the path of where you want to save the results of Stage 1. Sometimes, strangely, after selecting your file path, the number of Epochs in the first box changes. If this happens, just change it back to 50.
+In the **(3) Files Options** section, click **Browse** to set the path of where you want to save the results of Stage 1. Sometimes, strangely, after selecting your file path, the number of **Epochs** in the first box changes. If this happens, just change it back to 50 (or whatever number you entered).
 
 <img width="400" alt="stage_1_1" src="https://github.com/jamiegonzalez/idk/assets/131913466/407ee5f1-c9ae-4621-a0aa-d59a10e66ec0">
 
-We are not done yet! Click **Next**.
+Click **Next**.
 
 In the **Computation Presets** drop-down, select **EEG / Surface / Rest. States / Individuals / K-Means (recommended)**.
 
-The recommended approach will extract topographies only at GFP peaks, which have the highest signal-to-noise. The **All Data** approach will extract topographies at every time frame, which will decrease the quality of your K-means output. For example, the time between GFP peaks may represent transition topographies (i.e., those that reflect the transition between one microstate to an another). We do not want to include these topographies in the K-means computation because they do not represent microstates per se. Backfitting (Stage 3; described later) will be performed on all time frames though.
+The recommended approach will extract topographies only at GFP peaks, which have the highest signal-to-noise. The **All Data** approach will extract topographies at every time frame, which will decrease the quality of your _k_-means output. For example, the time between GFP peaks may represent transition topographies (i.e., those that reflect the transition between one microstate to an another). We do not want to include these topographies in the _k_-means computation because they do not represent microstates per se. Backfitting (Stage 3; described later) will be performed on all time frames though.
 
-In the **(1) Data Preprocessing** section, deselect the Spatial Filter because we already applied it earlier (be careful not to apply the spatial filter more than once). Also, deselect **But Excluding Bad Epochs** because you should have already excluded any bad epochs during preprocessing (which is the case if you are using our data preprocessing scripts). If you only marked bad epochs during preprocessing, but did not remove them, then you should keep this option selected and provide marker information so that Cartool knows what data to include versus exclude.
+In the **(1) Data Preprocessing** section, deselect the **Spatial Filter** because you already applied it earlier (be careful not to apply the spatial filter more than once). Also, deselect **But Excluding Bad Epochs** because you should have already excluded any bad epochs during preprocessing (which is the case if you are using the [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) scripts provided in this tutorial). If you only marked bad epochs during preprocessing, but did not remove them, then you should keep this option selected and provide marker information so that Cartool knows what data to include and what data to exclude.
 
-In the **(2) Clustering Parameters** section, do not change anything unless you do not want to use K-Means. While you technically can use T-AAHC, we always recommend K-Means for resting-state data. This is why T-AAHC is not an option in the presets drop-down for resting-state, but you can change from K-means to T-AAHC here if you would like.
+In the **(2) Clustering Parameters** section, do not change anything unless you do not want to use _k_-means. While you technically can use T-AAHC, K-Means is always recommended for resting-state data. This is why T-AAHC is not an option in the presets drop-down for resting-state, but you can change from _k_-means to T-AAHC here if you wish.
 
-In the **(3) Temporal Postprocessing** section, do not change anything either. This is done during backfitting (Stage 3), not now.
+In the **(3) Temporal Postprocessing** section, do not change anything. Temporal postprocessing is performed during backfitting (Stage 3), not now.
 
 <img width="400" alt="stage_1_2" src="https://github.com/jamiegonzalez/idk/assets/131913466/28ff344f-9de3-44b6-92a9-41dd73ff0414">
 
@@ -201,16 +203,16 @@ Click **Process**.
 #### Stage 1 Outputs
 
 After the computation is done, the location you specified will contain a folder with four files for each resampled epoch for each participant (or just four files for each participant if you did not use the resampling approach).
-1. Data file with **.ep** extension (contains the identified optimal microstate)
-2. Verbose (history/information) file with **.vrb** extension (tells you what was done; inputs)
-3. Error file with **.data** extension (tells you how many microstates was optimal... more on this later during Stage 2)
-4. Markers file with **.mrk** extension (ignore this; not important)
+1. Data file with **.ep** extension (contains the identified optimal microstate for a given epoch).
+2. Verbose (history/information) file with **.vrb** extension (tells you what was done; inputs).
+3. Error file with **.data** extension (tells you how many microstates were optimal for a given epoch... more on this later during Stage 2).
+4. Markers file with **.mrk** extension (ignore this; it is not needed or important).
 
-In this tutorial, we chose to have 50 epochs during resampling, which means each participant should have 200 files. Since we have 55 participants, this will result in 11,000 files. Do not worry - these files are tiny! All together, the folder takes up only 353 MB. 
+In this tutorial, the number of resampled epochs is set to 50, which means that each participant will have 200 files. Since there are 55 participants in this tutorial, 11,000 files will be produced. Do not worry - these files are tiny! All together, the folder takes up only 353 mb.
 
 ### Stage 2: Group-Level
 
-The second stage of microstate analysis is performed at the group-level. An optimal set of microstates is identified for the group. 
+The second stage of microstate analysis is performed at the group-level. Here, _k_-means clustering identifies, for the group of participants, 1) an optimal set of _k_ microstates (_Entire Dataset_ approach below; traditional method), or 2) many optimal sets of _k_ microstates (_Resampling_ approach below; new method). As in Stage 1, the __Resampling__ approach is recommended. If using the __Resampling__ approach, one optimal set of _k_ microstates will then be identified from the many optimal sets of _k_ microstates. As such, the result of Stage 2 will be one set of _k_ microstates that best explain the topographic variance of the group of participants.
 
 Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG files**
 
@@ -218,17 +220,17 @@ In the **File Presets** drop-down, select one of the following:
 1. Resting / Second Stage on Group(s) / Entire Dataset
 2. **Resting / Second Stage on Group(s) / Resampling** (RECOMMENDED)
 
-In the **(1) Segmenting Groups of Files** section, click **Add New Group of Files** and load all of the data files (the ones with a **.ep** extension) that are in your Stage 1 results folder. In our tutorial data, this is 2750 files (i.e., 50 resampled epochs x 55 participants in Stage 1 = 2750 files).
+In the **(1) Segmenting Groups of Files** section, click **Add New Group of Files** and load all of the data files (the ones with a **.ep** extension) that are in your Stage 1 results folder. In this tutorial's data, this is 2750 files (i.e., 50 resampled epochs x 55 participants in Stage 1 = 2750 **.ep** files).
 
-In the **(2) Epochs** section, next to **Resampled Epochs**, again, we recommend the resampling approach:
-* **Epochs** = 100 (always)
-* **Time frames** **[TF]** = 1000 (dependent on your data; here 1000 gives us **Covering 99.9% Data***)
+In the **(2) Epochs** section, next to **Resampled Epochs**, again, the resampling approach is recommended:
+* **Epochs** = 100 (always).
+* **Time frames** **[TF]** = 1000 (dependent on your data; here 1000 results in **Covering 99.9% Data***).
 
 In the **(3) Files Options** section, click **Browse** to set the path of where you want to save the results of Stage 2.
 
 <img width="400" alt="stage_2_1" src="https://github.com/jamiegonzalez/idk/assets/131913466/b565e4ff-e14c-4ace-ae99-a2a12abdfbb8">
 
-We are not done yet! Click **Next**.
+Click **Next**.
 
 In the **File Presets** drop-down, select **EEG / Surface / Rest. States / Grand Clust. / K-Means**.
 
@@ -241,31 +243,34 @@ Click **Process**.
 #### Stage 2 Outputs
 
 After the computation is done, the location you specified will contain a folder with one folder called **Resampling**, one **.data** file, and several **.ep** files.
-1. The **Resampling** folder will contain - similar to the outputs of Stage 1 - four files per resampled epoch
-2. The **.data** file will contain the optimal microstate solution
+
+1. The **Resampling** folder will contain - similar to the outputs of Stage 1 - four files per resampled epoch. 
+
+2. The **.data** file will contain the optimal solution of _k_ microstates.
 
 <img width="400" alt="stage_2_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/97645ce9-47a1-4e70-a6fa-0888b449d06a">
 
-* At the top of this window, it says **Segmentation = 5** **MetaCrit = 1**. This means that the optimal microstate solution is 5 microstates. The 5-microstate solution is also highlighted in red. You can click on the other two solutions and you will see the segmentation number change as well as the **MetaCrit**, which is discussed in Cartool's Reference Guide. 
+Notice that at the top of this window, it says **Segmentation = 5** **MetaCrit = 1**. This means that the optimal microstate solution is five microstates. The five-microstate solution is also highlighted in red. You can click on the other two solutions and you will see the segmentation number change as well as the **MetaCrit**, which is discussed in Cartool's **Reference Guide**. 
+* The following paper also summarizes the meta-criterion nicely: Bréchet, L., Brunet, D., Birot, G., Gruetter, R., Michel, C. M., & Jorge, J. (2019). Capturing the spatiotemporal dynamics of self-generated, task-initiated thoughts with EEG and fMRI. _Neuroimage_, 194, 82-92.
 
-3. The **.ep** files are the different microstate solutions
-* Since the optimal solution is 5 microstates, the only one of these files that we care about is the one ending in **Resampled.05.(05).ep**
-* You can open this file in a new Cartool window and _link_ it to your channel locations file to view the 5 microstates
+3. The **.ep** files are the different microstate solutions.
+* Since the optimal solution is five microstates, the relevant file with the five microstates is the one ending in **Resampled.05.(05).ep**.
+* You can open this file in a new Cartool window and _link_ it to your channel locations file to view the five microstates.
 
 <img width="700" alt="stage_2_4" src="https://github.com/jamiegonzalez/idk/assets/131913466/5c647286-2c25-42f7-89f2-b0c9fd63cefd">
 
-* Here, when I linked the two files, I then highlighted the entire left window with my cursor (you can see it is highlighted in red), and in the right window, I selected the 2D symbol and the 10th symbol (which looks like a few microstates partially overlapping each other and three dots on top of them) to display all five microstates at the same time. These are our group-level microstates! All that is left is to _backfit_ them onto the original data (Stage 3).
+* To link the two files as in the screenshot above, highlight the entire left window with your cursor (you can see it is highlighted in red), and in the right window, select the 2D symbol and then the 10th symbol (which looks like a few microstates partially overlapping each other and three dots on top of them) to display all five microstates at the same time. These are the group-level microstates. All that is left is to _backfit_ them to the original data (Stage 3).
 * If you are curious, you can also view the other solutions that are not optimal. 
 
 ### Stage 3: Backfitting
 
-The third stage of microstate analysis is performed at the individual-level. The optimal set of microstates that we identified for the group - the result of Stage 2 - can now be back-fit or back-projected to the original spatially-filtered data of each participant. This procedure results in a spreadsheet with values of each microstate's temporal properties for each participant. 
+The third stage of microstate analysis - called backfitting - is performed at the individual-level. The optimal set of microstates that were identified for the group in Stage 2 can now be backfit or back-projected to the original spatially-filtered data of each participant. This procedure results in a spreadsheet with values of each microstate's temporal properties for each participant. 
 
 Go to **Tools** -> **EEG and Tracks** -> **Fitting templates to EEG files**
 
 In the **(1) Template to Fit** section, click **Browse** next to **Fit with Templates from File** and find your **.ep** file with the optimal number of microstates (it should be in your Stage 2 outputs folder). In this tutorial, this is the file ending in **Resampled.05.(05).ep**.
 
-In the **(2) Groups of Files to be Fitted** section, click **Add New Group of Files** and find your original spatially-filtered EEG data. Select all of the files (here we have 55) and click **Open**.
+In the **(2) Groups of Files to be Fitted** section, click **Add New Group of Files** and find your original spatially-filtered EEG data. Select all of the files (here there are 55) and click **Open**.
 
 Do not do anything in the **(3) Epochs to fit** section.
 
@@ -275,19 +280,17 @@ In the **(4) Output Options** section, click **Browse** to set the path of where
 
 Click **Next**.
 
-In the **File Presets** drop-down, select **EEG / Surface / Spontaneous**. This preset will back-fit the microstates on all time points. 
+In the **File Presets** drop-down, select **EEG / Surface / Spontaneous**. This preset will backfit the microstates to all time frames rather than just GFP peaks.
 
-In **(1) Data Preprocessing**, de-select the *Spatial Filter, using XYZ file**, which is preselected. We already applied the spatial filter before we even began the microstate analysis, so we do not need to do it again. Leave everything else as is in this section and in the **(2) Labeling Parameters** section.
+In **(1) Data Preprocessing**, deselect the *Spatial Filter, using XYZ file**, which is preselected. You already applied the spatial filter before you began the microstate analysis, so you do not need to do it again. Leave everything else as is in this section, and in the **(2) Labeling Parameters** section.
 
-In the **(3) Temporal Postprocessing** section, select **Rejecting Small Segments** so that both **Segments Temporal Smoothing** and **Rejecting Small Segments** are selected. Now, the number you enter for both **Window Half Size** and **Shorter or equal to** boxes will be the same. In fact, when you change the first one, the second one should change too. This number will depend partially on your data's sampling rate and the minimum duration of time for which you believe a microstate is a microstate. For example, we believe a microstate is not a microstate if it is shorter than 30 ms. The number we enter in these two boxes is therefore 8 because our sampling rate is 250 Hz or 1 data point for every 4 ms. If we enter 8, that means microstates shorter than 32 ms will be rejected (the first half will go to the preceding microstate and the second half will go to the proceeding microstate). Also, the sliding window for temporal smoothing will be 32 ms as well. Leave the **Strength (Besag factor)** as is (should be automatically 10). Additional information about temporal postprocessing can be found in Cartool's Reference Guide. 
+In the **(3) Temporal Postprocessing** section, select **Rejecting Small Segments** so that both **Segments Temporal Smoothing** and **Rejecting Small Segments** are selected. Now, the number you enter for both **Window Half Size** and **Shorter or equal to** boxes will be the same. In fact, when you change the first one, the second one should change too. This number will depend partially on your data's sampling rate and the minimum duration of time for which you believe a microstate is a microstate. For example, if a microstate is not a microstate if it is shorter than 30 ms, then the number to enter in these two boxes is 8 because the sampling rate here is 250 Hz or 1 data point for every 4 ms. If you enter 8, that means microstates shorter than 32 ms will be rejected (the first half will go to the preceding microstate and the second half will go to the proceeding microstate). Also, the sliding window for temporal smoothing will be 32 ms as well. Leave the **Strength (Besag factor)** as is (should be automatically 10). Additional information about temporal postprocessing can be found in Cartool's **Reference Guide**.
 
 <img width="400" alt="stage_3_2" src="https://github.com/jamiegonzalez/idk/assets/131913466/0ea323a0-7d1c-4c63-a975-f0a1486b682f">
 
 Click **Next**.
 
-In the **(1) Variables to Extract** section, select which temporal properties you want values for. 
-
-We usually select:
+In the **(1) Variables to Extract** section, select which temporal properties you want values for. Those recommended are:
 * Mean GFP
 * Mean Correlation
 * GEV
@@ -305,22 +308,24 @@ Click **Process**.
 
 #### Stage 3 Outputs
 
-After the computation is done, the location you specified will contain a folder with several files and folders. For this tutorial, we only care about the following:
-* **Data Clusters** folder: Contains 5 files per participant. Each file represents all time points labeled with a particular microstate. This folder will be needed for source localization later.
-* **Markov Chains** folder: Contains transition probabilities. Please see Cartool's Reference Guide for more information. 
+After the computation is done, the location you specified will contain a folder with several files and folders. For this tutorial, only the following are relevant:
+* **Data Clusters** folder: Contains five files per participant. Each file represents all time points labeled with a particular microstate. This folder will be needed for source localization later.
+* **Markov Chains** folder: Contains transition probabilities. See Cartool's **Reference Guide** for more information. 
 * File ending in **.csv**: Spreadsheet with values for all temporal parameters
 * File ending in **.ep**: The same microstate solution file as in Stage 2.
 * File ending in **.vrb**: History file with input parameters.
 
-_Note._ For all files, microstates are ordered in the same order as in the **.ep** file.
+_Note._ For all files, microstates are ordered in the same order as in the **.ep** file. The order DOES NOT correspond to canonical microstate A, B, C, D, E, F, G labeling. 
 
 ***
 
 ## Source localization
 
-We are ready to perform source localization on our microstates. Source localization is important because it helps to determine the functional significance of microstates. Without source localization, it will be very hard to interpret any brain-behavior relationships your observe with the temporal properties of microstates; especially when working with populations that do not have much previous research to base findings on (e.g., infants).
+You are ready to perform source localization on the microstates. Source localization is important because it helps to determine the functional significance of microstates. Without source localization, it will be very hard to interpret any brain-behavior relationships you observe with the temporal properties of microstates; especially when working with populations that do not have much previous research to base findings on (e.g., infants and children).
 
-Note. Each step of source localization must be done separately for different age groups / different MRI files. In this tutorial, we have separate MRI files for 5-to-8 and 8-to-11-month-olds, so we will perform source localization for each separately. 
+_Note 1._ Each step of source localization must be done separately for different age groups / different sets of MRI files. In this tutorial, there are separate MRI files for 5-to-8- and 8-to-11-month-olds. Thus, for the current tutorial, you should perform source localization separately for 5-to-7-month-olds (using the MRI files for 5-to-8-month-olds) and 8-to-10-month-olds (using the MRI files for 8-to-10-month-olds). The steps below will only be demonstrated for the 5-to-7-month-olds, so they should be repeated for the 8-to-10-month-olds after.
+
+_Note 2._ Source localization will take up a lot of storage on your computer. Check your storage capacity before starting to prevent crashing.
 
 ### Creating Inverse Solution Matrices 
 
@@ -330,17 +335,17 @@ In the **(1) MRIs Preprocessing** section, next to **MRIs Presets**, select **Sk
 
 In the **(2) Electrodes Preprocessing** section, next to **Electrodes Presets**, select **Coregistration already done / Just load the file already** because your channels should be ready to go (if you followed steps in the **Data Preparation** section). **Browse** for the file. 
 
-In the **(3) Solution Space** section, next to **Solution Space Presets**, select **Computing the Solution Points / Adult**. The difference between the **Adult** and the **Newborn** options is that the **Adult** one will only place solution points in the grey matter while the **Newborn** one will place solution points in the entire brain (grey and white matter). This is because grey and white matter are hard to distinguish in the newborn brain. In this tutorial, we select the **Adult** option because grey and white matter are differentiated enough in the 5-to-11-month brain. 
+In the **(3) Solution Space** section, next to **Solution Space Presets**, select **Computing the Solution Points / Adult**. The difference between the **Adult** and the **Newborn** options is that the **Adult** one will only place solution points in the grey matter while the **Newborn** one will place solution points in the entire brain (grey and white matter). This is because grey and white matter are not yet differentiated in the newborn brain. In this tutorial, the **Adult** option is selected because grey and white matter is differentiated enough in 5-to-11-month olds. 
 
-Next, we select the **Number / Resolution of Sol. Points**. Numbers < 10 will be in millimeters while numbers > 10 will be number of solution points. We recommend using millimeters because it is easier to understand / interpret. Here, we enter 5 to represent 5 mm resolution.
+Next, select the **Number / Resolution of Sol. Points**. Numbers < 10 will be spacing of voxels in millimeters while numbers > 10 will be the number of solution points fit in the grey matter. Using millimeters is recommended because it is easier to understand / interpret. 5 mm will be used in this tutorial to represent a 5 mm resolution of source localization results.
 
-In the **Lead Field (Forward Model)** section, select which **LSMAC** model you want. We recommend using a 4- or 6-shell model. For our data, we will use a 4-shell model and select **LSMAC / 4-Shell / Exact Equations**. 
+In the **Lead Field (Forward Model)** section, select which **LSMAC** model you want. It is recommended that you use a 4- or 6-shell model as these are the most recent and accurate. For this tutorial's data, a 4-shell model will be selected (select **LSMAC / 4-Shell / Exact Equations**). 
 
 Next to **Targeted Age**, enter the mean age of your participants in years (here, .54), which will automatically adjust the **Skull Conductivity** and ** Adjusting Skull Mean Thickness to** values.
 
-In the **(5) Inversion (Inverse Model)** section, select which **Inverse Models** you want. This will depend on the goals of your analysis. In this tutorial, we select only **LORETA**.
+In the **(5) Inversion (Inverse Model)** section, select which **Inverse Models** you want. This will depend on the goals of your analysis. In this tutorial, only **LORETA** is selected. Discussion of the different inverse models is beyond the scope of this tutorial, but is an important _a priori_ decision that you should make.
 
-Finally, in the **Options** section, **Browse** for your output path. Next to **User Annoyance Level**, we always recommend using **Interactive Processing** which will do a lot of checks to make sure the inverse solution matrices are created properly. 
+Finally, in the **Options** section, **Browse** for your output path. Next to **User Annoyance Level**, **Interactive Processing** is recommended, which will walk you through several checks to make sure the inverse solution matrices are created properly. 
 
 <img width="300" alt="sources_1" src="https://github.com/jamiegonzalez/idk/assets/131913466/609078e1-6302-4e70-b0bd-06f7660505ce">
 
@@ -352,11 +357,11 @@ This process will produce a folder with your inverse solution matrices. You will
 
 Go to **Tools** -> **Inverse Solutions** -> **Computing Results of Inverse Solutions**.
 
-Next to **EEG Presets**, select **Resting States - Clusters from Fitting output**. Clusters are what we get from backfitting during stage 3 of microstate analysis.
+Next to **EEG Presets**, select **Resting States - Clusters from Fitting output**. Clusters are produced during Stage 3 (backfitting) of microstate analysis.
 
-In the **(1) Groups of EEG Files** section, press **Add New Groups of Files** and browse for the **Data Clusters** folder in your microstate analysis stage 3 output folder. Select all files. Cartool will then organize them for you by microstate. Check to make sure it looks good. Here, we should have 29 files (each from one participant) and 5 clusters, 1 for each microstate (remember this is only the 5-to-7-month-olds; the other 26 participants will be processed separately since they require difference inverse solution matrices). 
+In the **(1) Groups of EEG Files** section, press **Add New Groups of Files** and browse for the **Data Clusters** folder in your microstate analysis Stage 3 output folder. Select all files. Cartool will then organize them for you by microstate. Check to make sure it is accurate. Here, you should have 29 files (each from one participant) and five clusters, one for each microstate (remember this is only the 5-to-7-month-olds for now; the other 26 participants will be processed separately since they require different inverse solution matrices). 
 
-In the **(2) EEG Preprocessing** section, deselect **EEG Spatial Filter, using XYZ file**. Our data are already spatial filtered and we should not apply the spatial filter again.
+In the **(2) EEG Preprocessing** section, deselect **EEG Spatial Filter, using XYZ file**. The data are already spatially filtered.
 
 In the **(3) Inverse Processing** section, select **Browse** next to **Inverse Matrix File** and find the file with your inverse model, which you created in the previous step (here, LORETA). The file will end in a **.is** extension. Do not touch anything else in this section.
 
@@ -366,15 +371,15 @@ Also, do not touch anything in the **(4) Inverse Postprocessing** or **(5) Outpu
 
 Click **Process**.
 
-This process will compute produce source localization results for each of your microstate. They will be in the **Data Clusters** folder of your stage 3 outputs. There will be a **.ris** file for each microstate (will look something like **Centroids.Cond 1.ris**, **Centroids.Cond 2.ris**, and so on). And there will be a **Centroids.Subj Mean.ris** file. This will contain the mean sources for each microstate across participants in one file. The latter is the file we will use in the next step. 
+This process will produce source localization results for each of your microstate. They will be in the **Data Clusters** folder of your Stage 3 outputs folder. There will be a **.ris** file for each microstate (it will look something like **Centroids.Cond 1.ris**, **Centroids.Cond 2.ris**, and so on). And there will be a **Centroids.Subj Mean.ris** file as well. This will contain the mean sources for each microstate across participants in one file. The latter is the file you will work with in the next step. 
 
 ### Thresholding Results 
 
-Right now, the **Centroids.Subj Mean.ris** file contains the mean sources for each microstate across participants. We need to threshold this file so that we only get the sources that are active in at least 95% of participants for each microstate (or whatever threshold you want based on your goals). 
+Right now, the **Centroids.Subj Mean.ris** file contains the mean sources for each microstate across participants. This file needs to be thresholded so that only the sources that are active in at least 95% of participants (95th percentile of active sources) for each microstate are displayed (or whatever threshold you want based on your goals).
 
 Go to **Tools** -> **EEG and Tracks** -> **Exporting / Reprocessing Tracks**.
 
-Click **Other Filters** and select **Thresholding, keeping Above**. Enter .95 (or whatever threshold you want). We recommend at least .90. The greater the threshold, the more likely those sources are reflective of a particular microstate. 
+Click **Other Filters** and select **Thresholding, keeping Above**. Enter .95 (or whatever threshold you want). At least .90 is recommended. The greater this threshold, the more likely your sources are reflective of the true sources of a particular microstate. 
 
 Press **OK**.
 
@@ -382,19 +387,19 @@ In the **(5) Output File** section, rename the **Filename Infix** if you wish, a
 
 Press **Batch Process** and find your **Centroids.Subj Mean.ris** file (or just drag it in). 
 
-When asked to provide a sampling frequency, either leave it as 1000 or press **Cancel**. DO NOT change it to the sampling frequency of your data. The **Centroids.Subj Mean.ris** file has 1 time frame for each microstate, so if you change it to anything but 1000, things will get messed up. 
+When asked to provide a sampling frequency, either leave it as 1000 or press **Cancel** (canceling will still run the above process). DO NOT change it to the sampling frequency of your data. The **Centroids.Subj Mean.ris** file has one time frame for each microstate, so if you change it to anything but 1000, your data will be wrong.
 
 <img width="300" alt="sources_5" src="https://github.com/jamiegonzalez/idk/assets/131913466/ee5c2f0a-0c40-467b-a15d-69ada4c491c1">
 
 <img width="300" alt="sources_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/f82e517a-4bb5-4137-a38c-53ae4bca2915">
 
-Now we have source localization results that are thresholded to the 95th percentile.
+Now, you will have source localization results that are thresholded to the 95th percentile.
 
-You can view your sources directly in Cartool. Or you can convert them to volumes and view them in other software. We like the latter. If you would like the former, your can link the thresholded file with your channel locations file. Otherwise, see below.
+You can view your sources directly in Cartool or you can convert them to volumes and view them in other software. The latter will now be demonstrated. If you would like the former (to view results in Cartoool), you can link the thresholded file with your channel locations file (see Cartool's **Reference Guide**).
 
 ### Results of Inverse Solutions to Volumes
 
-Currently, source localization results are 2D. To get them into AFNI, we need to convert them to 3D.
+Currently, source localization results are 2D. To get them into AFNI, they need to be converted to 3D.
 
 Go to **Tools** -> **Inverse Solutions** -> **Results of Inverse Solutions to Volumes**.
 
@@ -404,19 +409,14 @@ In the **(1) Volume Parameters** section, **Browse** for your **Grey Mask File**
 
 In the **(2) Temporal Parameters** section, select **Processing All Data**. 
 
-You do not nee to change anything int he **(3) Output Options** section. 
+You do not need to change anything in the **(3) Output Options** section. 
 
 <img width="300" alt="sources_4" src="https://github.com/jamiegonzalez/idk/assets/131913466/6c8a9c09-efd5-4c0d-a419-4232485c058a">
 
-Press **Batch Process* and find your thresholded source localization file (or just drag it in). Cartool will now create a separate **.nii** file for each microstate in the same folder. The file ending in **TF0.ris.nii** will be microstate 1 and so on. 
+Press **Batch Process* and find your thresholded source localization file (or just drag it in). Cartool will now create a separate **.nii** file for each microstate in the same folder. The file ending in **TF0.ris.nii** will be microstate one, **TF1.ris.nii** will be microstate two, and so on (i.e., the numbers start from 0 not 1).
 
 ### Viewing Source Localization Results in AFNI
 
-You are ready to view your results in AFNI. You will need the volumes you created for each microstate in the previous section and you will need either the Brain or Head MRI files (either will work, the Head will include the skull when viewing results). In AFNI, select the Brain of Head MRI files as your Underlay and one of the microstate files as your Overlay. You should now see 3D sources on an MRI!
+Final stretch! You are ready to view your results in AFNI. You will need the volumes you created for each microstate in the previous section and you will need either the brain MRI file. In AFNI, select the brain MRI file as your underlay and one of the microstate volume files as your overlay. You should now see 3D sources on an MRI brain. 
 
-Why we like AFNI... AFNI can do a variety of things:
-- Binarize
-- Demean
-- Compute Dice coefficient
-- Etc.
-...
+AFNI is useful because you can easily manipulate the data. For example, it possible to binarize or demean sources. Demonstration of these manipulations is beyond the scope of the current tutorial.
