@@ -110,9 +110,7 @@ _Note._ If preprocessing your own EEG data, it is likely that you will not need 
 
 Script File Name: **create_events.m**
 
-You do not need to do anything with this script. You do not even have to open it if you are preprocessing our data because it is a function that is already embedded within Script 1. Just makes sure it is on your path or it might not be able to call it.
-
-This script adds _start_ and _end_ events to the EEG data, marking when each video started and ended. 
+You do not need to do anything with this script. You do not even have to open it if you are preprocessing this tutorial's data because it is a function that is already embedded within **Script 1**. Just makes sure it is on your path or **Script 1** will not be able to call it. **Script 2** marks when each video started and ended with event tags. 
 
 ***
 
@@ -120,27 +118,35 @@ This script adds _start_ and _end_ events to the EEG data, marking when each vid
 
 Script File Name: **baby_rest_process_subject.m**
 
-This script provides all of the preprocessing steps that will be performed for each subject. You will never run this script, but you will edit data paths and, if needed (if processing your own data), parameters.
+This script provides all of the preprocessing steps that will be performed for each subject. You will never run this script, but you will edit data paths and, if needed (if processing your own data), parameters. This script will be called when you run **Script 3B**.
 
-1. Filter data (1 to 40 Hz bandpass; Hamming windowed sinc finite impulse response (FIR) filter)
+1. Filter data (1 to 40 Hz bandpass; Hamming windowed sinc finite impulse response (FIR) filter). This bandpass is commonly used in microstate analysis, and helps ICA and ASR below.
 
-2. Remove electrical line noise. Despite the 40 Hz low-pass filter, electrical line noise was still present for some participants using CleanLine. 
+2. Remove electrical line noise. Despite the 40 Hz low-pass filter, electrical line noise may still be present for some participants in this tutorial's data. It is cleaned using CleanLine. 
+* If you are not in the USA, you may need to modify some values in this line of code. 
+* If you are processing your own data and electrical line noise is not a concern of yours, you may remove this part of the code. 
 
-3. Remove bad channels. Criteria: 1) flat for more than 5 seconds, 2) contained more than 4 standard deviations of line noise relative to its signal (based on the total channel population), or 3) correlated at less than .8 to an estimate based on nearby channels.
+3. Remove bad channels. Criteria: 1) flat for more than 5 seconds, 2) contains more than 4 standard deviations of line noise relative to its signal (based on the total channel population), or 3) correlates at less than .8 to an estimate based on nearby channels.
 
 4. Interpolate bad channels using spherical splines.
 
 5. Re-reference data to the average.
 
-6. Create a copy of the data, remove artifacted portions with Artifact Subspace Reconstruction (ASR), and re-reference the data again. For ASR: Burst criterion or maximum acceptable 0.5 second window standard deviation set conservatively to 20. Data are removed, not reconstructed, and on a copy of the data. Mark additional periods of data as bad if a channel’s power exceeds 7 standard deviations; remove periods only if more than 25% of channels during a given period are marked as bad.
+6. Create a copy of the data, remove artifacted portions with Artifact Subspace Reconstruction (ASR), and re-reference the data again. 
+* For ASR, burst criterion or maximum acceptable 0.5 second window standard deviation is set conservatively to 20.
+* Data are removed, not reconstructed, and on a copy of the data. 
+* Additional periods of data are marked as bad if a channel’s power exceeds 7 standard deviations; periods are removed only if more than 25% of channels during a given period are marked as bad.
 
-7. Perform extended infomax ICA with PCA dimension reduction on data (50 PCA components) resulting from previous step and flag components related to eye or muscle artifacts. PCA needed given large number of channels and relatively small number of data points. Flag components with >= 70% of being related to eye or muscle artifacts using ICLabel.
+7. Perform extended infomax ICA with PCA dimension reduction (50 PCA components) on resulting data from previous step and flag components related to eye or muscle artifacts. 
+* PCA is needed given the large number of channels and relatively small number of data points. Rule-of-thumb from [SCCN](https://sccn.ucsd.edu/wiki/Makoto%27s_preprocessing_pipeline#Is_using_PCA_absolutely_bad_for_ICA.3F_.2812.2F03.2F2021_updated..29): To estimate minimum data length for ICA... (number of electrodes)^2 * k, where k is minimum 20 to 30. If processing your own data, you may need to change the number of PCA components from 50 to something else. 
+* Components with >= 70% of being related to eye or muscle artifacts are flagged using ICLabel. [See here](https://labeling.ucsd.edu/tutorial) for more info on how ICLabel works. If processing your own data, you may want to change the threshold or types of ICA components that are removed. 
 
-8. Copy ICA fields to full-length data and remove flagged components. Full-length data = data just before ASR removed portions containing artifacts. All following steps are performed on this full-length data set. In this way, ASR is only used to feed ICA clean data to maximize its performance.
+8. Copy ICA fields to full-length data and remove flagged components. Full-length data = data just before ASR removed portions containing artifacts. All following steps are performed on this full-length data set. In this way, ASR is only used to feed ICA clean data to maximize its performance, but otherwise full length data is retained. 
 
 9. Segment data into non-overlapping 1-second epochs.
 
-10. Epoch-level artifact rejection and epoch-level channel interpolation with TBT plugin (Ben-Shachar, 2018). Epochs are removed if they have: At least 10 channels with 1) amplitudes greater than 150 μV or less than -150 μV, or 2) joint probabilities (i.e., probabilities of activity) above 3 standard deviations for local or global thresholds. If less than 10 channels meet rejection criteria, the epoch is not removed, but the channels are interpolated for that epoch only. 
+10. Epoch-level artifact rejection and epoch-level channel interpolation with TBT plugin. Epochs are removed if they have: At least 10 channels with 1) amplitudes greater than 150 μV or less than -150 μV, or 2) joint probabilities (i.e., probabilities of activity) above 3 standard deviations for local or global thresholds. If less than 10 channels meet rejection criteria, the epoch is not removed, but the channels are interpolated for that epoch only. 
+* If processing your own data, you may want to change some values here. For example, 150 μV/-150 μV may be too conservative for adults. 
 
 ***
 
@@ -148,7 +154,7 @@ This script provides all of the preprocessing steps that will be performed for e
 
 Script File Name: **baby_rest_process_loop.m**
 
-This script runs Baby Preprocessing Script 3A: Preprocessing Single Subject (Script File Name: **baby_rest_process_subject.m**) for each subject, and at the end of looping through all subjects, it saves a preprocessing log with important information. All you have to do with this script is edit the data paths and press Run.
+This script runs **Script 3A: Preprocessing Single Subject** (Script File Name: **baby_rest_process_subject.m**) for each participant in a loop and saves preprocessed data (as well as some plots) in **.set** format. At the end of the loop, a preprocessing log with important information for each participant will be saved (discussed later). All you have to do with this script is edit the data paths and press Run, which will execute **Script 3A**.
 
 ***
 
@@ -156,7 +162,7 @@ This script runs Baby Preprocessing Script 3A: Preprocessing Single Subject (Scr
 
 Script File Name: **baby_rest_trim_subject.m**
 
-Similar to Script 3A, you will never run this script. But you may need to modify the parameters. This script trims the data to a desired duration and saves each file in a format that is compatible with Cartool.
+Similar to **Script 3A**, you will never run this script. You may, however, need to modify its parameters. This script trims each participant's data to a desired duration and saves each **.set** file in a format that is compatible with Cartool. If you do not wish to trim each participant's data to the same duration, delete this part of the code. 
 
 ***
 
@@ -164,35 +170,43 @@ Similar to Script 3A, you will never run this script. But you may need to modify
 
 Script File Name: **baby_rest_trim_loop.m**
 
-Similar to Script 3B, this script runs Script 4A: Trim Single Subject (Script File Name: **baby_rest_trim_subject.m**) for each subject in a loop. All you need to do is edit the data paths and press Run.
-
+Similar to **Script 3B**, this script runs **Script 4A: Trim Single Subject** (Script File Name: **baby_rest_trim_subject.m**) for each participant in a loop. All you need to do is edit the data paths and press Run, which will execute **Script 4A**.
 
 ***
 
-## Preprocessing Log & Quality Checks
+## Preprocessing Log & Quality Control
 
-The preprocessing log is a CSV spreadsheet that is created after all subjects have been preprocessed with Scripts 3A and 3B. 
+### Preprocessing Log Explained
 
-* Column 1 (currentId): Subject's ID
-* Column 2 (bad_chans): Specific channels that were marked as bad
-* Column 3 (n_bad_chans): Number of channels that were marked as bad
-* Column 4 (post_ASR_data_length): Duration of data was remaining after ASR removed artifacted data
-* Column 5 (var_retained): Variance retained after removal of flagged ICA components 
-* Column 6 (ics_removed): Specific ICA components that were removed
-* Column 7 (n_ics_removed): Number of ICA components that were removed 
-* Column 8 (n_epochs): Number of epochs or seconds of data remaining after preprocessing was done
+The preprocessing log is a **.csv** spreadsheet created after all subjects have been preprocessed with **Script 3A** and **Script 3B**. 
 
-**Quality Criteria**
-1. Bad Channels
-* Number of bad channels must not exceed 15 (approximately 15% of 105 total channels
-* Visualization of bad channel plots must not show clusters of bad channels
-2. ASR
-* Data length after ASR must exceed 60 seconds (otherwise, ICA may not be reliable)
-3. ICA
-* Visualization of decomposition must appear “normal” and “appropriate”
-* Visualization of flagged components must appear eye- or muscle-related
-* Retained variance after removal of flagged components must exceed 50%
-4. Channel Power Spectra
-* Visualization of channel power spectra must appear “normal” and “appropriate”
-5. Data Duration
-* At least X seconds of data must be available (X = your desired duration)
+* Column 1 (**currentId**): Participant identifier 
+* Column 2 (**bad_chans**): Specific channels marked as bad
+* Column 3 (**n_bad_chans**): Number of channels marked as bad
+* Column 4 (**post_ASR_data_length**): Duration of data remaining after ASR removed artifacted portions
+* Column 5 (**var_retained**): Variance retained after removal of flagged ICA components 
+* Column 6 (**ics_removed**): Specific ICA components removed
+* Column 7 (**n_ics_removed**): Number of ICA components removed 
+* Column 8 (**n_epochs**): Number of epochs (seconds) of clean artifact-free data after all preprocessing
+
+### Quality Control Criteria
+
+Five themes of criteria (mix of subjective and objective) are used to assess data quality in this tutorial:
+
+1. **Bad Channels**
+* Number of bad channels must not exceed 15 (approximately 15% of 105 total channels). _Objective_
+* Visualization of bad channel plots must not show clusters of bad channels (a cluster would be bad for interpolation later). _Subjective_
+
+2. **Data Length post-ASR**
+* Data length after ASR must exceed 60 seconds (otherwise, following ICA decomposition may not be reliable). _Objective_
+
+3. **ICA Decomposition**
+* Visualization of decomposition must appear “normal” and “appropriate" (should be done by someone familiar with ICA). _Subjective_
+* Visualization of flagged components must appear eye- or muscle-related (should be done by someone familiar with ICA). _Subjective_
+* Retained variance after removal of flagged components must exceed 50% (if retained variance is < 50%, too much data was thrown out and may not be a good representation of the participant's brain activity) . _Objective_
+
+4. **Channel Power Spectra**
+* Visualization of channel power spectra must appear “normal” and “appropriate” (should be done by someone familiar with power spectra). _Subjective_
+
+5. **Final Data Duration**
+* At least X seconds of data must be available (you set X based on your analysis). This tutorial requires at least 300 seconds of clean, artifact-free data per participant. _Objective_
