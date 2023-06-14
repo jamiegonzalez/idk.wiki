@@ -82,6 +82,8 @@ Press **OK**. Change the **Filename Infix** if you would like (here changed to S
 
 <img width="400" alt="tutorial_spat_file_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/57101ff1-3225-4577-8a12-1fea4094b7ca">
 
+https://github.com/jamiegonzalez/idk/assets/131913466/dbbcf803-89bb-4209-8b14-e61328f1d1b2
+
 ### Viewing Data
 Now that you have a channel locations file and EEG data that are both able to be opened in Cartool, you can view the electrical potential topography at each time frame if you wish. To do this, you will need to “link” the files.
 
