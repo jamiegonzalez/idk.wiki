@@ -176,11 +176,11 @@ Source localization results may be viewed in Cartool. However, after converting 
 
 ## Microstate Analysis
 
-This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old infants in 3 primary stages. This tutorial also performs source localization on group-level microstates. Please be aware that many details will be left out of this tutorial as they are described thoroughly in Cartool's **Reference Guide**.
+This tutorial performs microstate analysis on one group of 55, 5-to-10-month-old infants in 3 primary stages. This tutorial also performs source localization on group-level microstates. Please be aware that some details will be left out of this tutorial as they are described thoroughly in Cartool's **Reference Guide**.
 
 ### Stage 1: Individual-Level
 
-The first stage of microstate analysis is performed at the individual-level. For each participant, _k_-means clustering identifies 1) an optimal set of _k_ microstates (_Entire Dataset_ approach below; traditional method), or 2) many optimal sets of _k_ microstates (_Resampling_ approach below; new method). The latter approach is recommended.
+The first stage of microstate analysis is performed at the individual-level. For each participant, _k_-means clustering identifies 1) an optimal set of _k_ microstates (**Entire Dataset** approach below; traditional method), or 2) many optimal sets of _k_ microstates (**Resampling** approach below; new method). The latter approach is recommended.
 
 Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG files**
 
@@ -188,13 +188,13 @@ In the **File Presets** drop-down, select one of the following:
 1. Resting / First Stage on Individual(s) / Entire Dataset
 2. **Resting / First Stage on Individual(s) / Resampling** (RECOMMENDED)
 
-The resampling approach is recommended because it drastically improves the results of _k_-means clustering. This approach is described in detail in Cartool's *Reference Guide* with reasons for why you should use it.
+The resampling approach is recommended because it drastically improves the results of _k_-means clustering. This approach is described in detail in Cartool's **Reference Guide** with reasons for why you should use it.
 
 In the **(1) Segmenting Groups of Files** section, click **Add New Group of Files** and load your preprocessed and spatially filtered EEG data files.
 
-In the **(2) Epochs** section, next to **Resampled Epochs**, which should already be selected if you selected the resampling preset above, enter the number of **Epochs** as **50** in the first box (50 is recommend, but you can set this number as you wish) and adjust the number of time frames in the send box (**[TF]**) so that you are **Covering** at least **95% Data** (do not modify the third box; it automatically changes as you adjust the first two boxes). 
+In the **(2) Epochs** section, next to **Resampled Epochs**, which should already be selected if you selected the resampling preset above, enter the number of **Epochs** as **50** in the first box (50 is recommend, but you can set this number as you wish) and adjust the number of time frames in the second box (**[TF]**) so that you are **Covering** at least **95% Data** (do not modify the third box; it automatically changes as you adjust the first two boxes). 
 * It is recommended that you get to **Covering 99.9% Data**, but anything above 95% is appropriate (the higher this number, the more data you are representing in the _k_-means computation). The number of time frames will depend on the duration of your data. For example, with 300 seconds or five minutes of data, you must input **50 Epochs, of 10000 [TF], Covering 99.9% Data**. The more data you have, the higher the number of time frames you will enter in the second box. 
-* If you chose to perform Stage 1 on the Entire Dataset, ignore this section (it will not be selected).
+* If you chose to perform Stage 1 on the **Entire Dataset**, ignore this section (it will not be selected).
 
 In the **(3) Files Options** section, click **Browse** to set the path of where you want to save the results of Stage 1. Sometimes, strangely, after selecting your file path, the number of **Epochs** in the first box changes. If this happens, just change it back to 50 (or whatever number you entered).
 
@@ -204,11 +204,11 @@ Click **Next**.
 
 In the **Computation Presets** drop-down, select **EEG / Surface / Rest. States / Individuals / K-Means (recommended)**.
 
-The recommended approach will extract topographies only at GFP peaks, which have the highest signal-to-noise. The **All Data** approach will extract topographies at every time frame, which will decrease the quality of your _k_-means output. For example, the time between GFP peaks may represent transition topographies (i.e., those that reflect the transition between one microstate to an another). We do not want to include these topographies in the _k_-means computation because they do not represent microstates per se. Backfitting (Stage 3; described later) will be performed on all time frames though.
+The recommended approach will extract topographies only at GFP peaks, which have the highest signal-to-noise. The **All Data** approach will extract topographies at every time frame, which will decrease the quality of your _k_-means output. Backfitting (Stage 3; described later) will be performed on all time frames, however.
 
 In the **(1) Data Preprocessing** section, deselect the **Spatial Filter** because you already applied it earlier (be careful not to apply the spatial filter more than once). Also, deselect **But Excluding Bad Epochs** because you should have already excluded any bad epochs during preprocessing (which is the case if you are using the [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) scripts provided in this tutorial). If you only marked bad epochs during preprocessing, but did not remove them, then you should keep this option selected and provide marker information so that Cartool knows what data to include and what data to exclude.
 
-In the **(2) Clustering Parameters** section, do not change anything unless you do not want to use _k_-means. While you technically can use T-AAHC, K-Means is always recommended for resting-state data. This is why T-AAHC is not an option in the presets drop-down for resting-state, but you can change from _k_-means to T-AAHC here if you wish.
+In the **(2) Clustering Parameters** section, do not change anything unless you do not want to use _k_-means. While you technically can use T-AAHC, _k_-means is always recommended for resting-state data. This is why T-AAHC is not an option in the presets drop-down for resting-state, but you can change from _k_-means to T-AAHC here if you wish.
 
 In the **(3) Temporal Postprocessing** section, do not change anything. Temporal postprocessing is performed during backfitting (Stage 3), not now.
 
@@ -222,17 +222,17 @@ Click **Process**.
 
 #### Stage 1 Outputs
 
-After the computation is done, the location you specified will contain a folder with four files for each resampled epoch for each participant (or just four files for each participant if you did not use the resampling approach).
-1. Data file with **.ep** extension (contains the identified optimal microstate for a given epoch).
-2. Verbose (history/information) file with **.vrb** extension (tells you what was done; inputs).
+After the computation is done, the location you specified will contain a folder with four files for each resampled epoch for each participant (or just four files for each participant if you did not use the **Resampling** approach).
+1. Data file with **.ep** extension (contains the identified optimal microstates for a given epoch).
+2. Verbose file with **.vrb** extension (tells you what was done; inputs and history).
 3. Error file with **.data** extension (tells you how many microstates were optimal for a given epoch... more on this later during Stage 2).
 4. Markers file with **.mrk** extension (ignore this; it is not needed or important).
 
-In this tutorial, the number of resampled epochs is set to 50, which means that each participant will have 200 files. Since there are 55 participants in this tutorial, 11,000 files will be produced. Do not worry - these files are tiny! All together, the folder takes up only 353 mb.
+In this tutorial, the number of resampled epochs is set to 50, which means that each participant will have 200 files. Since there are 55 participants in this tutorial, 11,000 files will be produced. Do not worry - these files are tiny! All together, the folder takes up only 353 MB.
 
 ### Stage 2: Group-Level
 
-The second stage of microstate analysis is performed at the group-level. Here, _k_-means clustering identifies, for the group of participants, 1) an optimal set of _k_ microstates (_Entire Dataset_ approach below; traditional method), or 2) many optimal sets of _k_ microstates (_Resampling_ approach below; new method). As in Stage 1, the __Resampling__ approach is recommended. If using the __Resampling__ approach, one optimal set of _k_ microstates will then be identified from the many optimal sets of _k_ microstates. As such, the result of Stage 2 will be one set of _k_ microstates that best explain the topographic variance of the group of participants.
+The second stage of microstate analysis is performed at the group-level. Here, _k_-means clustering identifies, for the group of participants, 1) an optimal set of _k_ microstates (**Entire Dataset** approach below; traditional method), or 2) many optimal sets of _k_ microstates (**Resampling** approach below; new method). As in Stage 1, the __Resampling__ approach is recommended. If using the __Resampling__ approach, one optimal set of _k_ microstates will then be identified from the many optimal sets of _k_ microstates. As such, the result of Stage 2 will be one set of _k_ microstates that best explain the topographic variance of the group of participants.
 
 Go to **Tools** -> **EEG and Tracks** -> **Segmentation of EEG files**
 
@@ -242,7 +242,7 @@ In the **File Presets** drop-down, select one of the following:
 
 In the **(1) Segmenting Groups of Files** section, click **Add New Group of Files** and load all of the data files (the ones with a **.ep** extension) that are in your Stage 1 results folder. In this tutorial's data, this is 2750 files (i.e., 50 resampled epochs x 55 participants in Stage 1 = 2750 **.ep** files).
 
-In the **(2) Epochs** section, next to **Resampled Epochs**, again, the resampling approach is recommended:
+In the **(2) Epochs** section, next to **Resampled Epochs**:
 * **Epochs** = 100 (always).
 * **Time frames** **[TF]** = 1000 (dependent on your data; here 1000 results in **Covering 99.9% Data***).
 
@@ -274,8 +274,8 @@ After the computation is done, the location you specified will contain a folder 
 
 <img width="400" alt="stage_2_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/97645ce9-47a1-4e70-a6fa-0888b449d06a">
 
-Notice that at the top of this window, it says **Segmentation = 5** **MetaCrit = 1**. This means that the optimal microstate solution is five microstates. The five-microstate solution is also highlighted in red. You can click on the other two solutions and you will see the segmentation number change as well as the **MetaCrit**, which is discussed in Cartool's **Reference Guide**. 
-* The following paper also summarizes the meta-criterion nicely: Bréchet, L., Brunet, D., Birot, G., Gruetter, R., Michel, C. M., & Jorge, J. (2019). Capturing the spatiotemporal dynamics of self-generated, task-initiated thoughts with EEG and fMRI. _Neuroimage_, 194, 82-92.
+Notice that at the top of this window, it says **Segmentation = 5** **MetaCrit = 1**. This means that the optimal microstate solution is five microstates. The five-microstate solution is also highlighted in red. You can click on the other two solutions and you will see the **Segmentation** number change as well as the **MetaCrit**, which is discussed in Cartool's **Reference Guide**. 
+* The following paper also summarizes the meta-criterion nicely: Bréchet, L., Brunet, D., Birot, G., Gruetter, R., Michel, C. M., & Jorge, J. (2019). Capturing the spatiotemporal dynamics of self-generated, task-initiated thoughts with EEG and fMRI. _Neuroimage_, 194, 82-92. [https://doi.org/10.1016/j.neuroimage.2019.03.029](https://doi-org.proxy.lib.duke.edu/10.1016/j.neuroimage.2019.03.029)
 
 3. The **.ep** files are the different microstate solutions.
 * Since the optimal solution is five microstates, the relevant file with the five microstates is the one ending in **Resampled.05.(05).ep**.
@@ -292,7 +292,7 @@ Notice that at the top of this window, it says **Segmentation = 5** **MetaCrit =
 
 ### Stage 3: Backfitting
 
-The third stage of microstate analysis - called backfitting - is performed at the individual-level. The optimal set of microstates that were identified for the group in Stage 2 can now be backfit or back-projected to the original spatially-filtered data of each participant. This procedure results in a spreadsheet with values of each microstate's temporal properties for each participant. 
+The third stage of microstate analysis - called backfitting - is performed at the individual-level. The optimal set of microstates that were identified for the group in Stage 2 can now be backfit to the original spatially-filtered data of each participant. This procedure results in a spreadsheet with values of each microstate's temporal properties for each participant. 
 
 Go to **Tools** -> **EEG and Tracks** -> **Fitting templates to EEG files**
 
@@ -310,7 +310,7 @@ Click **Next**.
 
 In the **File Presets** drop-down, select **EEG / Surface / Spontaneous**. This preset will backfit the microstates to all time frames rather than just GFP peaks.
 
-In **(1) Data Preprocessing**, deselect the *Spatial Filter, using XYZ file**, which is preselected. You already applied the spatial filter before you began the microstate analysis, so you do not need to do it again. Leave everything else as is in this section, and in the **(2) Labeling Parameters** section.
+In **(1) Data Preprocessing**, deselect the **Spatial Filter, using XYZ file**, which is preselected. You already applied the spatial filter before you began the microstate analysis, so you do not need to do it again. Leave everything else as is in this section, and in the **(2) Labeling Parameters** section as well.
 
 In the **(3) Temporal Postprocessing** section, select **Rejecting Small Segments** so that both **Segments Temporal Smoothing** and **Rejecting Small Segments** are selected. Now, the number you enter for both **Window Half Size** and **Shorter or equal to** boxes will be the same. In fact, when you change the first one, the second one should change too. This number will depend partially on your data's sampling rate and the minimum duration of time for which you believe a microstate is a microstate. For example, if a microstate is not a microstate if it is shorter than 30 ms, then the number to enter in these two boxes is 8 because the sampling rate here is 250 Hz or 1 data point for every 4 ms. If you enter 8, that means microstates shorter than 32 ms will be rejected (the first half will go to the preceding microstate and the second half will go to the proceeding microstate). Also, the sliding window for temporal smoothing will be 32 ms as well. Leave the **Strength (Besag factor)** as is (should be automatically 10). Additional information about temporal postprocessing can be found in Cartool's **Reference Guide**.
 
@@ -324,7 +324,7 @@ In the **(1) Variables to Extract** section, select which temporal properties yo
 * GEV
 * Mean Duration
 * Time Coverage
-* Segment Count Density (which is occurrence)
+* Segment Count Density (which is Occurrence)
 
 In the **(2) Markov Chains** section, select **Joint States Probabilities & Transition Matrices**. This will give you a spreadsheet with transition probabilities. 
 
