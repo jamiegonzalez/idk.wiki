@@ -113,6 +113,8 @@ The topography is presented on your 3D channel locations file. If you click on t
 
 **Video Demonstration:**
 
+https://github.com/jamiegonzalez/idk/assets/131913466/6aa2cc4d-7871-4e89-96af-4aad113a1cd2
+
 ### MRI Files
 To perform source localization of your microstates, which is highly encouraged, but only if you are using a high-density channel net (preferably 100+ channels), you will need template MRI files. If you have individual MRI files, you will be able to get even better source localization estimates. However, for the time being, this tutorial, focuses on using template MRI files.
 
