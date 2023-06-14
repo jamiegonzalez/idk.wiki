@@ -1,6 +1,6 @@
 # Electroencephalography (EEG) Microstate Analysis Tutorial
 
-| [Getting Started](https://github.com/jamiegonzalez/idk/wiki/Getting-Started) | [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) | [Comprehensive Tutorial](https://github.com/jamiegonzalez/idk/wiki/Tutorial) | [Download Tutorial Files](https://github.com/jamiegonzalez/idk/wiki/Files) |
+| [Getting Started](https://github.com/jamiegonzalez/idk/wiki/Getting-Started) | [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) | [Tutorial](https://github.com/jamiegonzalez/idk/wiki/Tutorial) | [Files](https://github.com/jamiegonzalez/idk/wiki/Files) |
 | :----------------: | :----------------: | :----------------: | :----------------: |
 | [<img width="64" height="64" src="https://img.icons8.com/external-wanicon-lineal-wanicon/64/external-brain-online-course-wanicon-lineal-wanicon.png" alt="external-brain-online-course-wanicon-lineal-wanicon"/>](https://github.com/jamiegonzalez/idk/wiki/Getting-Started) | [<img width="80" height="80" src="https://img.icons8.com/dotty/80/data-arrived.png" alt="data-arrived"/>](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) | [<img width="80" height="80" src="https://img.icons8.com/dotty/80/laptop-metrics--v2.png" alt="laptop-metrics--v2"/>](https://github.com/jamiegonzalez/idk/wiki/Tutorial) | [<img width="80" height="80" src="https://img.icons8.com/dotty/80/compare.png" alt="compare"/>](https://github.com/jamiegonzalez/idk/wiki/Files) |
 
