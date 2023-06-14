@@ -417,6 +417,6 @@ Press **Batch Process* and find your thresholded source localization file (or ju
 
 ### Viewing Source Localization Results in AFNI
 
-Final stretch! You are ready to view your results in AFNI. You will need the volumes you created for each microstate in the previous section and you will need either the brain MRI file. In AFNI, select the brain MRI file as your underlay and one of the microstate volume files as your overlay. You should now see 3D sources on an MRI brain. 
+Final stretch! You are ready to view your results in AFNI. You will need the volumes you created for each microstate in the previous section and the template brain MRI file. In AFNI, select the brain MRI file as your underlay and one of the microstate volume files as your overlay. You should now see 3D sources on an MRI brain. 
 
 AFNI is useful because you can easily manipulate the data. For example, it possible to binarize or demean sources. Demonstration of these manipulations is beyond the scope of the current tutorial.
