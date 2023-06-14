@@ -33,24 +33,24 @@
 ## Data Preparation 
 
 ### Data Preprocessing
-This tutorial's resting-state EEG data were preprocessed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) (Delorme & Makeig, 2004) in [MATLAB](https://www.mathworks.com/products/matlab.html) (MathWorks, Natick, MA) using custom scripts. The [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this Wiki details the preprocessing pipeline and provides instructions and scripts if you wish to use it. You may also use Cartool to preprocess your data, but this is beyond the scope of this tutorial.
+This tutorial's resting-state EEG data were preprocessed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) (Delorme & Makeig, 2004) in [MATLAB](https://www.mathworks.com/products/matlab.html) (MathWorks, Natick, MA) using custom scripts. The [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this Wiki details the preprocessing pipeline and provides instructions and scripts if you wish to use it. You may also use Cartool to preprocess your data, but this is beyond the scope of the current tutorial for the time being.
 
 ### Data Duration
-After your data are preprocessed, you should think about whether you want each participant to have the same duration of data or if you are okay with each participant having different a duration of data (assuming when you preprocessed your data you rejected artifacted segments). If you prefer the latter, you may have to enter data duration as a covariate in statistical analyses later. For this reason – to limit any potential effects of data duration – it is recommended to trim each participant’s data to the same duration. A script for this is provided in the [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this Wiki. 
+After your data are preprocessed, you should think about whether you want each participant to have the same duration of data or if you are okay with each participant having different durations of data (assuming when you preprocessed your data you rejected artifacted segments). If you prefer the latter, you may have to enter data duration as a covariate in statistical analyses later. For this reason – to limit any potential effects of data duration – it is recommended to trim each participant’s data to the same duration. A script for this is provided in the [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this Wiki. 
 
 ### Data Format
-Cartool accepts various EEG data formats (see Reference Guide), one of which is BrainVision Analyzer (BVA) format. Using EEGLAB, this tutorial converts data from its native .set file (which is not accepted by Cartool) to BVA’s .dat format (output: .dat, .vhdr, and .vmrk files). A script for this is provided in the [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this Wiki. 
+Cartool accepts various EEG data formats (see **Reference Guide**), one of which is BrainVision Analyzer (BVA) format. Using EEGLAB, this tutorial converts data from its native .set file (which is not accepted by Cartool) to BVA’s .dat format (output: **.dat**, **.vhdr**, and **.vmrk** files). A script for this is provided in the [Data Preprocessing](https://github.com/jamiegonzalez/idk/wiki/Data-Preprocessing) section of this Wiki. 
 
 ### Channel Locations
-You will need a template channel/electrode locations file. This is a file that can be opened in Cartool and includes X, Y, and Z coordinates as well as channel labels for all EEG channels. Your EEG system should provide these values for your specific EEG net. If you use Magstim-EGI (Electrical Geodesics, Eugene, OR), you can go [here](https://www.egi.com/knowledge-center/item/71-sensor-position-files-for-visualizing-data-in-third-party-software) to find these values in .sfp format, which you can open with most text editors (you can also find these values in the MATLAB structure when you import an .mff file into EEGLAB). The [Cartool Community website](https://sites.google.com/site/cartoolcommunity/) website and **Reference Guide** includes examples of channel locations files. You can also very easily create a channel locations file: 
+You will need a template channel/electrode locations file. This is a file that can be opened in Cartool and includes X, Y, and Z coordinates as well as channel labels for all EEG channels. Your EEG system should provide these values for your specific EEG net. If you use Magstim-EGI (Electrical Geodesics, Eugene, OR), you can go [here](https://www.egi.com/knowledge-center/item/71-sensor-position-files-for-visualizing-data-in-third-party-software) to find these values in **.sfp** format, which you can open with most text editors (you can also find these values in the MATLAB structure when you import an .mff file into EEGLAB). The [Cartool Community website](https://sites.google.com/site/cartoolcommunity/) website and **Reference Guide** includes examples of channel locations files. You can also very easily create a channel locations file: 
 1. Open Excel.
 2. In the first cell, input the total number of channels.
 3. Below the first cell, enter X values in the first column, Y values in the second column, Z values in the third column, and channel labels in the fourth column.
 
 <img width="200" alt="excel_chans" src="https://github.com/jamiegonzalez/idk/assets/131913466/91cf8352-430c-48c8-8e7b-aca639dcff7c">
 
-4. Save your spreadsheet as a .txt file.
-5. Exit out of Excel and change the file’s extension to .xyz (by renaming the file).
+4. Save your spreadsheet as a **.txt** file.
+5. Exit out of Excel and change the file’s extension to **.xyz** (by renaming the file).
 6. It should now be accepted by Cartool.
 7. Open it in Cartool and make sure the channels look reasonable (e.g., looks like a helmet, no holes in the helmet). 
 
@@ -70,7 +70,7 @@ Here is an example of one data point from one participant before (left) and afte
 
 <img width="300" alt="Spatial_Filter_Demo" src="https://github.com/jamiegonzalez/idk/assets/131913466/f9172bf1-42cb-467a-b76e-12ba0408e6b6">
 
-You will notice later that there will be several opportunities to apply the spatial filter during the microstate analysis steps. However, it is preferred that you apply the spatial filter before starting microstate analysis so that you do not have to worry about it later. Importantly, you should only apply the spatial filter once. If you apply it now, do not apply it again later! 
+You will notice later that there will be several opportunities to apply the spatial filter during microstate analysis stages. However, it is preferred that you apply the spatial filter before starting microstate analysis so that you do not have to worry about it later. Importantly, you should only apply the spatial filter once. If you apply it now, do not apply it again later! 
 
 To apply the spatial filter, go to **Tools** -> **EEG and Tracks** -> **Exporting / Reprocessing Tracks**. 
 
@@ -116,7 +116,7 @@ The topography is presented on your 3D channel locations file. If you click on t
 [<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1Jzwt0_ZKA5uwkYCVEQSOaWi9zTPaYL2k/view?usp=drive_link)
 
 ### MRI Files
-To perform source localization of your microstates, which is highly encouraged, but only if you are using a high-density channel net (preferably 100+ channels), you will need template MRI files. If you have individual MRI files, you will be able to get even better source localization estimates. However, for the time being, this tutorial, focuses on using template MRI files.
+To perform source localization of your microstates, which is highly encouraged, but only if you are using a high-density channel net (preferably 100+ channels), you will need template MRI files. If you have individual MRI files, you will be able to get even better source localization estimates. However, for the time being, this tutorial focuses only on using template MRI files.
 
 You will need four MRI files (T1-weighted), two of which are optional:
 
@@ -138,19 +138,19 @@ You will need four MRI files (T1-weighted), two of which are optional:
 
 The grey matter mask is optional because Cartool can extract it. The tissues file is optional because Cartool can estimate tissue boundaries. While optional, it is preferred you have both handy. 
 
-Template MRI files are provided for use with data from 5- to 11-month-old infants (two sets of files; one set for 5-8-month-olds and another for 8-11-month-olds). These templates were retrieved from the [NIH MRI Study of Normal Brain Development](https://www.mcgill.ca/bic/software/tools-data-analysis/anatomical-mri/atlases/nihpd2) (citation below). However, they are of lower quality than adult templates, and it seems that they have not been well reviewed and/or they had too few participants. For example, some of the participants were co-registered incorrectly (e.g., appear as a sideways "ghost" head) and that the brain mask was missing temporal poles. While these are corrected here, users must use extreme caution when downloading templates from this link or another (i.e., please thoroughly check anything you download as this will have major impacts on your source localization).
+Template MRI files are provided for use with data from 5-to-11-month-old infants (two sets of files; one set for 5-8-month-olds and another for 8-11-month-olds). These templates were retrieved from the [NIH MRI Study of Normal Brain Development](https://www.mcgill.ca/bic/software/tools-data-analysis/anatomical-mri/atlases/nihpd2) (citation below). However, they are of lower quality than adult templates, and it seems that they have not been well reviewed and/or they had too few participants. For example, some of the participants were co-registered incorrectly (e.g., appear as a sideways "ghost" head) and the brain mask was missing temporal poles. While these are corrected here, users must use extreme caution when downloading templates from this link or another (i.e., please thoroughly check anything you download as this will have major impacts on source localization results).
 * Fonov, V. S., Evans, A. C., McKinstry, R. C., Almli, C. R., & Collins, D. L. (2009). Unbiased nonlinear average age-appropriate brain templates from birth to adulthood. *NeuroImage*, (47), S102. [https://doi.org/10.1016/S1053-8119(09)70884-5](https://doi.org/10.1016/S1053-8119(09)70884-5)
 
 ### Coregistering Electrodes to MRI Head
-To perform source localization, you have to co-register the channel locations file to the MRI head file. Essentially, you will “glue” the EEG net to the skull. Cartool has a neat tool for doing this.
+To perform source localization, you have to coregister the channel locations file to the MRI head file. Essentially, you will “glue” the EEG net to the skull. Cartool has a neat tool for doing this.
 
 Go to **Tools** -> **Electrodes Coordinates and Solution Points** -> **Coregistering Electrodes to MRI Head**. Leave the preset as is if starting from scratch (which you are if you have not performed a coregistration before). Go to **Source XYZ file** and **Browse** for your channel locations file. Go to the **Target MRI Head file** and **Browse** for the MRI head file. Then, both will appear in your Cartool window together with the net placed poorly on the head as below. 
 
 <img width="500" alt="poor_coreg" src="https://github.com/jamiegonzalez/idk/assets/131913466/27dbc87d-c8b0-4360-9d48-1e2fb6283ff1">
 
-Clearly, this is not how the net was placed during recording data! 
+Clearly, this is not how the net was placed during the recording session! 
 
-Use the **Actions** to get the EEG net in the correct place. It should represent as close as possible the way the net was placed on each participant. Of course, there will be error as each participant’s head is shaped differently and the net was likely not perfectly placed each time. Play around which each function to get a sense for how this tool works (**Rescale, Translate, Rotate**). 
+Use the **Actions** to get the EEG net in the correct place. It should represent as close as possible the way the net was placed on each participant during data collection. Of course, there will be error as each participant’s head is shaped differently and the net was likely not perfectly placed each time. Play around which each function to get a sense for how this tool works (**Rescale, Translate, Rotate**). 
 
 <img width="500" alt="coreg_hover" src="https://github.com/jamiegonzalez/idk/assets/131913466/cb38a34f-d823-40e6-a9fa-7d36639013e3">
 
@@ -162,7 +162,7 @@ The net will hover, but when you press **Glue to Scalp** it will get as close to
 
 _Note._ If you have fiducial channels (i.e., nasion, right and left preauricular points), which are present in the above images (FidNz is the nasion and FidT9 is the left preauricular point), you can use them to guide the placement (this can be quite helpful). However, after you save the file, you must open it again in a text editor, and remove the fiducial channels (because they do not contain any recorded EEG data). This will not affect the other channels. If you do not remove the fiducial channels from your **.xyz** file, you will get an error later during microstate analysis.
 
-The coregistered 105-channels locations files for each set of MRIs (one for the 5-8-month-olds and another for 8-11-month-olds) is available for download in the [Files](https://github.com/jamiegonzalez/idk/wiki/Files) tab of this Wiki.
+The coregistered 105-channel locations files for each set of MRIs (one for the 5-8-month-olds and another for 8-11-month-olds) is available for download in the [Files](https://github.com/jamiegonzalez/idk/wiki/Files) tab of this Wiki.
 
 **Click the icon below for a video demonstration!**
 
@@ -170,7 +170,7 @@ The coregistered 105-channels locations files for each set of MRIs (one for the 
 
 ### Viewing Sources in AFNI
 
-Source localization results may be viewed in Cartool. However, after converting source localization results to volumes, they can also be viewed and manipulated in other software packages. One of these is [Analysis of Functional NeuroImages (AFNI)](https://afni.nimh.nih.gov/). If you would like to view your source localization results in AFNI, as demonstrated later, you will have to download AFNI (it is free).
+Source localization results may be viewed in Cartool. However, after converting source localization results to volumes, they can also be viewed and manipulated in other software packages. One of these is [Analysis of Functional NeuroImages (AFNI)](https://afni.nimh.nih.gov/). If you would like to view your source localization results in AFNI, as demonstrated later, you will have to download AFNI (it is free). This is not required, however.
 
 ***
 
