@@ -452,7 +452,7 @@ Alternatively, you can convert your source localization results to volumes and v
 
 ### Results of Inverse Solutions to Volumes
 
-Currently, source localization results are 2D. To get them into AFNI, they need to be converted to 3D.
+Currently, source localization results are 2D. To view them in AFNI, they need to be converted to 3D.
 
 Go to **Tools** -> **Inverse Solutions** -> **Results of Inverse Solutions to Volumes**.
 
@@ -474,6 +474,6 @@ Press **Batch Process** and find your thresholded source localization file (or j
 
 ### Viewing Source Localization Results in AFNI
 
-Final stretch! You are ready to view your results in AFNI. You will need the volumes you created for each microstate in the previous section and the template brain MRI file. In AFNI, select the brain MRI file as your underlay and one of the microstate volume files as your overlay. You should now see 3D sources on an MRI brain. 
+You are ready to view your results in AFNI. You will need the volumes files you created for each microstate in the previous section and the template brain MRI file. In AFNI, select the brain MRI file as your underlay and one of the microstate volume files as your overlay. You should now see 3D sources on an MRI brain. 
 
-AFNI is useful because you can easily manipulate the data. For example, it possible to binarize or demean sources. Demonstration of these manipulations is beyond the scope of the current tutorial for the time being.
+AFNI is advantageous because you can easily manipulate your data. For example, it is possible to demean and binarize sources, to calculate the overlap of sources or Dice coefficients between two source volumes, etc.. Demonstration of these manipulations is beyond the scope of the current tutorial for the time being.
