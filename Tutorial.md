@@ -216,6 +216,10 @@ In the **(3) Temporal Postprocessing** section, do not change anything. Temporal
 
 Click **Process**.
 
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1FFYZczOEfkyGkN6MLVKo-Qdhar-DZNdB/view?usp=drive_link)
+
 #### Stage 1 Outputs
 
 After the computation is done, the location you specified will contain a folder with four files for each resampled epoch for each participant (or just four files for each participant if you did not use the resampling approach).
@@ -256,6 +260,10 @@ Now, **Whole Data** is selected, meaning that all the data that was produced in 
 
 Click **Process**.
 
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1ekGzuUW4G1hRKtOsiSmulBhiwrltiVju/view?usp=drive_link)
+
 #### Stage 2 Outputs
 
 After the computation is done, the location you specified will contain a folder with one folder called **Resampling**, one **.data** file, and several **.ep** files.
@@ -277,6 +285,10 @@ Notice that at the top of this window, it says **Segmentation = 5** **MetaCrit =
 
 * To link the two files as in the screenshot above, highlight the entire left window with your cursor (you can see it is highlighted in red), and in the right window, select the 2D symbol and then the 10th symbol (which looks like a few microstates partially overlapping each other and three dots on top of them) to display all five microstates at the same time. These are the group-level microstates. All that is left is to _backfit_ them to the original data (Stage 3).
 * If you are curious, you can also view the other solutions that are not optimal. 
+
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1N5o1mNeXdrQvmAc8rJyUG_canVtiCkUl/view?usp=drive_link)
 
 ### Stage 3: Backfitting
 
@@ -321,6 +333,10 @@ You do not need to do anything in the **(3) Resting States** section.
 <img width="400" alt="stage_3_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/6bcba248-4ff9-4f84-96e4-d2492abf1624">
 
 Click **Process**.
+
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1r_2N6wqUq9eM0zKAgKOsW5oLt7rE5C7v/view?usp=drive_link)
 
 #### Stage 3 Outputs
 
