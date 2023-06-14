@@ -58,6 +58,8 @@ You will need a template channel/electrode locations file. This is a file that c
 
 This tutorial provides a channel locations file for an infant 128-channel HydroCel Geodesic Sensor Net that was downsampled to 105 channels. 
 
+https://github.com/jamiegonzalez/idk/assets/131913466/5a0e8f12-33ef-4da3-9990-63dc8f86cd1c
+
 ### Spatial Filter
 Before performing microstate analysis, it is recommended that you apply a spatial filter to the data. This filter is unique to Cartool and is a huge advantage for improving the signal-to-noise of your data. Specifically, it removes topographic outliers and smooths topographies. Cartool’s **Reference Guide** (and the citation below) describes this spatial filter in detail.
 * Michel, C. M., & Brunet, D. (2019). EEG source imaging: a practical review of the analysis steps. *Frontiers in Neurology*, 10, 325. [https://doi.org/10.3389/fneur.2019.00325](https://doi.org/10.3389/fneur.2019.00325)
