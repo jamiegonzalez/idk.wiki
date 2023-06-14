@@ -58,9 +58,7 @@ You will need a template channel/electrode locations file. This is a file that c
 
 This tutorial provides a channel locations file for an infant 128-channel HydroCel Geodesic Sensor Net that was downsampled to 105 channels. 
 
-**Video Demonstration:**
-
-https://github.com/jamiegonzalez/idk/assets/131913466/5a0e8f12-33ef-4da3-9990-63dc8f86cd1c
+**Video Demonstration:** [INSERT LINK]
 
 ### Spatial Filter
 Before performing microstate analysis, it is recommended that you apply a spatial filter to the data. This filter is unique to Cartool and is a huge advantage for improving the signal-to-noise of your data. Specifically, it removes topographic outliers and smooths topographies. Cartool’s **Reference Guide** (and the citation below) describes this spatial filter in detail.
@@ -84,9 +82,7 @@ Press **OK**. Change the **Filename Infix** if you would like (here changed to S
 
 <img width="400" alt="tutorial_spat_file_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/57101ff1-3225-4577-8a12-1fea4094b7ca">
 
-**Video Demonstration:**
-
-https://github.com/jamiegonzalez/idk/assets/131913466/dbbcf803-89bb-4209-8b14-e61328f1d1b2
+**Video Demonstration:** [INSERT LINK]
 
 ### Viewing Data
 Now that you have a channel locations file and EEG data that are both able to be opened in Cartool, you can view the electrical potential topography at each time frame if you wish. To do this, you will need to “link” the files.
@@ -111,9 +107,7 @@ Now that you have a channel locations file and EEG data that are both able to be
 
 The topography is presented on your 3D channel locations file. If you click on this file, you can change it to 2D by pressing the 2D icon at the top of Cartool.
 
-**Video Demonstration:**
-
-https://github.com/jamiegonzalez/idk/assets/131913466/6aa2cc4d-7871-4e89-96af-4aad113a1cd2
+**Video Demonstration:** [INSERT LINK]
 
 ### MRI Files
 To perform source localization of your microstates, which is highly encouraged, but only if you are using a high-density channel net (preferably 100+ channels), you will need template MRI files. If you have individual MRI files, you will be able to get even better source localization estimates. However, for the time being, this tutorial, focuses on using template MRI files.
@@ -164,7 +158,7 @@ _Note._ If you have fiducial channels (i.e., nasion, right and left preauricular
 
 The coregistered 105-channels locations files for each set of MRIs (one for the 5-8-month-olds and another for 8-11-month-olds) is available for download in the [Files](https://github.com/jamiegonzalez/idk/wiki/Files) tab of this Wiki.
 
-**Video Demonstration:**
+**Video Demonstration:** [INSERT LINK]
 
 ### Viewing Sources in AFNI
 
