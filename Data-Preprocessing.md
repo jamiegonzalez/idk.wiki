@@ -1,6 +1,6 @@
 Tutorial EEG data were preprocessed using a custom pipeline, developed with microstate analysis in mind. Since microstate analysis is an analysis of scalp potential topographies, careful caution must be taken when removing or cleaning topographies that explain significant topographic variance. As such, this pipeline tries to strike a balance between removing noise (e.g., eye and muscle artifacts) and retaining topographic variance. While it was tested with developmental EEG data (i.e., infants and young children), it can be used to preprocess EEG data from most human populations with modifications to its parameters. Further, this preprocessing pipeline is tailored to the current tutorial's recording system (i.e., EGI) and data structure (i.e., multiple segments of video-watching). However, it can be modified to work with most other recording systems and data structures. 
 
-All preprocessing is performed in [MATLAB](https://www.mathworks.com/products/matlab.html) (MathWorks, Natick, MA). 
+All preprocessing is performed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) in [MATLAB](https://www.mathworks.com/products/matlab.html).
 
 *** 
 
