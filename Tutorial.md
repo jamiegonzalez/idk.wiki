@@ -58,6 +58,8 @@ You will need a template channel/electrode locations file. This is a file that c
 
 This tutorial provides a channel locations file for an infant 128-channel HydroCel Geodesic Sensor Net that was downsampled to 105 channels. 
 
+**Video Demonstration:**
+
 https://github.com/jamiegonzalez/idk/assets/131913466/5a0e8f12-33ef-4da3-9990-63dc8f86cd1c
 
 ### Spatial Filter
@@ -81,6 +83,8 @@ Click **Other Filters**. Go to **Spatial Filter, using XYZ file** and click **Br
 Press **OK**. Change the **Filename Infix** if you would like (here changed to SpatFilt) and leave the **Output File Type** as is. Press **Batch Process** and select the file(s) you would like to apply the spatial filter to (or just drag them in). 
 
 <img width="400" alt="tutorial_spat_file_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/57101ff1-3225-4577-8a12-1fea4094b7ca">
+
+**Video Demonstration:**
 
 https://github.com/jamiegonzalez/idk/assets/131913466/dbbcf803-89bb-4209-8b14-e61328f1d1b2
 
@@ -106,6 +110,8 @@ Now that you have a channel locations file and EEG data that are both able to be
 <img width="600" alt="viewing_data_3" src="https://github.com/jamiegonzalez/idk/assets/131913466/cefdae66-31b9-4255-8d77-cb3a9cb9cb7c">
 
 The topography is presented on your 3D channel locations file. If you click on this file, you can change it to 2D by pressing the 2D icon at the top of Cartool.
+
+**Video Demonstration:**
 
 ### MRI Files
 To perform source localization of your microstates, which is highly encouraged, but only if you are using a high-density channel net (preferably 100+ channels), you will need template MRI files. If you have individual MRI files, you will be able to get even better source localization estimates. However, for the time being, this tutorial, focuses on using template MRI files.
@@ -155,6 +161,8 @@ The net will hover, but when you press **Glue to Scalp** it will get as close to
 _Note._ If you have fiducial channels (i.e., nasion, right and left preauricular points), which are present in the above images (FidNz is the nasion and FidT9 is the left preauricular point), you can use them to guide the placement (this can be quite helpful). However, after you save the file, you must open it again in a text editor, and remove the fiducial channels (because they do not contain any recorded EEG data). This will not affect the other channels. If you do not remove the fiducial channels from your **.xyz** file, you will get an error later during microstate analysis.
 
 The coregistered 105-channels locations files for each set of MRIs (one for the 5-8-month-olds and another for 8-11-month-olds) is available for download in the [Files](https://github.com/jamiegonzalez/idk/wiki/Files) tab of this Wiki.
+
+**Video Demonstration:**
 
 ### Viewing Sources in AFNI
 
