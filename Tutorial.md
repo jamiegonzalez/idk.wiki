@@ -444,7 +444,11 @@ You can view your sources directly in Cartool. To do this, open and link (using 
 * Thresholded source localization results file (file with **.ris** extension)
 * Solution points file (file with **.spi** extension)
 
-Alternatively, you can convert your source localization results to volumes and view them in other software. This will now be demonstrated in the following steps. If you are satisfied with viewing your source localization results in Cartool, you may stop reading this tutorial here. 
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1kQhbl-ypSQvws5jB4vKJesL-tUOsmbdk/view?usp=drive_link)
+
+Alternatively, you can convert your source localization results to volumes and view them in other software (e.g., AFNI). This will now be demonstrated in the following steps. If you are satisfied with viewing your source localization results in Cartool, you may stop reading this tutorial here. 
 
 ### Results of Inverse Solutions to Volumes
 
