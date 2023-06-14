@@ -10,6 +10,7 @@ All preprocessing is performed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.ph
 * [1.1 Data Details](#data-details)
 * [1.2 Required Software](#required-software)
 * [1.3 Recommended Folder Structure](#recommended-folder-structure)
+
 [2. Preprocessing Steps](#preprocessing-steps)
 * [2.1 Script 1 Preparation](#script-1-preparation)
 * [2.2 Script 2 Inserting Events](#script-2-inserting-events)
@@ -17,6 +18,7 @@ All preprocessing is performed in [EEGLAB](https://sccn.ucsd.edu/eeglab/index.ph
 * [2.4 Script 3B Automatic Preprocessing Loop](#script-3b-automatic-preprocessing-loop)
 * [2.5 Script 4A Trim Single Subject](#script-4a-trim-single-subject)
 * [2.6 Script 4B Automatic Trim Loop](#script-4b-automatic-trim-loop)
+
 [3. Preprocessing Log & Quality Checks](#preprocessing-log--quality-checks)
 * [3.1 Preprocessing Log Explained](#preprocessing-log-explained)
 * [3.2 Quality Control Criteria](#quality-control-criteria)
