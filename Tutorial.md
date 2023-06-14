@@ -353,27 +353,27 @@ _Note._ For all files, microstates are ordered in the same order as in the **.ep
 
 ## Source localization
 
-You are ready to perform source localization on the microstates. Source localization is important because it helps to determine the functional significance of microstates. Without source localization, it will be very hard to interpret any brain-behavior relationships you observe with the temporal properties of microstates; especially when working with populations that do not have much previous research to base findings on (e.g., infants and children).
+You are ready to perform source localization on the microstates. Source localization is important because it helps to determine the functional significance of microstates. Without source localization, it will be very hard to interpret any brain-behavior relationships you observe with the temporal properties of microstates; especially when working with populations that do not have much previous microstate analysis with source localization research to base findings on (e.g., infants and children).
 
-_Note 1._ Each step of source localization must be done separately for different age groups / different sets of MRI files. In this tutorial, there are separate MRI files for 5-to-8- and 8-to-11-month-olds. Thus, for the current tutorial, you should perform source localization separately for 5-to-7-month-olds (using the MRI files for 5-to-8-month-olds) and 8-to-10-month-olds (using the MRI files for 8-to-10-month-olds). The steps below will only be demonstrated for the 5-to-7-month-olds, so they should be repeated for the 8-to-10-month-olds after.
+_Note 1._ Each step of source localization must be done separately for different age groups / different sets of MRI files. In this tutorial, there are separate MRI files for 5-to-8- and 8-to-11-month-olds. Thus, for the current tutorial, you should perform source localization separately for 5-to-7-month-olds (using the MRI files for 5-to-8-month-olds) and 8-to-10-month-olds (using the MRI files for 8-to-11-month-olds). The steps below will only be demonstrated for the 5-to-7-month-olds, so they should be repeated for the 8-to-10-month-olds after.
 
-_Note 2._ Source localization will take up a lot of storage on your computer. Check your storage capacity before starting to prevent crashing.
+_Note 2._ Source localization will take up several GB of storage on your computer. Check your storage capacity before starting to prevent crashing.
 
 ### Creating Inverse Solution Matrices 
 
 Go to **Tools** -> **Inverse Solutions** -> **Creating Inverse Solution Matrices**.
 
-In the **(1) MRIs Preprocessing** section, next to **MRIs Presets**, select **Skip MRI Preprocessing** or **Template MRI / Already Preprocessed MRIs** (they are the same) because your MRIs should be ready to go (if you followed steps in the **Data Preparation** section). **Browse** for all of the files (Head, Brain, Grey Mask, Tissues). As discussed in the **Data Preparation** section, the grey mask and tissues files are recommended but optional if you do not have them.
+In the **(1) MRIs Preprocessing** section, next to **MRIs Presets**, select **Skip MRI Preprocessing** or **Template MRI / Already Preprocessed MRIs** (they are the same) because your MRIs should be ready to go (if you followed all steps in the **Data Preparation** section). **Browse** for all of the files (Head, Brain, Grey Mask, Tissues). As discussed in the **Data Preparation** section, the grey mask and tissues files are recommended but optional if you do not have them.
 
-In the **(2) Electrodes Preprocessing** section, next to **Electrodes Presets**, select **Coregistration already done / Just load the file already** because your channels should be ready to go (if you followed steps in the **Data Preparation** section). **Browse** for the file. 
+In the **(2) Electrodes Preprocessing** section, next to **Electrodes Presets**, select **Coregistration already done / Just load the file already** because your channels should be ready to go (if you followed all steps in the **Data Preparation** section). **Browse** for the file. 
 
-In the **(3) Solution Space** section, next to **Solution Space Presets**, select **Computing the Solution Points / Adult**. The difference between the **Adult** and the **Newborn** options is that the **Adult** one will only place solution points in the grey matter while the **Newborn** one will place solution points in the entire brain (grey and white matter). This is because grey and white matter are not yet differentiated in the newborn brain. In this tutorial, the **Adult** option is selected because grey and white matter is differentiated enough in 5-to-11-month olds. 
+In the **(3) Solution Space** section, next to **Solution Space Presets**, select **Computing the Solution Points / Adult**. The difference between the **Adult** and the **Newborn** options is that the **Adult** one will only place solution points in the grey matter while the **Newborn** one will place solution points in the entire brain (grey and white matter). This is because grey and white matter are not yet differentiated in the newborn brain. In this tutorial, the **Adult** option is selected because grey and white matter is differentiated enough in 5-to-10-month olds. 
 
 Next, select the **Number / Resolution of Sol. Points**. Numbers < 10 will be spacing of voxels in millimeters while numbers > 10 will be the number of solution points fit in the grey matter. Using millimeters is recommended because it is easier to understand / interpret. 5 mm will be used in this tutorial to represent a 5 mm resolution of source localization results.
 
 In the **Lead Field (Forward Model)** section, select which **LSMAC** model you want. It is recommended that you use a 4- or 6-shell model as these are the most recent and accurate. For this tutorial's data, a 4-shell model will be selected (select **LSMAC / 4-Shell / Exact Equations**). 
 
-Next to **Targeted Age**, enter the mean age of your participants in years (here, .54), which will automatically adjust the **Skull Conductivity** and ** Adjusting Skull Mean Thickness to** values.
+Next to **Targeted Age**, enter the mean age of your participants in years (here, .54), which will automatically adjust the **Skull Conductivity** and **Adjusting Skull Mean Thickness to** values.
 
 In the **(5) Inversion (Inverse Model)** section, select which **Inverse Models** you want. This will depend on the goals of your analysis. In this tutorial, only **LORETA** is selected. Discussion of the different inverse models is beyond the scope of this tutorial, but is an important _a priori_ decision that you should make.
 
@@ -435,11 +435,16 @@ When asked to provide a sampling frequency, either leave it as 1000 or press **C
 
 Now, you will have source localization results that are thresholded to the 95th percentile.
 
-You can view your sources directly in Cartool or you can convert them to volumes and view them in other software. The latter will now be demonstrated. If you would like the former (to view results in Cartoool), you can link the thresholded file with your channel locations file (see Cartool's **Reference Guide**).
-
 **Click the icon below for a video demonstration!**
 
 [<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1iOZXi5IETQUuro28DZugLgi1T34yS7if/view?usp=drive_link)
+
+You can view your sources directly in Cartool. To do this, open and link (using a **.lm** or **Link Many** window) the following files in one Cartool window:
+* Brain MRI (file with **.nii** extension)
+* Thresholded source localization results file (file with **.ris** extension)
+* Solution points file (file with **.spi** extension)
+
+Alternatively, you can convert your source localization results to volumes and view them in other software. This will now be demonstrated in the following steps. If you are satisfied with viewing your source localization results in Cartool, you may stop reading this tutorial here. 
 
 ### Results of Inverse Solutions to Volumes
 
@@ -457,7 +462,7 @@ You do not need to change anything in the **(3) Output Options** section.
 
 <img width="300" alt="sources_4" src="https://github.com/jamiegonzalez/idk/assets/131913466/6c8a9c09-efd5-4c0d-a419-4232485c058a">
 
-Press **Batch Process* and find your thresholded source localization file (or just drag it in). Cartool will now create a separate **.nii** file for each microstate in the same folder. The file ending in **TF0.ris.nii** will be microstate one, **TF1.ris.nii** will be microstate two, and so on (i.e., the numbers start from 0 not 1).
+Press **Batch Process** and find your thresholded source localization file (or just drag it in). Cartool will now create a separate **.nii** file for each microstate in the same folder. The file ending in **TF0.ris.nii** will be microstate one, **TF1.ris.nii** will be microstate two, and so on (i.e., the numbers start from 0 not 1).
 
 **Click the icon below for a video demonstration!**
 
@@ -467,4 +472,4 @@ Press **Batch Process* and find your thresholded source localization file (or ju
 
 Final stretch! You are ready to view your results in AFNI. You will need the volumes you created for each microstate in the previous section and the template brain MRI file. In AFNI, select the brain MRI file as your underlay and one of the microstate volume files as your overlay. You should now see 3D sources on an MRI brain. 
 
-AFNI is useful because you can easily manipulate the data. For example, it possible to binarize or demean sources. Demonstration of these manipulations is beyond the scope of the current tutorial.
+AFNI is useful because you can easily manipulate the data. For example, it possible to binarize or demean sources. Demonstration of these manipulations is beyond the scope of the current tutorial for the time being.
