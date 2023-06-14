@@ -383,6 +383,10 @@ Finally, in the **Options** section, **Browse** for your output path. Next to **
 
 Press **OK**.
 
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1jyebdFJinrLOkhie3aXZeKjiEUnjuV9k/view?usp=drive_link)
+
 This process will produce a folder with your inverse solution matrices. You will need these in the next step. 
 
 ### Computing Results of Inverse Solutions
@@ -402,6 +406,10 @@ Also, do not touch anything in the **(4) Inverse Postprocessing** or **(5) Outpu
 <img width="300" alt="sources_2" src="https://github.com/jamiegonzalez/idk/assets/131913466/80dd3111-4c9a-4925-819f-d119eb602253">
 
 Click **Process**.
+
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1Qz9jOEvAoYu9dRYEM37wMGM1crlmrwcb/view?usp=drive_link)
 
 This process will produce source localization results for each of your microstate. They will be in the **Data Clusters** folder of your Stage 3 outputs folder. There will be a **.ris** file for each microstate (it will look something like **Centroids.Cond 1.ris**, **Centroids.Cond 2.ris**, and so on). And there will be a **Centroids.Subj Mean.ris** file as well. This will contain the mean sources for each microstate across participants in one file. The latter is the file you will work with in the next step. 
 
@@ -429,6 +437,10 @@ Now, you will have source localization results that are thresholded to the 95th 
 
 You can view your sources directly in Cartool or you can convert them to volumes and view them in other software. The latter will now be demonstrated. If you would like the former (to view results in Cartoool), you can link the thresholded file with your channel locations file (see Cartool's **Reference Guide**).
 
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1iOZXi5IETQUuro28DZugLgi1T34yS7if/view?usp=drive_link)
+
 ### Results of Inverse Solutions to Volumes
 
 Currently, source localization results are 2D. To get them into AFNI, they need to be converted to 3D.
@@ -446,6 +458,10 @@ You do not need to change anything in the **(3) Output Options** section.
 <img width="300" alt="sources_4" src="https://github.com/jamiegonzalez/idk/assets/131913466/6c8a9c09-efd5-4c0d-a419-4232485c058a">
 
 Press **Batch Process* and find your thresholded source localization file (or just drag it in). Cartool will now create a separate **.nii** file for each microstate in the same folder. The file ending in **TF0.ris.nii** will be microstate one, **TF1.ris.nii** will be microstate two, and so on (i.e., the numbers start from 0 not 1).
+
+**Click the icon below for a video demonstration!**
+
+[<img width="80" src="https://github.com/jamiegonzalez/idk/assets/131913466/8a2dbd86-21b5-4c98-ba82-a6b573a1d0ec" alt="video"/>](https://drive.google.com/file/d/1IHcpHQGJvvkQhAn3pMAG8RiX_SMZFWUV/view?usp=drive_link)
 
 ### Viewing Source Localization Results in AFNI
 
